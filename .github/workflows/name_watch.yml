@@ -1,0 +1,85 @@
+name: name watch
+run-name: name watch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: name-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: self-heal (code version)
+        env:
+          SH_INPUTS: ${{ toJSON(github.event.inputs) }}
+        run: |
+          set -u
+          . tools/selfheal.sh
+          selfheal_start name_watch.yml
+      - name: gate
+        run: |
+          set -u
+          . tools/pjstatus.sh
+          ST=""; ON="false"; RQ=""; SRC=""
+          # المصدر الأول زي ما هو: config/akwam من Firestore
+          if _pjs_token; then
+            D=$(curl -sS --max-time 25 -H "Authorization: Bearer $_PJS_TOK" "https://firestore.googleapis.com/v1/projects/$PJS_PROJECT/databases/(default)/documents/config/akwam" || true)
+            if printf '%s' "$D" | jq -e '.fields' >/dev/null 2>&1; then
+              ST=$(printf '%s' "$D" | jq -r '.fields.nameState.stringValue // ""')
+              ON=$(printf '%s' "$D" | jq -r '.fields.nameOn.booleanValue // false')
+              RQ=$(printf '%s' "$D" | jq -r '.fields.nameReq.stringValue // ""')
+              SRC=firestore
+            fi
+          fi
+          if [ -z "$SRC" ]; then
+            # فايربيز مش رادة (429/شبكة): نفس البوابة من نسخة المستودع اللي الحراس بتحدثها مع كل قراءة ناجحة
+            if [ -f tools/cfg_lastgood.json ]; then
+              ST=$(jq -r '.nameState // ""' tools/cfg_lastgood.json 2>/dev/null || echo "")
+              ON=$(jq -r '.nameOn // false' tools/cfg_lastgood.json 2>/dev/null || echo false)
+              RQ=$(jq -r '.nameReq // ""' tools/cfg_lastgood.json 2>/dev/null || echo "")
+              SRC="repo:tools/cfg_lastgood.json"
+            fi
+          fi
+          [ -n "$SRC" ] || SRC="none (no Firestore answer and no mirror file)"
+          echo "config from $SRC | nameState=$ST nameOn=$ON hasReq=$([ -n "$RQ" ] && echo y || echo n)"
+          if [ "$ST" = "search" ] && [ -n "$RQ" ]; then
+            gh workflow run akwam.yml -R "$GITHUB_REPOSITORY" --ref main -f mode=card && echo "dispatched TMDb card search"
+          fi
+          if [ "$ON" = "true" ] && [ -n "$RQ" ] && [ "$ST" = "queued" ]; then
+            gh workflow run akwam.yml -R "$GITHUB_REPOSITORY" --ref main -f mode=name && echo "dispatched by-name guard"
+          fi
+      - name: keep the guard-config mirror fresh (repo file the guards read when Firestore is down)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          [ -f tools/cfg_lastgood.json ] || exit 0
+          git config user.name "guard-mirror"; git config user.email "guard@local"
+          git add tools/cfg_lastgood.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "mirror: unchanged"; exit 0; }
+          git commit -qm "guard cfg mirror: config/akwam -> tools/cfg_lastgood.json"
+          for i in 1 2 3; do
+            git push -q "https://x:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" HEAD:main && { echo "mirror pushed"; exit 0; }
+            git fetch -q origin main || true
+            git rebase -q origin/main >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1 || true
+            sleep $((i * 3))
+          done
+          echo "mirror push failed (kept for next run)"
+      - name: self-heal (retry on latest main)
+        if: failure()
+        env:
+          SH_INPUTS: ${{ toJSON(github.event.inputs) }}
+        run: |
+          set -u
+          . tools/selfheal.sh
+          selfheal_on_fail name_watch.yml
