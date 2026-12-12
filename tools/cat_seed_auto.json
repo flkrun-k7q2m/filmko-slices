@@ -96,18 +96,6 @@
 "src": ""
 },
 {
-"id": "ak63b951d04d",
-"name": "النفس المطمئنة",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 311853,
-"poster": "https://image.tmdb.org/t/p/w500/ThhNhFCIFsYrOtJ2jXkb1ulOd0.jpg",
-"story": "بعد عودته إلى الوطن، يجد طلال نفسه منجرفًا في رحلة نفسية مظلمة، تتلاشى فيها الحدود الفاصلة بين الشعور بالذنب والرغبة ونزعاته المقلقة. ومع عودة المشاعر الدفينة المرتبطة بحب قديم إلى السطح، تزداد قوة الظلام الكامن بداخله. ويُجبر طلال على مواجهة سؤال مرعب: هل يستطيع التحرر من ماضيه، أم أنه سيبتلعه بالكامل؟",
-"page": "https://akwam.ss/series/5912/النفس-المطمئنة",
-"src": "as"
-},
-{
 "id": "ak54bd51f8d2",
 "name": "سستر فخرية",
 "year": "2026",
@@ -4800,30 +4788,6 @@
 "src": "as"
 },
 {
-"id": "akb325d36d08",
-"name": "سيدو وحورية",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 334557,
-"poster": "https://image.tmdb.org/t/p/w500/m3T7s4KkbB7RWo3nXkQ2NQevW1W.jpg",
-"story": "يقرر سيدو التكفل بحفيدته حورية بعد وفاة أمها المفاجئة. في فصلهما الجديد معا، يضطر كلاهما للاعتماد على بعضهما للتعافي من الفقد، ومن شبح يطل بظله القاتم من الماضي.",
-"page": "https://akwam.ss/series/5847/سيدو-وحورية",
-"src": "as"
-},
-{
-"id": "ak997d5bae16",
-"name": "خمسين خمسين",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293991,
-"poster": "https://image.tmdb.org/t/p/w500/kqafxAeXY5TTrYHh9rUHO4ju3rN.jpg",
-"story": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
-"page": "https://akwam.ss/series/5743/خمسين-خمسين",
-"src": "as"
-},
-{
 "id": "ak9e4a731482",
 "name": "سقف الوالد",
 "year": "2024",
@@ -5268,6 +5232,18 @@
 "src": "fm"
 },
 {
+"id": "ak81fb83401b",
+"name": "Permafrost",
+"year": "2026",
+"type": "movie",
+"section": "fo_movie",
+"tmdb": 1625106,
+"poster": "https://image.tmdb.org/t/p/w500/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
+"story": "في إطار من الأكشن والكوميديا السوداء، يجد شرطيان سويديان متناقضان تماماً في الطباع وأسلوب العمل — المحققة الصارمة \"آن وايلدينغ\" والمحقق الفوضوي \"ماركوس تيل\" — نفسيهما مجبرين على التعاون معاً عندما تتقاطع تحقيقاتهما المنفصلة لتكشف عن مؤامرة خطيرة.",
+"page": "https://akwam.ss/movie/11802/permafrost",
+"src": "fm"
+},
+{
 "id": "ak4c85aa157c",
 "name": "عنبر الموت",
 "year": "2026",
@@ -5395,7 +5371,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري مثير يدور حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، وتدفع الشخصيات إلى مواقف حرجة تكشف عن أسرار خفية وتغير مجرى الأحداث",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسرارًا خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -5448,6 +5424,42 @@
 "src": "as"
 },
 {
+"id": "ak63b951d04d",
+"name": "النفس المطمئنة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 311853,
+"poster": "https://image.tmdb.org/t/p/w500/ThhNhFCIFsYrOtJ2jXkb1ulOd0.jpg",
+"story": "بعد عودته إلى الوطن، يجد طلال نفسه منجرفًا في رحلة نفسية مظلمة، تتلاشى فيها الحدود الفاصلة بين الشعور بالذنب والرغبة ونزعاته المقلقة. ومع عودة المشاعر الدفينة المرتبطة بحب قديم إلى السطح، تزداد قوة الظلام الكامن بداخله. ويُجبر طلال على مواجهة سؤال مرعب: هل يستطيع التحرر من ماضيه، أم أنه سيبتلعه بالكامل؟",
+"page": "https://akwam.ss/series/5912/النفس-المطمئنة",
+"src": "as"
+},
+{
+"id": "akb325d36d08",
+"name": "سيدو وحورية",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 334557,
+"poster": "https://image.tmdb.org/t/p/w500/m3T7s4KkbB7RWo3nXkQ2NQevW1W.jpg",
+"story": "يقرر سيدو التكفل بحفيدته حورية بعد وفاة أمها المفاجئة. في فصلهما الجديد معا، يضطر كلاهما للاعتماد على بعضهما للتعافي من الفقد، ومن شبح يطل بظله القاتم من الماضي.",
+"page": "https://akwam.ss/series/5847/سيدو-وحورية",
+"src": "as"
+},
+{
+"id": "ak997d5bae16",
+"name": "خمسين خمسين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293991,
+"poster": "https://image.tmdb.org/t/p/w500/jal1qi1CyqhtnMnBMdd1xZvHiLG.jpg",
+"story": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
+"page": "https://akwam.ss/series/5743/خمسين-خمسين",
+"src": "as"
+},
+{
 "id": "ak27b26834f9",
 "name": "NCIS: Origins",
 "year": "2024",
@@ -5455,7 +5467,7 @@
 "section": "fo_series",
 "tmdb": 243006,
 "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
-"story": "في عام 1991، قبل سنوات من أحداث مسلسل NCIS، بدأ ليروي جيثرو جيبس مسيرته المهنية كعميل خاص حديث العهد في مكتب مركز NCIS كامب بندلتون الناشئ، حيث شق طريقه ضمن فريق شجاع ومتنوع بقيادة أسطورة NCIS مايك فرانكس.",
+"story": "في عام 1991، قبل سنوات من أحداث NCIS، بدأ Leroy Jethro Gibbs حياته المهنية كعميل خاص حديث العهد في مكتب NCIS Camp Pendleton الناشئ، حيث شكّل مكانه في فريق شجاع متقلب بقيادة أسطورة NCIS مايك فرانكس.",
 "page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
 "src": "fs"
 },
@@ -5467,7 +5479,7 @@
 "section": "fo_series",
 "tmdb": 319800,
 "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-"story": "يعود العميل الخاص سام حنا إلى مسقط رأسه في مدينة نيويورك إلى المكتب الميداني لمكتب التحقيقات البحري الخاص بالجرائم (NCIS) ويتشارك مع العميل الماكر نيك شافر للمساعدة في قيادة فريق جديد حيث يُكلفان بمهام عالية المخاطر للدفاع عن إحدى أهم المدن والموانئ في العالم.",
+"story": "يعود العميل الخاص Sam Hanna إلى مسقط رأسه في مدينة نيويورك إلى المكتب الميداني لـ NCIS ويتعاون مع العميل الشرير Nick Schaeffer للمساعدة في قيادة فريق جديد حيث يتم تكليفهم بمهام عالية المخاطر للدفاع عن واحدة من أكثر المدن والموانئ حيوية في العالم.",
 "page": "https://akwam.ss/series/5838/ncis-new-york",
 "src": "fs"
 },
@@ -5479,7 +5491,7 @@
 "section": "fo_series",
 "tmdb": 226285,
 "poster": "https://image.tmdb.org/t/p/w500/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
-"story": "بعد مسيرتها المهنية الناجحة في شيكاغو، تستخدم إلسبيث تاسشوني، وهي محامية ذكية ولكنها غير تقليدية، وجهة نظرها الفريدة لتقديم ملاحظات فريدة وإيقاع المجرمين الأذكياء في شرك بالتعاون مع شرطة نيويورك.",
+"story": "بعد مسيرتها المهنية الناجحة في شيكاغو، تستخدم Elsbeth Tascioni، المحامية الذكية ولكن غير التقليدية، وجهة نظرها الفريدة لتقديم ملاحظات فريدة ومحاصرة المجرمين اللامعين جنبًا إلى جنب مع شرطة نيويورك.",
 "page": "https://akwam.ss/series/5843/elsbeth-الموسم-الرابع",
 "src": "fs"
 },
@@ -5491,7 +5503,7 @@
 "section": "fo_series",
 "tmdb": 125935,
 "poster": "https://image.tmdb.org/t/p/w500/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
-"story": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
+"story": "في هذه الكوميديا ​​​​في مكان العمل، يتم جمع مجموعة من المعلمين المتفانين والمتحمسين - ومدير أصم قليلاً - معًا في مدرسة عامة في فيلادلفيا، حيث، على الرغم من الصعوبات المكدسة ضدهم، فإنهم مصممون على مساعدة طلابهم على النجاح في الحياة. على الرغم من أن عدد هؤلاء الموظفين الحكوميين المذهلين قد يكون أقل عددًا ويعانون من نقص التمويل، إلا أنهم يحبون ما يفعلونه - حتى لو كانوا لا يحبون موقف المنطقة التعليمية الأقل من ممتاز تجاه تعليم الأطفال.",
 "page": "https://akwam.ss/series/5834/abbott-elementary-الموسم-السادس",
 "src": "fs"
 },
@@ -5515,7 +5527,7 @@
 "section": "fo_series",
 "tmdb": 87775,
 "poster": "https://image.tmdb.org/t/p/w500/gySXt3oUJwsdgmg6qIvINIxWG1t.jpg",
-"story": "In this hidden camera prank show, celebrities are transformed by a team of special effects artists to go undercover as substitute teachers to surprise a class of unsuspecting students. A $25,000 donation will be made to each school.",
+"story": "في عرض الكاميرا الخفية هذا، يتم تحويل المشاهير على يد فريق من فناني المؤثرات الخاصة ليتخفوا كمدرسين بديلين لمفاجأة فصل من الطلاب المطمئنين. سيتم التبرع بمبلغ 25000 دولار لكل مدرسة.",
 "page": "https://akwam.ss/series/5992/the-substitute",
 "src": "fs"
 },
@@ -5551,7 +5563,7 @@
 "section": "fo_series",
 "tmdb": 154521,
 "poster": "https://image.tmdb.org/t/p/w500/g1U84qP4B4Y51tU0El8Y6s30KE2.jpg",
-"story": "The family you know and love is here with a brand new series, giving an all-access pass into their lives. Kris, Kourtney, Kim, Khloé, Kendall, and Kylie bring the cameras back to reveal the truth behind the headlines. From the intense pressures of running billion-dollar businesses to the hilarious joys of playtime and school drop-offs, this series brings viewers into the fold with a rivetingly honest story of love & life in the spotlight.",
+"story": "العائلة التي تعرفها وتحبها موجودة هنا مع سلسلة جديدة تمامًا، مما يمنحهم تصريح دخول شامل إلى حياتهم. يعيد كريس وكورتني وكيم وكلوي وكيندال وكايلي الكاميرات ليكشفوا الحقيقة وراء العناوين الرئيسية. بدءًا من الضغوط الشديدة الناتجة عن إدارة أعمال تبلغ قيمتها مليارات الدولارات وحتى أوقات اللعب المضحكة والانقطاع عن المدرسة، يجلب هذا المسلسل المشاهدين إلى الحظيرة بقصة صادقة ومثيرة للاهتمام عن الحب والحياة في دائرة الضوء.",
 "page": "https://akwam.ss/series/5939/the-kardashians-الموسم-الثامن",
 "src": "fs"
 },
@@ -5563,7 +5575,7 @@
 "section": "fo_series",
 "tmdb": 313630,
 "poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
-"story": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t exactly an option. Together, they navigate modern society and their daughter dating a human.",
+"story": "تشارلز وليز زوجان ساحران ومتزوجان من مصاصي الدماء يبلغان من العمر 500 عام، وقد استمرت علاقتهما لعدة قرون، لأن الطلاق، كمصاصي دماء، ليس خيارًا تمامًا. يتنقلون معًا في المجتمع الحديث وتواعد ابنتهم إنسانًا.",
 "page": "https://akwam.ss/series/5844/eternally-yours",
 "src": "fs"
 },
@@ -5611,7 +5623,7 @@
 "section": "fo_series",
 "tmdb": 336108,
 "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-"story": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
+"story": "بعد أن سئم \"غابرييل\" من الإفلاس ودفنه في ديون عائلته، يميل إلى الوقوع مع أصدقائه المحتالين الذين يرتكبون عمليات احتيال عبر الإنترنت ويعيشون حياة مترفة.",
 "page": "https://akwam.ss/series/6036/rauls",
 "src": "fs"
 },
@@ -5623,7 +5635,7 @@
 "section": "fo_series",
 "tmdb": 132503,
 "poster": "https://image.tmdb.org/t/p/w500/elCuEABSrL7rGKwvTUB0xvGiBRr.jpg",
-"story": "In 1972, Karl Lagerfeld is an unknown 38-year-old designer of ready-to-wear fashion, largely unknown to the public. His encounter with the young Jacques de Bascher, an ambitious and seductive dandy, changes everything.",
+"story": "في عام 1972، أصبح كارل لاغرفيلد مصممًا غير معروف للأزياء الجاهزة يبلغ من العمر 38 عامًا، وغير معروف إلى حد كبير لدى الجمهور. لقاءه مع الشاب جاك دي باشر، المتأنق الطموح والمغري، يغير كل شيء.",
 "page": "https://akwam.ss/series/6035/becoming-karl-lagerfeld",
 "src": "fs"
 },
@@ -5659,7 +5671,7 @@
 "section": "fo_series",
 "tmdb": 295778,
 "poster": "https://image.tmdb.org/t/p/w500/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
-"story": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way.",
+"story": "يجتمع \"جي دي\" و\"ترك\" معًا للمرة الأولى منذ فترة طويلة، لقد تغير الطب، وتغير المتدربون، لكن صداقتهم الودية صمدت أمام اختبار الزمن. تبحر الشخصيات الجديدة والقديمة في مياه القلب المقدس بالضحك والقلب وبعض المفاجآت على طول الطريق.",
 "page": "https://akwam.ss/series/5804/scrubs-الموسم-الثاني",
 "src": "fs"
 },
@@ -5719,7 +5731,7 @@
 "section": "fo_series",
 "tmdb": 338215,
 "poster": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-"story": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+"story": "1989 في بولندا الديمقراطية الجديدة. يجب على سجين متشدد وسياسي صاعد أن يتسابقا لتجنب إراقة الدماء في سجن مروكي، حيث تموت الطرق القديمة بصعوبة.",
 "page": "https://akwam.ss/series/6025/bunt",
 "src": "fs"
 },
@@ -5736,15 +5748,39 @@
 "src": "fs"
 },
 {
-"id": "ak81fb83401b",
-"name": "Permafrost",
+"id": "aka95f6c19c9",
+"name": "The Mad Pooper",
 "year": "2026",
-"type": "movie",
-"section": "fo_movie",
-"tmdb": 1625106,
-"poster": "https://image.tmdb.org/t/p/w500/c71BpBKqHB8eu3aUG2R48SSGYQq.jpg",
-"story": "في إطار من الأكشن والكوميديا السوداء، يجد شرطيان سويديان متناقضان تماماً في الطباع وأسلوب العمل — المحققة الصارمة \"آن وايلدينغ\" والمحقق الفوضوي \"ماركوس تيل\" — نفسيهما مجبرين على التعاون معاً عندما تتقاطع تحقيقاتهما المنفصلة لتكشف عن مؤامرة خطيرة.",
-"page": "https://akwam.ss/movie/11802/permafrost",
-"src": "fm"
+"type": "series",
+"section": "fo_series",
+"tmdb": 342695,
+"poster": "https://image.tmdb.org/t/p/w500/vZzZiDcTdVjtfAMQeqtKuQZMkNk.jpg",
+"story": "في عام 2017، قلبت عداءة غامضة يُطلق عليها اسم \"Mad Pooper\" حيًا هادئًا في كولورادو سبرينغز رأسًا على عقب بعد أن تم القبض عليها مرارًا وتكرارًا وهي تتغوط في الحديقة الأمامية لمنزل إحدى العائلات، تاركة وراءها سؤالًا ملحًا: من هو Mad Pooper؟",
+"page": "https://akwam.ss/series/6021/the-mad-pooper",
+"src": "fs"
+},
+{
+"id": "akb42c3bc5bf",
+"name": "En diciembre llegaban las brisas",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 340516,
+"poster": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+"story": "هذه قصة حب: الحب بين الأصدقاء. أربع نساء من المجتمع الكولومبي الراقي يتحدين الأعراف ويكتشفن أن الرغبة هي التي تحدد مصيرهن.",
+"page": "https://akwam.ss/series/6019/the-december-breeze",
+"src": "fs"
+},
+{
+"id": "ak6fe1eb7c84",
+"name": "Outlander: Blood of My Blood",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 207484,
+"poster": "https://image.tmdb.org/t/p/w500/tO67V8FhUlGghwttkPkEdUYpCWI.jpg",
+"story": "من ساحات القتال في الحرب العالمية الأولى إلى المرتفعات الوعرة في اسكتلندا في القرن الثامن عشر، يجب على زوجين مقدرين تحدي القوى التي تسعى إلى تمزيقهما، وتتكشف الأمور بطرق مفاجئة وغير متوقعة في هذه الملحمة الرومانسية التي تتكشف عبر الزمن.",
+"page": "https://akwam.ss/series/5767/outlander-blood-of-my-blood-الموسم-الثاني-1",
+"src": "fs"
 }
 ]
