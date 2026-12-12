@@ -4728,30 +4728,6 @@
 "src": "as"
 },
 {
-"id": "ak021d8db324",
-"name": "الفرنساوي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 311859,
-"poster": "https://image.tmdb.org/t/p/w500/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
-"story": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
-"page": "https://akwam.ss/series/5611/الفرنساوي-2",
-"src": "as"
-},
-{
-"id": "akdfa639e84c",
-"name": "K1",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 318335,
-"poster": "https://image.tmdb.org/t/p/w500/tEwl98rRx5Qo4Sg19YXSTeuWEBH.jpg",
-"story": "يتبع وحدة شرطة نخبوية تسافر عبر المغرب لملاحقة الجريمة المنظمة، بينما يواجه أفرادها صراعات شخصية تُشكّلهم ليصبحوا شخصيات إنسانية وعاطفية بعمق وتعاطف.",
-"page": "https://akwam.ss/series/5552/k1",
-"src": "as"
-},
-{
 "id": "ake4cb9548b9",
 "name": "الصديق",
 "year": "2026",
@@ -5064,42 +5040,6 @@
 "src": "fs"
 },
 {
-"id": "akb394642940",
-"name": "Tuiskoms",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 283579,
-"poster": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
-"story": "بعد سلسلة من الأحداث المؤسفة، تقرر \"فلير\" الحزينة على خسارة لا تُعوّض أن تعود مع ابنتها إلى مسقط رأسها للبحث عن معنًى جديد لوجودها في الحياة.",
-"page": "https://akwam.ss/series/6037/tuiskoms-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak68c3a921d8",
-"name": "Rauls",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 336108,
-"poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-"story": "بعد أن سئم \"غابرييل\" من الإفلاس ودفنه في ديون عائلته، يميل إلى الوقوع مع أصدقائه المحتالين الذين يرتكبون عمليات احتيال عبر الإنترنت ويعيشون حياة مترفة.",
-"page": "https://akwam.ss/series/6036/rauls",
-"src": "fs"
-},
-{
-"id": "ak34fabd41ab",
-"name": "Becoming Karl Lagerfeld",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 132503,
-"poster": "https://image.tmdb.org/t/p/w500/elCuEABSrL7rGKwvTUB0xvGiBRr.jpg",
-"story": "في عام 1972، أصبح كارل لاغرفيلد مصممًا غير معروف للأزياء الجاهزة يبلغ من العمر 38 عامًا، وغير معروف إلى حد كبير لدى الجمهور. لقاءه مع الشاب جاك دي باشر، المتأنق الطموح والمغري، يغير كل شيء.",
-"page": "https://akwam.ss/series/6035/becoming-karl-lagerfeld",
-"src": "fs"
-},
-{
 "id": "ak18ca1de0a5",
 "name": "The Murder of JonBenét Ramsey",
 "year": "2026",
@@ -5205,66 +5145,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/z735sEIxxxa71YjMO4EPCWNb5Me.jpg",
 "story": "عندما تنهار حياتها التي بنتها بعناية، تعود \"أليسيا\" إلى ممارسة القانون مجددًا، وتكتشف أنّ إعادة بناء مسيرتها تعني أيضًا إعادة تعريف ذاتها.",
 "page": "https://akwam.ss/series/5954/la-ley-de-alicia",
-"src": "fs"
-},
-{
-"id": "ak1ff554c486",
-"name": "The Kardashians",
-"year": "2022",
-"type": "series",
-"section": "fo_series",
-"tmdb": 154521,
-"poster": "https://image.tmdb.org/t/p/w500/g1U84qP4B4Y51tU0El8Y6s30KE2.jpg",
-"story": "العائلة التي تعرفها وتحبها موجودة هنا مع سلسلة جديدة تمامًا، مما يمنحهم تصريح دخول شامل إلى حياتهم. يعيد كريس وكورتني وكيم وكلوي وكيندال وكايلي الكاميرات ليكشفوا الحقيقة وراء العناوين الرئيسية. بدءًا من الضغوط الشديدة الناتجة عن إدارة أعمال تبلغ قيمتها مليارات الدولارات وحتى أوقات اللعب المضحكة والانقطاع عن المدرسة، يجلب هذا المسلسل المشاهدين إلى الحظيرة بقصة صادقة ومثيرة للاهتمام عن الحب والحياة في دائرة الضوء.",
-"page": "https://akwam.ss/series/5939/the-kardashians-الموسم-الثامن",
-"src": "fs"
-},
-{
-"id": "akceb528bd9c",
-"name": "Eternally Yours",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 313630,
-"poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
-"story": "تشارلز وليز زوجان ساحران ومتزوجان من مصاصي الدماء يبلغان من العمر 500 عام، وقد استمرت علاقتهما لعدة قرون، لأن الطلاق، كمصاصي دماء، ليس خيارًا تمامًا. يتنقلون معًا في المجتمع الحديث وتواعد ابنتهم إنسانًا.",
-"page": "https://akwam.ss/series/5844/eternally-yours",
-"src": "fs"
-},
-{
-"id": "ak2685dab9a9",
-"name": "Dexter: Resurrection",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 259909,
-"poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-"story": "يستيقظ دكستر مورغان من غيبوبته ليجد هاريسون قد اختفى دون أثر. يدرك دكستر وطأة ما حمّله ابنه، فينطلق إلى مدينة نيويورك، عازمًا على العثور عليه وتصحيح الأمور. لكن طي صفحة الماضي لن يكون سهلًا. عندما يصل أنجيل باتيستا من ميامي مترو بأسئلة، يدرك دكستر أن ماضيه يلاحقه بسرعة. وبينما يشق الأب والابن طريقهما في ظلام المدينة التي لا تنام، يجدان نفسيهما في وضع أعمق مما كانا يتخيلان - وأن المخرج الوحيد هو التعاون.",
-"page": "https://akwam.ss/series/5916/dexter-resurrection-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak3a631c79df",
-"name": "12 12 12",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 254630,
-"poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-"story": "عملية السرقة يُخطط لها في 12 شهراً، وتُنفذ في 12 ساعة، وما لم يُقبض على اللص خلال 12 يوماً، فلن يُقبض عليه إطلاقاً. عبر ثلاثة إطارات زمنية مثيرة، عميل \"إف بي آي\" ومجرم محترم يتواجهان في لعبة مطاردة قاتلة في شتى أنحاء \"أوروبا\".",
-"page": "https://akwam.ss/series/5962/12-12-12",
-"src": "fs"
-},
-{
-"id": "ak5caef6b570",
-"name": "Percy Jackson and the Olympians",
-"year": "2023",
-"type": "series",
-"section": "fo_series",
-"tmdb": 103540,
-"poster": "https://image.tmdb.org/t/p/w500/c9loCTYWZpzYBTJBvE3DtRw4DBb.jpg",
-"story": "يبحر \"بيرسي جاكسون\" إلى \"بحر الوحوش\" لإغاثة صديقه \"غروفر\" وإنقاذ المعسكر.",
-"page": "https://akwam.ss/series/5985/percy-jackson-and-the-olympians-الموسم-الثالث",
 "src": "fs"
 },
 {
@@ -5395,7 +5275,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري مثير يدور حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، وتدفع الشخصيات إلى مواقف حرجة تكشف أسرارًا خفية وتغير مجرى الأحداث",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -5491,7 +5371,7 @@
 "section": "ar_series",
 "tmdb": 329210,
 "poster": "https://image.tmdb.org/t/p/w500/hewGVdO1hDSKyNhkRnR6jfrf5QU.jpg",
-"story": "تدور أحداث العمل حول أب متسلط يفرض على أولاده البقاء في منزله إذا أرادوا الزواج، وبالتالي يضطر الأبناء المتزوجون إلى العيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف الكوميدية.",
+"story": "تدور أحداث العمل حول أب متسلط يفرض على أولاده البقاء في منزله إذا أرادوا الزواج، فيضطر الأبناء المتزوجون للعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف الكوميدية.",
 "page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
 "src": "as"
 },
@@ -5551,7 +5431,7 @@
 "section": "ar_series",
 "tmdb": 339219,
 "poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
-"story": "تدور أحداث مسلسل \"القلبة\" في عام 2014 على الحدود السورية التركية، حيث يلتقي جندي سوري في مهمة سرية بطبيب من المعارضة تاه عن طريقه. ويجد كلاهما نفسهما محاصرين داخل كوخ طيني مهجور بسبب القصف العنيف في الخارج. تُجبرهم الجدران الضيقة للمكان على مواجهة نفسية وإنسانية تتجاوز خلافاتهم السياسية، حتى تقتحم امرأة غامضة المكان بشكل غير متوقع، فتقلب الأحداث رأسًا على عقب وتكشف عن حقائق صادمة حول السر الحقيقي وراء مهمة الجندي.",
+"story": "تدور أحداث مسلسل \"كلبة\" عام 2014 على الحدود السورية التركية، حيث يلتقي جندي سوري في مهمة سرية بطبيب معارض ضل طريقه. يجد كلاهما نفسيهما محاصرين داخل كوخ طيني مهجور بسبب القصف العنيف في الخارج. تجبرهم أسوار المكان الضيقة على مواجهة نفسية وإنسانية تتجاوز خلافاتهم السياسية، حتى تقتحمهم امرأة غامضة بشكل غير متوقع، فتقلب الأحداث رأسًا على عقب وتكشف حقائق صادمة عن السر الحقيقي وراء مهمة الجندي.",
 "page": "https://akwam.ss/series/5787/كولبة",
 "src": "as"
 },
@@ -5671,7 +5551,7 @@
 "section": "ar_series",
 "tmdb": 248805,
 "poster": "https://image.tmdb.org/t/p/w500/8BQusLAK0wICwFjwqGyAdmBSMrC.jpg",
-"story": "قصة آسرة لثلاثة إخوة فرقهم الاختيارات التي اتخذوها، حيث تظهر الجروح المدفونة منذ فترة طويلة لتصطدم بحاضر يحكمه الإجرام والإدمان والانتقام.",
+"story": "قصة مؤثرة لثلاثة أشقاء تمزقهم الاختيارات التي اتخذوها، حيث تعود الجروح المدفونة منذ فترة طويلة إلى الظهور لتتصادم مع حاضر تحكمه الجريمة والإدمان والانتقام.",
 "page": "https://akwam.ss/series/5484/البراني",
 "src": "as"
 },
@@ -5685,6 +5565,30 @@
 "poster": "https://image.tmdb.org/t/p/w500/5Fj7gDqNWcslqwDYwlYYPGPYhGG.jpg",
 "story": "يروي العمل قصة حب تجمع بين ابنة سفير ورجل فقير، تفرق بينهما الظروف، قبل أن يجتمعا مجددًا بعد سنوات ويتجدد حبهما.",
 "page": "https://akwam.ss/series/5203/ليل",
+"src": "as"
+},
+{
+"id": "ak021d8db324",
+"name": "الفرنساوي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 311859,
+"poster": "https://image.tmdb.org/t/p/w500/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
+"story": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
+"page": "https://akwam.ss/series/5611/الفرنساوي-2",
+"src": "as"
+},
+{
+"id": "akdfa639e84c",
+"name": "K1",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 318335,
+"poster": "https://image.tmdb.org/t/p/w500/tEwl98rRx5Qo4Sg19YXSTeuWEBH.jpg",
+"story": "يتبع وحدة شرطة نخبوية تسافر عبر المغرب لملاحقة الجريمة المنظمة، بينما يواجه أفرادها صراعات شخصية تُشكّلهم ليصبحوا شخصيات إنسانية وعاطفية بعمق وتعاطف.",
+"page": "https://akwam.ss/series/5552/k1",
 "src": "as"
 },
 {
@@ -5707,7 +5611,7 @@
 "section": "fo_series",
 "tmdb": 202297,
 "poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-"story": "يسعى السجين الشاب بودي دونوفان إلى التكفير عن ذنوبه والحصول على تخفيف لعقوبة السجن، فينضم إلى برنامج مكافحة الحرائق الذي يعيده إلى مسقط رأسه الصغيرة في شمال كاليفورنيا، حيث يعمل هو وسجناء آخرون جنبًا إلى جنب مع رجال إطفاء نخبة لإخماد الحرائق الهائلة في جميع أنحاء المنطقة.",
+"story": "سعيًا للخلاص وعقوبة سجن قصيرة، ينضم المدان الشاب بودي دونوفان إلى برنامج مكافحة الحرائق الذي يعيده إلى مسقط رأسه الصغير في شمال كاليفورنيا، حيث يعمل هو وسجناء آخرون جنبًا إلى جنب مع نخبة رجال الإطفاء لإطفاء الحرائق الهائلة في جميع أنحاء المنطقة.",
 "page": "https://akwam.ss/series/5862/fire-country-الموسم-الثاني",
 "src": "fs"
 },
@@ -5719,7 +5623,7 @@
 "section": "fo_series",
 "tmdb": 243006,
 "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
-"story": "في عام 1991، قبل سنوات من أحداث مسلسل NCIS، بدأ ليروي جيثرو جيبس مسيرته المهنية كعميل خاص حديث العهد في مكتب مركز NCIS كامب بندلتون الناشئ، حيث رسّخ مكانته في فريق شجاع ومتنوع بقيادة أسطورة NCIS مايك فرانكس.",
+"story": "في عام 1991، قبل سنوات من أحداث NCIS، بدأ Leroy Jethro Gibbs حياته المهنية كعميل خاص حديث العهد في مكتب NCIS Camp Pendleton الناشئ، حيث شكّل مكانه في فريق شجاع متقلب بقيادة أسطورة NCIS مايك فرانكس.",
 "page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
 "src": "fs"
 },
@@ -5731,7 +5635,7 @@
 "section": "fo_series",
 "tmdb": 319800,
 "poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-"story": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to help lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world.",
+"story": "يعود العميل الخاص Sam Hanna إلى مسقط رأسه في مدينة نيويورك إلى المكتب الميداني لـ NCIS ويتعاون مع العميل الشرير Nick Schaeffer للمساعدة في قيادة فريق جديد حيث يتم تكليفهم بمهام عالية المخاطر للدفاع عن واحدة من أكثر المدن والموانئ حيوية في العالم.",
 "page": "https://akwam.ss/series/5838/ncis-new-york",
 "src": "fs"
 },
@@ -5743,7 +5647,7 @@
 "section": "fo_series",
 "tmdb": 226285,
 "poster": "https://image.tmdb.org/t/p/w500/7lnNSbT90qwtrn1h9TvEkVFMz2P.jpg",
-"story": "After her successful career in Chicago, Elsbeth Tascioni, an astute but unconventional attorney, utilizes her singular point of view to make unique observations and corner brilliant criminals alongside the NYPD.",
+"story": "بعد مسيرتها المهنية الناجحة في شيكاغو، تستخدم Elsbeth Tascioni، المحامية الذكية ولكن غير التقليدية، وجهة نظرها الفريدة لتقديم ملاحظات فريدة ومحاصرة المجرمين اللامعين جنبًا إلى جنب مع شرطة نيويورك.",
 "page": "https://akwam.ss/series/5843/elsbeth-الموسم-الرابع",
 "src": "fs"
 },
@@ -5755,7 +5659,7 @@
 "section": "fo_series",
 "tmdb": 125935,
 "poster": "https://image.tmdb.org/t/p/w500/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
-"story": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
+"story": "في هذه الكوميديا ​​​​في مكان العمل، يتم جمع مجموعة من المعلمين المتفانين والمتحمسين - ومدير أصم قليلاً - معًا في مدرسة عامة في فيلادلفيا، حيث، على الرغم من الصعوبات المكدسة ضدهم، فإنهم مصممون على مساعدة طلابهم على النجاح في الحياة. على الرغم من أن عدد هؤلاء الموظفين الحكوميين المذهلين قد يكون أقل عددًا ويعانون من نقص التمويل، إلا أنهم يحبون ما يفعلونه - حتى لو كانوا لا يحبون موقف المنطقة التعليمية الأقل من ممتاز تجاه تعليم الأطفال.",
 "page": "https://akwam.ss/series/5834/abbott-elementary-الموسم-السادس",
 "src": "fs"
 },
@@ -5779,7 +5683,7 @@
 "section": "fo_series",
 "tmdb": 87775,
 "poster": "https://image.tmdb.org/t/p/w500/gySXt3oUJwsdgmg6qIvINIxWG1t.jpg",
-"story": "In this hidden camera prank show, celebrities are transformed by a team of special effects artists to go undercover as substitute teachers to surprise a class of unsuspecting students. A $25,000 donation will be made to each school.",
+"story": "في عرض الكاميرا الخفية هذا، يتم تحويل المشاهير على يد فريق من فناني المؤثرات الخاصة ليتخفوا كمدرسين بديلين لمفاجأة فصل من الطلاب المطمئنين. سيتم التبرع بمبلغ 25000 دولار لكل مدرسة.",
 "page": "https://akwam.ss/series/5992/the-substitute",
 "src": "fs"
 },
@@ -5793,6 +5697,102 @@
 "poster": "https://image.tmdb.org/t/p/w500/dQwzdwQxkONKtzzB3r4Fr9JF1Ij.jpg",
 "story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
 "page": "https://akwam.ss/series/5917/nocturne",
+"src": "fs"
+},
+{
+"id": "ak5caef6b570",
+"name": "Percy Jackson and the Olympians",
+"year": "2023",
+"type": "series",
+"section": "fo_series",
+"tmdb": 103540,
+"poster": "https://image.tmdb.org/t/p/w500/c9loCTYWZpzYBTJBvE3DtRw4DBb.jpg",
+"story": "يبحر \"بيرسي جاكسون\" إلى \"بحر الوحوش\" لإغاثة صديقه \"غروفر\" وإنقاذ المعسكر.",
+"page": "https://akwam.ss/series/5985/percy-jackson-and-the-olympians-الموسم-الثالث",
+"src": "fs"
+},
+{
+"id": "ak1ff554c486",
+"name": "The Kardashians",
+"year": "2022",
+"type": "series",
+"section": "fo_series",
+"tmdb": 154521,
+"poster": "https://image.tmdb.org/t/p/w500/g1U84qP4B4Y51tU0El8Y6s30KE2.jpg",
+"story": "العائلة التي تعرفها وتحبها موجودة هنا مع سلسلة جديدة تمامًا، مما يمنحهم تصريح دخول شامل إلى حياتهم. يعيد كريس وكورتني وكيم وكلوي وكيندال وكايلي الكاميرات ليكشفوا الحقيقة وراء العناوين الرئيسية. بدءًا من الضغوط الشديدة الناتجة عن إدارة أعمال تبلغ قيمتها مليارات الدولارات وحتى أوقات اللعب المضحكة والانقطاع عن المدرسة، يجلب هذا المسلسل المشاهدين إلى الحظيرة بقصة صادقة ومثيرة للاهتمام عن الحب والحياة في دائرة الضوء.",
+"page": "https://akwam.ss/series/5939/the-kardashians-الموسم-الثامن",
+"src": "fs"
+},
+{
+"id": "akceb528bd9c",
+"name": "Eternally Yours",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 313630,
+"poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+"story": "تشارلز وليز زوجان ساحران ومتزوجان من مصاصي الدماء يبلغان من العمر 500 عام، وقد استمرت علاقتهما لعدة قرون، لأن الطلاق، كمصاصي دماء، ليس خيارًا تمامًا. يتنقلون معًا في المجتمع الحديث وتواعد ابنتهم إنسانًا.",
+"page": "https://akwam.ss/series/5844/eternally-yours",
+"src": "fs"
+},
+{
+"id": "ak2685dab9a9",
+"name": "Dexter: Resurrection",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 259909,
+"poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+"story": "يستيقظ دكستر مورغان من غيبوبته ليجد هاريسون قد اختفى دون أثر. يدرك دكستر وطأة ما حمّله ابنه، فينطلق إلى مدينة نيويورك، عازمًا على العثور عليه وتصحيح الأمور. لكن طي صفحة الماضي لن يكون سهلًا. عندما يصل أنجيل باتيستا من ميامي مترو بأسئلة، يدرك دكستر أن ماضيه يلاحقه بسرعة. وبينما يشق الأب والابن طريقهما في ظلام المدينة التي لا تنام، يجدان نفسيهما في وضع أعمق مما كانا يتخيلان - وأن المخرج الوحيد هو التعاون.",
+"page": "https://akwam.ss/series/5916/dexter-resurrection-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak3a631c79df",
+"name": "12 12 12",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 254630,
+"poster": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+"story": "عملية السرقة يُخطط لها في 12 شهراً، وتُنفذ في 12 ساعة، وما لم يُقبض على اللص خلال 12 يوماً، فلن يُقبض عليه إطلاقاً. عبر ثلاثة إطارات زمنية مثيرة، عميل \"إف بي آي\" ومجرم محترم يتواجهان في لعبة مطاردة قاتلة في شتى أنحاء \"أوروبا\".",
+"page": "https://akwam.ss/series/5962/12-12-12",
+"src": "fs"
+},
+{
+"id": "akb394642940",
+"name": "Tuiskoms",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 283579,
+"poster": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
+"story": "بعد سلسلة من الأحداث المؤسفة، تقرر \"فلير\" الحزينة على خسارة لا تُعوّض أن تعود مع ابنتها إلى مسقط رأسها للبحث عن معنًى جديد لوجودها في الحياة.",
+"page": "https://akwam.ss/series/6037/tuiskoms-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak68c3a921d8",
+"name": "Rauls",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 336108,
+"poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+"story": "بعد أن سئم \"غابرييل\" من الإفلاس ودفنه في ديون عائلته، يميل إلى الوقوع مع أصدقائه المحتالين الذين يرتكبون عمليات احتيال عبر الإنترنت ويعيشون حياة مترفة.",
+"page": "https://akwam.ss/series/6036/rauls",
+"src": "fs"
+},
+{
+"id": "ak34fabd41ab",
+"name": "Becoming Karl Lagerfeld",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 132503,
+"poster": "https://image.tmdb.org/t/p/w500/elCuEABSrL7rGKwvTUB0xvGiBRr.jpg",
+"story": "في عام 1972، أصبح كارل لاغرفيلد مصممًا غير معروف للأزياء الجاهزة يبلغ من العمر 38 عامًا، وغير معروف إلى حد كبير لدى الجمهور. لقاءه مع الشاب جاك دي باشر، المتأنق الطموح والمغري، يغير كل شيء.",
+"page": "https://akwam.ss/series/6035/becoming-karl-lagerfeld",
 "src": "fs"
 }
 ]
