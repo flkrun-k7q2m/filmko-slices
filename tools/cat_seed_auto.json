@@ -5040,30 +5040,6 @@
 "src": "fm"
 },
 {
-"id": "ak666f881aec",
-"name": "تحت السن",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293421,
-"poster": "https://image.tmdb.org/t/p/w500/yRXS84CV4CpyoDKeErHz5mBAjkY.jpg",
-"story": "عند اختفاء طالبة في مدرسة للبنات، تبدأ الأسرار بالتسرب من بين الجدران. تتردد أصداء همسات الهوس والغيرة والخيانة في أروقة المدرسة ويتوجب على فتاة واحدة أن تشق طريقها عبر متاهة من الأكاذيب لكشف الحقيقة.",
-"page": "https://akwam.ss/series/5696/تحت-السن-underage",
-"src": "as"
-},
-{
-"id": "ak54bd51f8d2",
-"name": "سستر فخرية",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 324031,
-"poster": "https://image.tmdb.org/t/p/w500/wiG14YKYYw8kqtGUp0HlFOfIiOq.jpg",
-"story": "أتقنت هدى حسين دور الممرضة التي يأتمنها الجميع. لكن حين يهز اكتشاف مرعب في أواخر التسعينيات الكويت، لا يتخيل أحد أن بذرة الكابوس بدأت بين يديها... أو أن الحقيقة تجلس على مائدة المحقق بينما يطاردها بعيدا.",
-"page": "https://akwam.ss/series/5657/سستر-فخرية",
-"src": "as"
-},
-{
 "id": "akba0c69b40a",
 "name": "ممكن",
 "year": "2026",
@@ -5146,6 +5122,54 @@
 "story": "يروي العمل قصة حب تجمع بين ابنة سفير ورجل فقير، تفرق بينهما الظروف، قبل أن يجتمعا مجددًا بعد سنوات ويتجدد حبهما.",
 "page": "https://akwam.ss/series/5203/ليل",
 "src": "as"
+},
+{
+"id": "aka95f6c19c9",
+"name": "The Mad Pooper",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 342695,
+"poster": "https://image.tmdb.org/t/p/w500/vZzZiDcTdVjtfAMQeqtKuQZMkNk.jpg",
+"story": "في عام 2017، قلبت عداءة غامضة يُطلق عليها اسم \"Mad Pooper\" حيًا هادئًا في كولورادو سبرينغز رأسًا على عقب بعد أن تم القبض عليها مرارًا وتكرارًا وهي تتغوط في الحديقة الأمامية لمنزل إحدى العائلات، تاركة وراءها سؤالًا ملحًا: من هو Mad Pooper؟",
+"page": "https://akwam.ss/series/6021/the-mad-pooper",
+"src": "fs"
+},
+{
+"id": "akb42c3bc5bf",
+"name": "En diciembre llegaban las brisas",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 340516,
+"poster": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+"story": "هذه قصة حب: الحب بين الأصدقاء. أربع نساء من المجتمع الكولومبي الراقي يتحدين الأعراف ويكتشفن أن الرغبة هي التي تحدد مصيرهن.",
+"page": "https://akwam.ss/series/6019/the-december-breeze",
+"src": "fs"
+},
+{
+"id": "ak6fe1eb7c84",
+"name": "Outlander: Blood of My Blood",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 207484,
+"poster": "https://image.tmdb.org/t/p/w500/tO67V8FhUlGghwttkPkEdUYpCWI.jpg",
+"story": "من ساحات القتال في الحرب العالمية الأولى إلى المرتفعات الوعرة في اسكتلندا في القرن الثامن عشر، يجب على زوجين مقدرين تحدي القوى التي تسعى إلى تمزيقهما، وتتكشف الأمور بطرق مفاجئة وغير متوقعة في هذه الملحمة الرومانسية التي تتكشف عبر الزمن.",
+"page": "https://akwam.ss/series/5767/outlander-blood-of-my-blood-الموسم-الثاني-1",
+"src": "fs"
+},
+{
+"id": "ak61167214ad",
+"name": "Pride and Prejudice",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 288672,
+"poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+"story": "تتطور الانطباعات الأولى المتسرعة إلى مشاعر أعمق بين \"إليزابيث بينيت\" والسيد \"دارسي\" في هذه النسخة المقتبسة الجديدة التي تظلّ وفية للرواية الكلاسيكية.",
+"page": "https://akwam.ss/series/6014/pride-and-prejudice",
+"src": "fs"
 },
 {
 "id": "ak4c85aa157c",
@@ -5460,6 +5484,30 @@
 "src": "as"
 },
 {
+"id": "ak666f881aec",
+"name": "تحت السن",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293421,
+"poster": "https://image.tmdb.org/t/p/w500/yRXS84CV4CpyoDKeErHz5mBAjkY.jpg",
+"story": "عند اختفاء طالبة في مدرسة للبنات، تبدأ الأسرار بالتسرب من بين الجدران. تتردد أصداء همسات الهوس والغيرة والخيانة في أروقة المدرسة ويتوجب على فتاة واحدة أن تشق طريقها عبر متاهة من الأكاذيب لكشف الحقيقة.",
+"page": "https://akwam.ss/series/5696/تحت-السن-underage",
+"src": "as"
+},
+{
+"id": "ak54bd51f8d2",
+"name": "سستر فخرية",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 324031,
+"poster": "https://image.tmdb.org/t/p/w500/wiG14YKYYw8kqtGUp0HlFOfIiOq.jpg",
+"story": "أتقنت هدى حسين دور الممرضة التي يأتمنها الجميع. لكن حين يهز اكتشاف مرعب في أواخر التسعينيات الكويت، لا يتخيل أحد أن بذرة الكابوس بدأت بين يديها... أو أن الحقيقة تجلس على مائدة المحقق بينما يطاردها بعيدا.",
+"page": "https://akwam.ss/series/5657/سستر-فخرية",
+"src": "as"
+},
+{
 "id": "ak27b26834f9",
 "name": "NCIS: Origins",
 "year": "2024",
@@ -5745,54 +5793,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/z735sEIxxxa71YjMO4EPCWNb5Me.jpg",
 "story": "عندما تنهار حياتها التي بنتها بعناية، تعود \"أليسيا\" إلى ممارسة القانون مجددًا، وتكتشف أنّ إعادة بناء مسيرتها تعني أيضًا إعادة تعريف ذاتها.",
 "page": "https://akwam.ss/series/5954/la-ley-de-alicia",
-"src": "fs"
-},
-{
-"id": "aka95f6c19c9",
-"name": "The Mad Pooper",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 342695,
-"poster": "https://image.tmdb.org/t/p/w500/vZzZiDcTdVjtfAMQeqtKuQZMkNk.jpg",
-"story": "في عام 2017، قلبت عداءة غامضة يُطلق عليها اسم \"Mad Pooper\" حيًا هادئًا في كولورادو سبرينغز رأسًا على عقب بعد أن تم القبض عليها مرارًا وتكرارًا وهي تتغوط في الحديقة الأمامية لمنزل إحدى العائلات، تاركة وراءها سؤالًا ملحًا: من هو Mad Pooper؟",
-"page": "https://akwam.ss/series/6021/the-mad-pooper",
-"src": "fs"
-},
-{
-"id": "akb42c3bc5bf",
-"name": "En diciembre llegaban las brisas",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 340516,
-"poster": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-"story": "هذه قصة حب: الحب بين الأصدقاء. أربع نساء من المجتمع الكولومبي الراقي يتحدين الأعراف ويكتشفن أن الرغبة هي التي تحدد مصيرهن.",
-"page": "https://akwam.ss/series/6019/the-december-breeze",
-"src": "fs"
-},
-{
-"id": "ak6fe1eb7c84",
-"name": "Outlander: Blood of My Blood",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 207484,
-"poster": "https://image.tmdb.org/t/p/w500/tO67V8FhUlGghwttkPkEdUYpCWI.jpg",
-"story": "من ساحات القتال في الحرب العالمية الأولى إلى المرتفعات الوعرة في اسكتلندا في القرن الثامن عشر، يجب على زوجين مقدرين تحدي القوى التي تسعى إلى تمزيقهما، وتتكشف الأمور بطرق مفاجئة وغير متوقعة في هذه الملحمة الرومانسية التي تتكشف عبر الزمن.",
-"page": "https://akwam.ss/series/5767/outlander-blood-of-my-blood-الموسم-الثاني-1",
-"src": "fs"
-},
-{
-"id": "ak61167214ad",
-"name": "Pride and Prejudice",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 288672,
-"poster": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-"story": "تتطور الانطباعات الأولى المتسرعة إلى مشاعر أعمق بين \"إليزابيث بينيت\" والسيد \"دارسي\" في هذه النسخة المقتبسة الجديدة التي تظلّ وفية للرواية الكلاسيكية.",
-"page": "https://akwam.ss/series/6014/pride-and-prejudice",
 "src": "fs"
 }
 ]
