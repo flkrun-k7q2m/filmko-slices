@@ -204,18 +204,6 @@
 "src": "fs"
 },
 {
-"id": "ak09ee26df65",
-"name": "Gordon",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 340280,
-"poster": "https://image.tmdb.org/t/p/w500/xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
-"story": "يتحول \"أنيبال جوردون\" من لص صغير إلى قاتل مُدان في الأرجنتين خلال السبعينيات.",
-"page": "https://akwam.ss/series/5978/gordon",
-"src": "fs"
-},
-{
 "id": "ak4779719a09",
 "name": "La Comtesse de Monte-Cristo",
 "year": "2026",
@@ -324,30 +312,6 @@
 "src": "fs"
 },
 {
-"id": "ak084635c914",
-"name": "ChiaroScuro",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 336243,
-"poster": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg",
-"story": "بعد العثور على جثة في متحف روماني، يجب على خبير فني أن يطبق غرائزه ومهاراته لمساعدة الشرطة في حل لغز مرتبط بماضيه.",
-"page": "https://akwam.ss/series/5953/chiaroscuro",
-"src": "fs"
-},
-{
-"id": "ak11fe7e8079",
-"name": "VisionQuest",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 213375,
-"poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-"story": "في ظل وجود مكافأة على رأسه، يتوجب على \"ڤيجن\" مواجهة طبيعته ومقاومة نفوذ \"أولترون\" ليتمكن من البقاء على قيد الحياة.",
-"page": "https://akwam.ss/series/5854/visionquest-2",
-"src": "fs"
-},
-{
 "id": "ake2354e24d0",
 "name": "The Assassin",
 "year": "2025",
@@ -393,30 +357,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/h1gTM6eEsXqlTh4RykSgM22gIG9.jpg",
 "story": "تريد امرأة شابة من الإينوك بناء مستقبل جديد لنفسها بعد خروج عفوي وعلني للغاية من زواجها. لن يكون الأمر سهلاً في بلدة صغيرة في القطب الشمالي حيث يعرف الجميع عملك.",
 "page": "https://akwam.ss/series/5938/north-of-north-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak220cf715c3",
-"name": "Campus Drivers",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 303044,
-"poster": "https://image.tmdb.org/t/p/w500/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg",
-"story": "تصل لويس إلى بيلروز برفقة ماكس، حب حياتها. أما لاين، مبتكر تطبيق سائقو الحرم الجامعي الأكثر رواجاً في الحرم الجامعي، فيُعرف عنه أنه لا يرتبط عاطفياً بأحد، إذ لم يكن مقدراً لمساراتهما أن تتقاطع يوماً. غير أن بعض اللقاءات تغيّر كل شيء وتعيد فتح جراح قديمة، وحين يطلّ الحب بشكل غير متوقع، يصبح كل شيء غير مؤكد.",
-"page": "https://akwam.ss/series/5937/campus-drivers-مدبلج",
-"src": "fs"
-},
-{
-"id": "ak20ff80a8d7",
-"name": "Campus Drivers",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 303044,
-"poster": "https://image.tmdb.org/t/p/w500/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg",
-"story": "تصل لويس إلى بيلروز برفقة ماكس، حب حياتها. أما لاين، مبتكر تطبيق سائقو الحرم الجامعي الأكثر رواجاً في الحرم الجامعي، فيُعرف عنه أنه لا يرتبط عاطفياً بأحد، إذ لم يكن مقدراً لمساراتهما أن تتقاطع يوماً. غير أن بعض اللقاءات تغيّر كل شيء وتعيد فتح جراح قديمة، وحين يطلّ الحب بشكل غير متوقع، يصبح كل شيء غير مؤكد.",
-"page": "https://akwam.ss/series/5936/campus-drivers",
 "src": "fs"
 },
 {
@@ -477,18 +417,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
 "story": "في عام 1962، ومع تزايد حالات اختفاء الأطفال الغامضة في بلدة ديري، تبدأ مجموعة من الأصدقاء المنبوذين في الشك بوجود شرٍّ قديم ظلّ مدفونًا لسنوات طويلة.\n\nوأثناء محاولتهم كشف الحقيقة، ينتشر الخوف بين سكان البلدة، فيتعاون بعضهم لاستعادة الأمان. وفي الوقت نفسه، تنفّذ جهة عسكرية أمريكية عملية سرية تسعى لاستغلال ما يحدث في ديري لتحقيق أهدافها الخاصة.",
 "page": "https://akwam.ss/series/5134/it-welcome-to-derry",
-"src": "fs"
-},
-{
-"id": "ak2db8af8d03",
-"name": "Bass X Machina",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 314271,
-"poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
-"story": "في غربٍ أمريكي تتشابك فيه الآلات والقوى الخارقة للطبيعة، وتنتشر العصابات والخارجون عن القانون، يُجبر أب على أن يكون القاضي والحَكَم والجلاد لحماية أسرته.",
-"page": "https://akwam.ss/series/5928/bass-x-machina",
 "src": "fs"
 },
 {
@@ -1176,18 +1104,6 @@
 "src": "as"
 },
 {
-"id": "ak19e6cf5b94",
-"name": "القافر",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 329946,
-"poster": "https://image.tmdb.org/t/p/w500/2YJeoSXDimts30sYo7KlFREvDY8.jpg",
-"story": "تدور أحداث المسلسل حول رجل يتمتع بقدرة غير عادية على سماع نفخة المياه المدفونة تحت الأرض. وفي زمن الجفاف والبحث الشاق عن القوت، يصبح الملجأ الوحيد الذي يحتاجه الجميع، وتتشابك مهارته النادرة مع أسرار الحي وصراعاته، في دراما تاريخية تستكشف علاقة الشعب العماني بالماء والأرض.",
-"page": "https://akwam.ss/series/5390/القافر",
-"src": "as"
-},
-{
 "id": "akbdec519d2f",
 "name": "قبل وبعد",
 "year": "2026",
@@ -1296,30 +1212,6 @@
 "src": "as"
 },
 {
-"id": "ak146dd2b4f6",
-"name": "سموم القيظ",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314481,
-"poster": "https://image.tmdb.org/t/p/w500/wiXnE2dZDOBuKBTpDpny9K5gHXO.jpg",
-"story": "حكاية هلالة التي تسعى لعيش حياتها بكل تفاصيلها، لكن حين تصطدم بأسوار العادات والتقاليد تنخرط في صراع مرير من أجل حريتها.",
-"page": "https://akwam.ss/series/5395/سموم-القيظ",
-"src": "as"
-},
-{
-"id": "ak0dece48652",
-"name": "شمس الأصيل",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314120,
-"poster": "https://image.tmdb.org/t/p/w500/hy2yBNQ4xpJVzDsUNTFosiNs9FN.jpg",
-"story": "تعود عائلة من السفر بعد سنوات طويلة، حاملةً طفلة يظن الجميع أنها ابنتهم، قبل أن تكشف الأيام الحقيقة المغايرة تمامًا. ثم يظهر كبير العائلة، الذي يرفض فكرة التبني رغم إصرار زوجته.",
-"page": "https://akwam.ss/series/5365/شمس-الأصيل",
-"src": "as"
-},
-{
 "id": "akd50c92e5e3",
 "name": "اسأل روحك",
 "year": "2026",
@@ -1377,18 +1269,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/tT4LloVSiikVZebXUtxpxKYA4x0.jpg",
 "story": "بعد وفاة الأب في عائلة بسيطة تعيش بين البقاء والفناء، يظهر المعدن الحقيقي للأبناء حين يترك القدر لهم زمام الأمور.",
 "page": "https://akwam.ss/series/5339/أنا-ولا-أنا",
-"src": "as"
-},
-{
-"id": "ak24bcfca069",
-"name": "القرار",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 315882,
-"poster": "https://image.tmdb.org/t/p/w500/x5Gxo4n32CA8MMwy4Uzxxra0v4L.jpg",
-"story": "بين أزقة بنغازي الصامدة وصدى الرصاص الذي لم يهدأ، يغوص مسلسل \"القرار\" في أدق تفاصيل \"حرب الكرامة\"، لا كوقائع عسكرية جافة، بل كزلزالٍ الوعي الجمعي الليبي. راصدا ما يحدث خلف الأبواب المغلقة؛ حيث مرارة الخسارة، وثقل الانتظار، وكيف تحول الخوف إلى إرادة غيرت ملامح الحياة اليومية لآلاف العائلات.",
-"page": "https://akwam.ss/series/5460/القرار",
 "src": "as"
 },
 {
@@ -1464,18 +1344,6 @@
 "src": "as"
 },
 {
-"id": "ak168042b9f2",
-"name": "فن الحرب",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 309032,
-"poster": "https://image.tmdb.org/t/p/w500/y2bMELQDMvsS6mG2Jiaitajj110.jpg",
-"story": "تدور أحداث القصة حول شاب يُسجن والده، وهو رجل أعمال، ظلماً، مما يُقلب حياته رأساً على عقب ويدفعه إلى طريق الانتقام واستعادة حقوق عائلته. وسط صراعات ومواجهات شرسة مع منافسيه، تُجبره الظروف على العودة إلى أعمال والده، محاولاً إعادة تنظيم الأمور والتخلص من أولئك الذين ظلموه.",
-"page": "https://akwam.ss/series/5288/فن-الحرب",
-"src": "as"
-},
-{
 "id": "akd460dc9d63",
 "name": "درش",
 "year": "2026",
@@ -1509,18 +1377,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/4Qbffql5vv9BE6lGPdERmT97iuV.jpg",
 "story": "في حارة النوياتي التي تغلي بصراعات السلطة والمال، تنطلق حكاية يمتزج فيها الواقع بالأساطير. يعود الغواص من وراء قضبان سجن وُصف بالمقبرة، عائدا بهوية غامضة ووجه غريب ليخترق الحارة من جديد. لا يسعى الغواص للانتقام من الذين خانوه فحسب، بل يقتفي أثر \"كنز مفقود\" يُقال إنه محروس بطلسم قديم. وفي ظل هذه الظروف القاسية تتقاطع الدروب مع مكائد تجار الدماء، حيث تصبح الهوية المزيفة هي الدرع الوحيد بمعركة البقاء.",
 "page": "https://akwam.ss/series/5338/النويلاتي",
-"src": "as"
-},
-{
-"id": "ak0a553bc0b2",
-"name": "اللون الأزرق",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 301342,
-"poster": "https://image.tmdb.org/t/p/w500/i5KdBagr9mhVWBuPixxiuIXotQ.jpg",
-"story": "مسلسل درامي اجتماعي نفسي يتابع قصة امرأة تواجه سلسلة من الأحداث الغامضة التي ترتبط بماضيها، وتجذبها إلى مواجهة ذكريات وأسرار دافنة تُؤثر على حاضرها وعلاقاتها. عبر رحلة من التشويق والغموض، يستكشف العمل قضايا الهوية، الذاكرة، والحقيقة التي تتكشف تدريجيًا",
-"page": "https://akwam.ss/series/5285/اللون-الأزرق",
 "src": "as"
 },
 {
@@ -1560,18 +1416,6 @@
 "src": "as"
 },
 {
-"id": "ak160139d804",
-"name": "Small Prophets",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 312693,
-"poster": "https://image.tmdb.org/t/p/w500/39pC4gr8GTD7dDcuoGLbbyZSyTk.jpg",
-"story": "منذ اختفاء حبيبته قبل سبع سنوات، ظلت حياة \"مايكل\" معلقة، لكن وصفة غامضة في مذكرات قديمة تعد بمنحه الإجابات التي طالما حلم بها.",
-"page": "https://akwam.ss/series/5817/small-prophets",
-"src": "fs"
-},
-{
 "id": "akfce4c83774",
 "name": "Brothers",
 "year": "2026",
@@ -1605,18 +1449,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/7vVbM1pERaXbUTD8RzyyIR2hHc8.jpg",
 "story": "سلسلة مختارات من أفلام الإثارة النفسية تركز على قضية رهائن مختلفة في كل موسم.",
 "page": "https://akwam.ss/series/5774/american-hostage",
-"src": "fs"
-},
-{
-"id": "ak0d5e2a8973",
-"name": "The Fall of El Mayo",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 338689,
-"poster": "https://image.tmdb.org/t/p/w500/zp5lT15wR0cfCYcR12DXcVNsrnh.jpg",
-"story": "أحد مؤسسي عصابة سينالوا، وشريك \"إل تشابو\" منذ فترة طويلة، وشبح للسلطات لأكثر من ثلاثة عقود. الفيلم الوثائقي الذي يحكي قصة سقوطه.",
-"page": "https://akwam.ss/series/5921/the-fall-of-el-mayo",
 "src": "fs"
 },
 {
@@ -2580,30 +2412,6 @@
 "src": "as"
 },
 {
-"id": "ak1d92721567",
-"name": "عيلة الملك",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314125,
-"poster": "https://image.tmdb.org/t/p/w500/fP8xfJx84N9PIVNTOdAfpplmjBW.jpg",
-"story": "في دمشق المثقلة بالتحولات عام 2024، يسقط رجل الأعمال النافذ 'جبري المالك' في قبضة نظام متهالك، ليترك خلفه إمبراطورية يتصارع عليها أقرب الناس إليه في حربٍ عائلية ضروس وقودها الجشع. وبينما يظن الجميع أن أثره قد مُحي، ينهار النظام ويخرج المالك من ظلمات المعتقل كالشبح، ليعيد ترتيب أوراقه في مشهدٍ يعج بالانتقام، وتتكشف خيانات وتحالفات دموية كانت تحاك تحت الرماد، مهددةً بحرق كل من تجرأ على وراثة العرش.",
-"page": "https://akwam.ss/series/5341/عيلة-الملك",
-"src": "as"
-},
-{
-"id": "ak1942e72bfc",
-"name": "النص التاني",
-"year": "2017",
-"type": "series",
-"section": "ar_series",
-"tmdb": 223793,
-"poster": "https://image.tmdb.org/t/p/w500/qPV2oi64hFnfj6XfpbzoumbVOMb.jpg",
-"story": "دراما إجتماعية كوميدية، تتطرق لطبيعة العلاقة بين الرجل والمرأة خلال فترة الخطوبة والزواج وأيضًا الطلاق من وجهات نظر مختلفة،العمل فى الأساس كوميدي لكن يدق من خلاله ناقوس الخطر على العديد من المشاكل الاجتماعية والأسرية التى انتشرت خلال الفترة ألأخيرة والعوامل الرئيسية وراء ارتفاع نسب الطلاق.",
-"page": "https://akwam.ss/series/5458/النص-التاني",
-"src": "as"
-},
-{
 "id": "akda93da9edc",
 "name": "عرض وطلب",
 "year": "2026",
@@ -2640,18 +2448,6 @@
 "src": "as"
 },
 {
-"id": "ak151d99467b",
-"name": "فخر الدلتا",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 297621,
-"poster": "https://image.tmdb.org/t/p/w500/e8jAzECm044wQvZMQAW7gtD9xDy.jpg",
-"story": "المسلسل يروي رحلة شاب طموح من إحدى قرى الدلتا، يسعى لتحقيق حلمه في مجال الإعلانات والإبداع الفني.",
-"page": "https://akwam.ss/series/5289/فخر-الدلتا",
-"src": "as"
-},
-{
 "id": "ak52378ac139",
 "name": "إفراج",
 "year": "2026",
@@ -2673,18 +2469,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/oQFMmzRiT7Nv1aPDJJ4fU9VDhXm.jpg",
 "story": "تنقلب حياة الشاب الفقير بهجت (بيبو) رأساً على عقب حين يكتشف فجأة انتماءه لإحدى عائلات الصعيد العريقة، ليخوض رحلة حافلة بالمفارقات الكوميدية أثناء محاولته التأقلم مع عالمين متناقضين تماماً.",
 "page": "https://akwam.ss/series/5291/بيبو",
-"src": "as"
-},
-{
-"id": "ak1daa677e6c",
-"name": "أولاد الراعي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 301320,
-"poster": "https://image.tmdb.org/t/p/w500/biAvwA8P2h348GLYLMbykmiNOBI.jpg",
-"story": "تدور الأحداث حول أسرة قوية تنتمي لعائلة “الراعي” التي تمكنت من بناء إمبراطورية أعمال كبيرة، لكن وراء هذا النجاح توجد صراعات قوية داخل العائلة نفسها، ومع منافسين وأعداء خارجيين.",
-"page": "https://akwam.ss/series/5294/أولاد-الراعي",
 "src": "as"
 },
 {
@@ -2856,18 +2640,6 @@
 "src": "fs"
 },
 {
-"id": "ak2ab7526dbb",
-"name": "TYSON",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 335536,
-"poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
-"story": "يستكشف هذا المسلسل الوثائقي المثير، المكوّن من أربعة أجزاء، تفاصيل الحياة العاصفة لـ\"مايك تايسون\"، أحد أكثر الشخصيات إثارةً للرهبة والدهشة في تاريخ الرياضة.",
-"page": "https://akwam.ss/series/5856/tyson-مدبلج",
-"src": "fs"
-},
-{
 "id": "ak55f463beb1",
 "name": "The Party",
 "year": "2026",
@@ -2913,18 +2685,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/vgLqqhMUbljp585qPp1EFCyJtcz.jpg",
 "story": "عندما يبث مخلوق بحري غامض الرعب داخل بلدة صغيرة في \"نيوفاوندلاند\"، يناضل صياد مخضرم صلب المراس مع عائلته لحماية مجتمعهم المترابط.",
 "page": "https://akwam.ss/series/5841/below",
-"src": "fs"
-},
-{
-"id": "ak054593f2bb",
-"name": "Surveillant !",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 299255,
-"poster": "https://image.tmdb.org/t/p/w500/bhFwS4wNQ8Gxnh6m6fG0xCfEus7.jpg",
-"story": "تدير \"كورين\" سجن \"شينواز\" مع فريقها غير المتوقع: \"جيف\"، \"جي بي\" الذي كان دائمًا أقرب إلى النزلاء من زملائه، والمبتدئة \"ستيفاني\".",
-"page": "https://akwam.ss/series/5833/minimum-security",
 "src": "fs"
 },
 {
@@ -2988,18 +2748,6 @@
 "src": "fs"
 },
 {
-"id": "ak04a68af903",
-"name": "Last Seen",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 258230,
-"poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
-"story": "حين يتلقى مجيب الطوارئ \"إيان ريدلي\" مكالمة محمومة من مراهقة يؤمن بأنها قد تكون ابنته المفقودة، لا يدع شيئاً يقف في طريق عثوره عليها.",
-"page": "https://akwam.ss/series/5709/last-seen-2",
-"src": "fs"
-},
-{
 "id": "ake889d53068",
 "name": "Winter",
 "year": "2026",
@@ -3009,18 +2757,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/r6Uf6RXvvnAgQphfpRuw47XJnhe.jpg",
 "story": "الدكتور إيثان وينتر، المحقق التحليلي، يتعاون مع شركة DI Lauren Bell. تساعد عبقريته الاستنتاجية فريق القتل الخاص بها، لكنه تطارده جريمة قتل لم تُحل لشخص قريب منه.",
 "page": "https://akwam.ss/series/5815/winter",
-"src": "fs"
-},
-{
-"id": "ak22e0ebf771",
-"name": "Reina roja",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 203667,
-"poster": "https://image.tmdb.org/t/p/w500/kWp6VEXlh7mMxbIZyYHWfVHetts.jpg",
-"story": "\"أنتونيا سكوت\" أذكى امرأة في العالم، وجعلها ذكاؤها \"الملكة الحمراء\" في مشروع سريّ للشرطة. بعد ترك الخدمة بسبب الإيقاف التأديبي، يُحدث الشرطي \"يون غوتييريز\" الباسكيّ القوي والمثليّ، ثورةً في حياته وأساليبه في قضية اختطاف وقتل مثيرة.",
-"page": "https://akwam.ss/series/5809/الملكة-الحمراء-مدبلج",
 "src": "fs"
 },
 {
@@ -3768,18 +3504,6 @@
 "src": "as"
 },
 {
-"id": "ak1d00c96cd0",
-"name": "Prefiero la muerte",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 335227,
-"poster": "https://image.tmdb.org/t/p/w500/693nWyAysWVy6Wt8X2B4e8BrydZ.jpg",
-"story": "في إحدى الليالي الباردة، يتعرض \"آرتشي\" غير الملائم للعض من قبل زومبي وبعد أن فكر لفترة وجيزة في إنهاء حياته، قرر أنه سيكتشف ما يحدث لجسده بحق الجحيم. لذلك، بمساعدة صديقه الوحيد وحبيبه الدائم، ينطلق آرتشي للبحث عن علاج قبل أن يتحول إلى وحش كامل ويقتل الجميع.",
-"page": "https://akwam.ss/series/5807/i-would-rather-die",
-"src": "fs"
-},
-{
 "id": "ak28f79e4be7",
 "name": "The Sisters Grimm",
 "year": "2025",
@@ -3900,30 +3624,6 @@
 "src": "fs"
 },
 {
-"id": "ak206b8c27d2",
-"name": "OJ Unseen: Exploitation of Evil",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 330968,
-"poster": "https://image.tmdb.org/t/p/w500/Tww74Ml1hgjrDBRWkOkNA4EM31.jpg",
-"story": "بعد عقد من الزمان من O.J. تمت تبرئة سيمبسون بشكل مثير للجدل من قتل زوجته السابقة نيكول براون سيمبسون وصديقتها رون جولدمان. حاول إعادة تسمية نفسه كنجم تلفزيون الواقع من خلال مزحة الكاميرا الخفية PPV الخاصة Juiced.",
-"page": "https://akwam.ss/series/5773/oj-unseen-exploitation-of-evil",
-"src": "fs"
-},
-{
-"id": "ak20bc4f53bd",
-"name": "The Night Agent",
-"year": "2023",
-"type": "series",
-"section": "fo_series",
-"tmdb": 129552,
-"poster": "https://image.tmdb.org/t/p/w500/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
-"story": "بعد أن يجمعهما اتصال هاتفي عند منتصف الليل، يتعيّن على عميل في مكتب التحقيقات الفيدرالي وخبيرة الأمن السيبراني الكشف عن شبكة متنامية من المؤامرات السياسية.",
-"page": "https://akwam.ss/series/5742/the-night-agent-الموسم-الثالث",
-"src": "fs"
-},
-{
 "id": "akcc1b248a01",
 "name": "The Mandalorian",
 "year": "2019",
@@ -3948,18 +3648,6 @@
 "src": "fs"
 },
 {
-"id": "ak0728164f8a",
-"name": "City of Blood",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 332401,
-"poster": "https://image.tmdb.org/t/p/w500/aFOIKzRZBUk7NwR49dgL9aJAAD3.jpg",
-"story": "برلين – دولة مدينة على حافة الهاوية. في حين أن قلة محظوظة تعيش تحت قبة يمكن التحكم في مناخها، فإن أولئك الذين في الخارج يكافحون من أجل البقاء في عالم تمزقه الحرارة والفساد والجريمة. بعد سنوات من الانفصال، يجتمع شمل الأختين بيا وفيبي ويكشفان سرًا غامضًا: مصاصو الدماء مصممون على الاستيلاء على السلطة السياسية - وأصبح الدم العملة الجديدة للمدينة.",
-"page": "https://akwam.ss/series/5731/city-of-blood",
-"src": "fs"
-},
-{
 "id": "ak80561ba73f",
 "name": "The Doll",
 "year": "1975",
@@ -3969,18 +3657,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/5JeE5IAgquQdL6T5gz3zA3EQglQ.jpg",
 "story": "بعد عودته من جنيف، يلتقي الناشر بيتر ماتي بفيليس دو سال وينبهر على الفور بجمالها وسحرها وهواء الغموض القاري. في رحلة على شاطئ البحر، حصل على أكثر مما ساوم عليه عندما اختفت فيليس في ظروف غامضة وأعادت الشرطة المحلية سيارة ماتي، التي استعارتها، شاغرة.",
 "page": "https://akwam.ss/series/5729/the-doll",
-"src": "fs"
-},
-{
-"id": "ak0f688b1030",
-"name": "Neagley",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 273207,
-"poster": "https://image.tmdb.org/t/p/w500/lKOPmO0ah17ogQ9hWg7lSd40kIr.jpg",
-"story": "من عالم مسلسل ريتشر، يبدأ فصل جديد. فرانسيس نيلي محققة خاصة في شيكاغو وزميلة عسكرية سابقة لجاك ريتشر في وحدة التحقيقات الخاصة رقم 110 التابعة للجيش. وعندما تعلم بمقتل صديقة عزيزة من ماضيها في حادث غامض، تُصمم على تحقيق العدالة.",
-"page": "https://akwam.ss/series/5728/neagley-مدبلج",
 "src": "fs"
 },
 {
@@ -4092,30 +3768,6 @@
 "src": "fm"
 },
 {
-"id": "ak2f1862bc82",
-"name": "عايلة مايلة",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314116,
-"poster": "https://image.tmdb.org/t/p/w500/j9KzVbq3X0nVNmsNdUGhNoow3sm.jpg",
-"story": "في حي تضج ردهاته بحكايات الجيران ومفارقاتهم، تخوض 'حليمة' معركة يومية لتصحيح المسارات وتهدئة الأوضاع، محاولةً كبح جماح زوجها الذي لا يكف عن افتعال الأزمات. وفي المقابل، تستميت الجارة 'فاطمة' في دعم زوجها 'خليفة' لمواجهة أعباء الحياة، لتتصاعد الأحداث وتتقاطع المصائر في قالبٍ يجمع بين التكاتف الإنساني والصراعات الجارحة التي لا تنتهي.",
-"page": "https://akwam.ss/series/5343/عايلة-مايلة",
-"src": "as"
-},
-{
-"id": "ak32039b9f16",
-"name": "A Tale of Two Cities",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 301626,
-"poster": "https://image.tmdb.org/t/p/w500/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
-"story": "زوجان متشابهان، أحدهما أرستقراطي فرنسي سابق والآخر محامٍ إنجليزي مدمن على الكحول، يقعان في حب نفس المرأة وسط اضطرابات الثورة الفرنسية.",
-"page": "https://akwam.ss/series/5795/a-tale-of-two-cities",
-"src": "as"
-},
-{
 "id": "ak33ed6367e8",
 "name": "The Greatest",
 "year": "2026",
@@ -4186,18 +3838,6 @@
 "story": "في عام 1949، انطلق الكاتب الألماني توماس مان وابنته إريكا في رحلة برية عبر ألمانيا المدمرة، من فرانكفورت التي تهيمن عليها الولايات المتحدة إلى فايمار التي كانت تسيطر عليها السوفييت.",
 "page": "https://akwam.ss/movie/11774/fatherland",
 "src": "fm"
-},
-{
-"id": "ak1ce94cd865",
-"name": "Trinity",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 294607,
-"poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-"story": "في ظل علاقتها الناشئة بوزير الدفاع، تجد ضابطة بحريّة شجاعة نفسها أمام سلسلة من الأسرار التي قد تكشف عن صلته بتهديد عالمي.",
-"page": "https://akwam.ss/series/6011/trinity",
-"src": "fs"
 },
 {
 "id": "ak167848f30b",
@@ -4368,18 +4008,6 @@
 "src": "fs"
 },
 {
-"id": "ak1f7e30f01d",
-"name": "Phony",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 275139,
-"poster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
-"story": "بعد الاستيقاظ من حادث سيارة غريب، يكتشف سوني أن والدته قد تم استبدالها بمحتال.",
-"page": "https://akwam.ss/series/5896/phony",
-"src": "fs"
-},
-{
 "id": "ak7876387ccf",
 "name": "Newlyweds",
 "year": "2026",
@@ -4413,18 +4041,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/j4Ns1AoYHkMJfFhH0wqYnipu3uI.jpg",
 "story": "Jules Maigret هو نجم صاعد في الشرطة القضائية، لا هوادة فيه في تحقيقاته، مع قدرة خارقة على التسلل إلى المجرمين الذين يطاردهم ومعرفة لا مثيل لها بباريس وسكانها.",
 "page": "https://akwam.ss/series/5885/maigret-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak26b104b450",
-"name": "Honey",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 287296,
-"poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-"story": "برلين الشرقية، 1982. مارتا، 24 عامًا، هي عميلة غطاء عميق لجهاز MI6. محاطة بالأعداء ومهددة باستمرار بكشف غطاءها، تحاول جاهدة تجنب اكتشافها من قبل فريدريش بومان، الرئيس الجديد لمكافحة التجسس في Stasi. تجد نفسها عالقة بين فريدريش وعميل وكالة المخابرات المركزية المتهور والمتغطرس (والجذاب بشكل لا يصدق...) آرون نيلاند، فتصاب بالعمى بسبب الرغبة في إدارة الحرب الباردة هذه.",
-"page": "https://akwam.ss/series/5972/honey",
 "src": "fs"
 },
 {
@@ -4522,18 +4138,6 @@
 "story": "يتابع المسلسل مغامرات الصحفي المواطن لي رايبون، الذي يصف نفسه بأنه «مؤرخ الحقيقة» في تولسا، ويقوده هوسه بكشف الحقائق إلى المتاعب باستمرار.",
 "page": "https://akwam.ss/series/5867/the-lowdown-الموسم-الثاني",
 "src": "fs"
-},
-{
-"id": "ak07eec37888",
-"name": "عش الطمع",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314516,
-"poster": "https://image.tmdb.org/t/p/w500/5qbUpDztpPj16HrAXTGB3v1MVGV.jpg",
-"story": "حي «لمناطح»، تحكمه قوانينه الخاصة وتتقاطع فيه مصائر نساء ورجال يقودهم الطموح و الجراح القديمة إلى عالم مظلم عنوانه الاتجار في الرضع. في قلب هذا العالم، تبرز شامة، امرأة نافذة تدير شبكة نسائية سرية تتخفّى خلف واجهة اجتماعية مثالية. غير أن توازن هذا النظام الهش يهتز مع وصول «ماريا»، امرأة غامضة تحمل ماضيًا مؤلما، وتخوض عملية تسلل خطيرة داخل الشبكة بحثا عن حقيقة تقودها إلى التفكك والانهيار...",
-"page": "https://akwam.ss/series/5452/عش-الطمع",
-"src": "as"
 },
 {
 "id": "akdb60328a1a",
@@ -4896,18 +4500,6 @@
 "src": "fs"
 },
 {
-"id": "ak18ca1de0a5",
-"name": "The Murder of JonBenét Ramsey",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 270596,
-"poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-"story": "يواجه \"باتسي\" و\"جون رامزي\" وطأة الحزن والتدقيق بعد مقتل ابنتهما، بينما يتعثر تحقيق تشوبه العيوب وسط النزاعات والضجة الإعلامية العارمة.",
-"page": "https://akwam.ss/series/6034/the-murder-of-jonbenet-ramsey",
-"src": "fs"
-},
-{
 "id": "ak5c4be5cf42",
 "name": "Stick",
 "year": "2025",
@@ -5016,18 +4608,6 @@
 "src": "fs"
 },
 {
-"id": "ak1a6428ab5f",
-"name": "Nocturne",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 292741,
-"poster": "https://image.tmdb.org/t/p/w500/dQwzdwQxkONKtzzB3r4Fr9JF1Ij.jpg",
-"story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
-"page": "https://akwam.ss/series/5917/nocturne",
-"src": "fs"
-},
-{
 "id": "ak5caef6b570",
 "name": "Percy Jackson and the Olympians",
 "year": "2023",
@@ -5073,18 +4653,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/vVBaOytNtuZHqzoOSxH2xorBEyN.jpg",
 "story": "في إطار كوميدي، وبعد تقاعده من عمله كناظر لإحدى المدارس لسنوات طويلة، يتفرغ الناظر لرعاية عائلته، لكنه يكتشف الفوضى الكبيرة والخلل الذي أصبح من الصعب إصلاحه، ليكتشف أن إدارة شؤون الأسرة أصعب بكثير من إدارة مدرسة بأكملها.",
 "page": "https://akwam.ss/series/6009/بيت-بابا-الموسم-الثاني",
-"src": "as"
-},
-{
-"id": "ak20c6ad30fd",
-"name": "عالم افتراضي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 344149,
-"poster": "https://image.tmdb.org/t/p/w500/6yBsCoRlnczcxm9E62x0I0mJ2h9.jpg",
-"story": "تتغير حياة حسن، وهو معلم تاريخ، تغيراً جذرياً بعد تعرض ابنه لحدث صادم؛ وهو تحول يضعه أمام واقع جديد، ويثير تساؤلات عديدة حول تأثير العالم الرقمي على حياة الأفراد والأسر.",
-"page": "https://akwam.ss/series/6015/عالم-افتراضي",
 "src": "as"
 },
 {
@@ -5268,18 +4836,6 @@
 "src": "as"
 },
 {
-"id": "ak1359e1f9dc",
-"name": "حبتين",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 333630,
-"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
-"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
-"page": "https://akwam.ss/series/5730/حبتين",
-"src": "as"
-},
-{
 "id": "akca6a5d3b8f",
 "name": "تيك تاك",
 "year": "2026",
@@ -5304,18 +4860,6 @@
 "src": "as"
 },
 {
-"id": "ak14a2cd960d",
-"name": "سندس",
-"year": "2022",
-"type": "series",
-"section": "ar_series",
-"tmdb": 201575,
-"poster": "https://image.tmdb.org/t/p/w500/hXzqR38Ah5dHjwCsTxlGAmkFKPt.jpg",
-"story": "بعد أن تفصل من عملها كمرشدة، ينتهي المطاف بسندس مربية لعائلة رجل أعمال أرمل، لكنها تصدم بكثير من العقبات حين تجد الأسرة هشة من الداخل، في هذا الكوميدي الوثائقي",
-"page": "https://akwam.ss/series/5710/سندس-الموسم-الثالث",
-"src": "as"
-},
-{
 "id": "akd9570ec771",
 "name": "كولبة",
 "year": "2026",
@@ -5325,18 +4869,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
 "story": "تدور أحداث مسلسل \"كلبة\" عام 2014 على الحدود السورية التركية، حيث يلتقي جندي سوري في مهمة سرية بطبيب معارض ضل طريقه. يجد كلاهما نفسيهما محاصرين داخل كوخ طيني مهجور بسبب القصف العنيف في الخارج. تجبرهم أسوار المكان الضيقة على مواجهة نفسية وإنسانية تتجاوز خلافاتهم السياسية، حتى تقتحمهم امرأة غامضة بشكل غير متوقع، فتقلب الأحداث رأسًا على عقب وتكشف حقائق صادمة عن السر الحقيقي وراء مهمة الجندي.",
 "page": "https://akwam.ss/series/5787/كولبة",
-"src": "as"
-},
-{
-"id": "ak085e0ff4bc",
-"name": "بنج كلي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293993,
-"poster": "https://image.tmdb.org/t/p/w500/9UQxEYzezejMAD02oYKopICX82q.jpg",
-"story": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
-"page": "https://akwam.ss/series/5698/بنج-كلي",
 "src": "as"
 },
 {
@@ -5556,18 +5088,6 @@
 "src": "as"
 },
 {
-"id": "ak09adda9d82",
-"name": "الخلاط+",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 318188,
-"poster": "https://image.tmdb.org/t/p/w500/5t1g6ramHYGQd75jSwugoCvpw5e.jpg",
-"story": "تمتد تفاصيل هذه المقتطفات الكوميدية من هدوء الصحراء إلى صخب المدينة، حيث تسرد أربع حكايات عن الطموح والرغبة... ومَن يستهويهم السعي ورائها.",
-"page": "https://akwam.ss/series/5556/مسلسل-الخلاط",
-"src": "as"
-},
-{
 "id": "ak8b414a0f9e",
 "name": "كوميدي تانا",
 "year": "2026",
@@ -5577,18 +5097,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/3usGlNEebVyLW5y6NBdbJqVSQBw.jpg",
 "story": "تدور أحداث المسلسل في قالب حلقات منفصلة متصلة، تسلط الضوء على المتناقضات اليومية والتحولات السريعة التي طرأت على المجتمع الخليجي، مع التركيز على الصراع بين العادات الموروثة  والانفتاح المفاجئ.",
 "page": "https://akwam.ss/series/5384/كوميدي-تانا",
-"src": "as"
-},
-{
-"id": "ak06e1413591",
-"name": "Takka - طكه",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 317369,
-"poster": "https://image.tmdb.org/t/p/w500/7LtvedDARntV8xUxzCBaU3gT8k2.jpg",
-"story": "تقدم حلقات المسلسل اسكتشات كوميدية متنوعة ومتنوعة، تتناول بشكل ساخر قضايا اجتماعية، وما يحدث في الواقع والحياة اليومية.",
-"page": "https://akwam.ss/series/5497/طكه",
 "src": "as"
 },
 {
@@ -5604,42 +5112,6 @@
 "src": "as"
 },
 {
-"id": "ak039531e3d5",
-"name": "أمر سري",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 309502,
-"poster": "https://image.tmdb.org/t/p/w500/3XItnjJzQY0VG4diVE6YpRz6tcb.jpg",
-"story": "حين تصل رسالة غامضة إلى رجل الأعمال العراقي نور الدين تتغير حياته فجأة ويجد نفسه خارج بلاده، مطارداً بأسئلة لا يملك لها جوابًا، وبين وجوه مألوفة تخفى أسرارا قديمة، يختار أن يختفى عن العالم ليكشف الحقيقة... لكن بعض الحقائق، حين تكشف تكون أخطر من أن تعرف.",
-"page": "https://akwam.ss/series/5480/أمر-سري",
-"src": "as"
-},
-{
-"id": "ak316b687d8d",
-"name": "بيت الطين",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 285124,
-"poster": "https://image.tmdb.org/t/p/w500/heolmozDVEUzyFg2B2eJ5wGQjIy.jpg",
-"story": "تدور أحداث الجزء الخامس في عام 1969، مع عودة عليوي من لندن، لكنه سرعان ما يواجه الكثير من المتاعب قبل أن يلتقي بوالدته، وتبدأ الشرطة في البحث عنه، حيث يستكشف المسلسل ظروف وجوانب الحياة المختلفة في تلك الفترة.",
-"page": "https://akwam.ss/series/5401/بيت-الطين",
-"src": "as"
-},
-{
-"id": "ak0d96bbf863",
-"name": "عرش الشيطان",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 308847,
-"poster": "https://image.tmdb.org/t/p/w500/eQ1oqRdlB9t6T1Fs6WGNYtw0Vjy.jpg",
-"story": "دراما تشويقية تدور في عالم القصور والنفوذ السياسي، حيث يقلب حدث صادم موازين القوة ويكشف صراعات خفية تدار خلف الأبواب المغلقة بين الفساد والمكائد، تتقاطع المصالح وتختبر الضمائر في معركة لا تخاض على الكراسي فقط، بل على الأرواح ... فهل يكون الثمن هو المنصب أم الإنسانية؟",
-"page": "https://akwam.ss/series/5421/عرش-الشيطان",
-"src": "as"
-},
-{
 "id": "ak22f761fa6f",
 "name": "يوميات محجوبة والتبارية",
 "year": "2026",
@@ -5649,18 +5121,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/eYn69s57zZwF1pA1tgfelhgAva4.jpg",
 "story": "بعد الاستيلاء على أموال باصطوف، يترك محجوبة والطبري وراءهما حياة التسول ليدخلوا عالم \"الأغنياء الجدد\". تنقلب حياتهم رأسًا على عقب في فيلم كوميدي ساخر حيث يحاولون التكيف مع الرفاهية بطرقهم الواقعية القديمة، مما يقودهم إلى مغامرات مضحكة ومواقف غير متوقعة.",
 "page": "https://akwam.ss/series/5434/يوميات-محجوبة-والتبارية",
-"src": "as"
-},
-{
-"id": "ak0f0a486036",
-"name": "شكون كان يقول",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314521,
-"poster": "https://image.tmdb.org/t/p/w500/7tyNsSuDF3n0NsMJY0KlAKFyrV2.jpg",
-"story": "في دار أيتام هادئة، تنطلق حكاية مروى، طفلة نشأت بعيدا عن دفء العائلة، وسط أطفال يقتسمون معها الشعور ذاته، إلا أن دخول السي عامر، الرجل ذو النفوذ الواسع إلى حياتها سيقلب جميع الموازين تحظى مروى باهتمامه، ويمنحها فرصة للخروج من عالمها المحدود إلى حياة مختلفة. غير أن هذا الانتقال، الذي يبدو في ظاهره وعدا بالاستقرار، يخفي وراءه تعقيدات لم تكن في الحسبان، لتجد مروى نفسها في قلب واقع جديد.",
-"page": "https://akwam.ss/series/5462/شكون-كان-يقول",
 "src": "as"
 },
 {
@@ -5794,5 +5254,569 @@
 "story": "في أوائل الألفية، يحلم صديقان من مدينة دندي الاسكتلندية بالنجومية في عالم موسيقى الراب، لكن لهجتهما المحلية تجعل الجميع يسخر منهما. فيبتكران خطة جريئة: التظاهر بأنهما ثنائي راب من كاليفورنيا، لتنطلي الحيلة على صناعة الموسيقى بأكملها، في قصة مستوحاة من أحداث حقيقية.",
 "page": "https://akwam.ss/movie/11795/california-schemin",
 "src": "fm"
+},
+{
+"id": "ak039531e3d5",
+"name": "أمر سري",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 309502,
+"poster": "https://image.tmdb.org/t/p/w500/3XItnjJzQY0VG4diVE6YpRz6tcb.jpg",
+"story": "حين تصل رسالة غامضة إلى رجل الأعمال العراقي نور الدين تتغير حياته فجأة ويجد نفسه خارج بلاده، مطارداً بأسئلة لا يملك لها جوابًا، وبين وجوه مألوفة تخفى أسرارا قديمة، يختار أن يختفى عن العالم ليكشف الحقيقة... لكن بعض الحقائق، حين تكشف تكون أخطر من أن تعرف.",
+"page": "https://akwam.ss/series/5480/أمر-سري",
+"src": "as"
+},
+{
+"id": "ak04a68af903",
+"name": "Last Seen",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 258230,
+"poster": "https://image.tmdb.org/t/p/w500/vozJZjHv0Yyv4PjoOxF5tVMUGFI.jpg",
+"story": "حين يتلقى مجيب الطوارئ \"إيان ريدلي\" مكالمة محمومة من مراهقة يؤمن بأنها قد تكون ابنته المفقودة، لا يدع شيئاً يقف في طريق عثوره عليها.",
+"page": "https://akwam.ss/series/5709/last-seen-2",
+"src": "as"
+},
+{
+"id": "ak054593f2bb",
+"name": "Surveillant !",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 299255,
+"poster": "https://image.tmdb.org/t/p/w500/bhFwS4wNQ8Gxnh6m6fG0xCfEus7.jpg",
+"story": "تدير \"كورين\" سجن \"شينواز\" مع فريقها غير المتوقع: \"جيف\"، \"جي بي\" الذي كان دائمًا أقرب إلى النزلاء من زملائه، والمبتدئة \"ستيفاني\".",
+"page": "https://akwam.ss/series/5833/minimum-security",
+"src": "as"
+},
+{
+"id": "ak06e1413591",
+"name": "Takka - طكه",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 317369,
+"poster": "https://image.tmdb.org/t/p/w500/7LtvedDARntV8xUxzCBaU3gT8k2.jpg",
+"story": "تقدم حلقات المسلسل اسكتشات كوميدية متنوعة ومتنوعة، تتناول بشكل ساخر قضايا اجتماعية، وما يحدث في الواقع والحياة اليومية.",
+"page": "https://akwam.ss/series/5497/طكه",
+"src": "as"
+},
+{
+"id": "ak0728164f8a",
+"name": "City of Blood",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 332401,
+"poster": "https://image.tmdb.org/t/p/w500/aFOIKzRZBUk7NwR49dgL9aJAAD3.jpg",
+"story": "برلين – دولة مدينة على حافة الهاوية. في حين أن قلة محظوظة تعيش تحت قبة يمكن التحكم في مناخها، فإن أولئك الذين في الخارج يكافحون من أجل البقاء في عالم تمزقه الحرارة والفساد والجريمة. بعد سنوات من الانفصال، يجتمع شمل الأختين بيا وفيبي ويكشفان سرًا غامضًا: مصاصو الدماء مصممون على الاستيلاء على السلطة السياسية - وأصبح الدم العملة الجديدة للمدينة.",
+"page": "https://akwam.ss/series/5731/city-of-blood",
+"src": "as"
+},
+{
+"id": "ak07eec37888",
+"name": "عش الطمع",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314516,
+"poster": "https://image.tmdb.org/t/p/w500/5qbUpDztpPj16HrAXTGB3v1MVGV.jpg",
+"story": "حي «لمناطح»، تحكمه قوانينه الخاصة وتتقاطع فيه مصائر نساء ورجال يقودهم الطموح و الجراح القديمة إلى عالم مظلم عنوانه الاتجار في الرضع. في قلب هذا العالم، تبرز شامة، امرأة نافذة تدير شبكة نسائية سرية تتخفّى خلف واجهة اجتماعية مثالية. غير أن توازن هذا النظام الهش يهتز مع وصول «ماريا»، امرأة غامضة تحمل ماضيًا مؤلما، وتخوض عملية تسلل خطيرة داخل الشبكة بحثا عن حقيقة تقودها إلى التفكك والانهيار...",
+"page": "https://akwam.ss/series/5452/عش-الطمع",
+"src": "as"
+},
+{
+"id": "ak084635c914",
+"name": "ChiaroScuro",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 336243,
+"poster": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg",
+"story": "بعد العثور على جثة في متحف روماني، يجب على خبير فني أن يطبق غرائزه ومهاراته لمساعدة الشرطة في حل لغز مرتبط بماضيه.",
+"page": "https://akwam.ss/series/5953/chiaroscuro",
+"src": "as"
+},
+{
+"id": "ak085e0ff4bc",
+"name": "بنج كلي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293993,
+"poster": "https://image.tmdb.org/t/p/w500/9UQxEYzezejMAD02oYKopICX82q.jpg",
+"story": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
+"page": "https://akwam.ss/series/5698/بنج-كلي",
+"src": "as"
+},
+{
+"id": "ak09adda9d82",
+"name": "الخلاط+",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 318188,
+"poster": "https://image.tmdb.org/t/p/w500/5t1g6ramHYGQd75jSwugoCvpw5e.jpg",
+"story": "تمتد تفاصيل هذه المقتطفات الكوميدية من هدوء الصحراء إلى صخب المدينة، حيث تسرد أربع حكايات عن الطموح والرغبة... ومَن يستهويهم السعي ورائها.",
+"page": "https://akwam.ss/series/5556/مسلسل-الخلاط",
+"src": "as"
+},
+{
+"id": "ak09ee26df65",
+"name": "Gordon",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 340280,
+"poster": "https://image.tmdb.org/t/p/w500/xZc768ZmCQ4JBDmZzGgoz25Kz9p.jpg",
+"story": "يتحول \"أنيبال جوردون\" من لص صغير إلى قاتل مُدان في الأرجنتين خلال السبعينيات.",
+"page": "https://akwam.ss/series/5978/gordon",
+"src": "as"
+},
+{
+"id": "ak0a553bc0b2",
+"name": "اللون الأزرق",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 301342,
+"poster": "https://image.tmdb.org/t/p/w500/i5KdBagr9mhVWBuPixxiuIXotQ.jpg",
+"story": "مسلسل درامي اجتماعي نفسي يتابع قصة امرأة تواجه سلسلة من الأحداث الغامضة التي ترتبط بماضيها، وتجذبها إلى مواجهة ذكريات وأسرار دافنة تُؤثر على حاضرها وعلاقاتها. عبر رحلة من التشويق والغموض، يستكشف العمل قضايا الهوية، الذاكرة، والحقيقة التي تتكشف تدريجيًا",
+"page": "https://akwam.ss/series/5285/اللون-الأزرق",
+"src": "as"
+},
+{
+"id": "ak0d5e2a8973",
+"name": "The Fall of El Mayo",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 338689,
+"poster": "https://image.tmdb.org/t/p/w500/zp5lT15wR0cfCYcR12DXcVNsrnh.jpg",
+"story": "أحد مؤسسي عصابة سينالوا، وشريك \"إل تشابو\" منذ فترة طويلة، وشبح للسلطات لأكثر من ثلاثة عقود. الفيلم الوثائقي الذي يحكي قصة سقوطه.",
+"page": "https://akwam.ss/series/5921/the-fall-of-el-mayo",
+"src": "as"
+},
+{
+"id": "ak0d96bbf863",
+"name": "عرش الشيطان",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 308847,
+"poster": "https://image.tmdb.org/t/p/w500/eQ1oqRdlB9t6T1Fs6WGNYtw0Vjy.jpg",
+"story": "دراما تشويقية تدور في عالم القصور والنفوذ السياسي، حيث يقلب حدث صادم موازين القوة ويكشف صراعات خفية تدار خلف الأبواب المغلقة بين الفساد والمكائد، تتقاطع المصالح وتختبر الضمائر في معركة لا تخاض على الكراسي فقط، بل على الأرواح ... فهل يكون الثمن هو المنصب أم الإنسانية؟",
+"page": "https://akwam.ss/series/5421/عرش-الشيطان",
+"src": "as"
+},
+{
+"id": "ak0dece48652",
+"name": "شمس الأصيل",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314120,
+"poster": "https://image.tmdb.org/t/p/w500/hy2yBNQ4xpJVzDsUNTFosiNs9FN.jpg",
+"story": "تعود عائلة من السفر بعد سنوات طويلة، حاملةً طفلة يظن الجميع أنها ابنتهم، قبل أن تكشف الأيام الحقيقة المغايرة تمامًا. ثم يظهر كبير العائلة، الذي يرفض فكرة التبني رغم إصرار زوجته.",
+"page": "https://akwam.ss/series/5365/شمس-الأصيل",
+"src": "as"
+},
+{
+"id": "ak0f0a486036",
+"name": "شكون كان يقول",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314521,
+"poster": "https://image.tmdb.org/t/p/w500/7tyNsSuDF3n0NsMJY0KlAKFyrV2.jpg",
+"story": "في دار أيتام هادئة، تنطلق حكاية مروى، طفلة نشأت بعيدا عن دفء العائلة، وسط أطفال يقتسمون معها الشعور ذاته، إلا أن دخول السي عامر، الرجل ذو النفوذ الواسع إلى حياتها سيقلب جميع الموازين تحظى مروى باهتمامه، ويمنحها فرصة للخروج من عالمها المحدود إلى حياة مختلفة. غير أن هذا الانتقال، الذي يبدو في ظاهره وعدا بالاستقرار، يخفي وراءه تعقيدات لم تكن في الحسبان، لتجد مروى نفسها في قلب واقع جديد.",
+"page": "https://akwam.ss/series/5462/شكون-كان-يقول",
+"src": "as"
+},
+{
+"id": "ak0f688b1030",
+"name": "Neagley",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 273207,
+"poster": "https://image.tmdb.org/t/p/w500/lKOPmO0ah17ogQ9hWg7lSd40kIr.jpg",
+"story": "من عالم مسلسل ريتشر، يبدأ فصل جديد. فرانسيس نيلي محققة خاصة في شيكاغو وزميلة عسكرية سابقة لجاك ريتشر في وحدة التحقيقات الخاصة رقم 110 التابعة للجيش. وعندما تعلم بمقتل صديقة عزيزة من ماضيها في حادث غامض، تُصمم على تحقيق العدالة.",
+"page": "https://akwam.ss/series/5728/neagley-مدبلج",
+"src": "as"
+},
+{
+"id": "ak11fe7e8079",
+"name": "VisionQuest",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 213375,
+"poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
+"story": "في ظل وجود مكافأة على رأسه، يتوجب على \"ڤيجن\" مواجهة طبيعته ومقاومة نفوذ \"أولترون\" ليتمكن من البقاء على قيد الحياة.",
+"page": "https://akwam.ss/series/5854/visionquest-2",
+"src": "as"
+},
+{
+"id": "ak1359e1f9dc",
+"name": "حبتين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 333630,
+"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
+"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
+"page": "https://akwam.ss/series/5730/حبتين",
+"src": "as"
+},
+{
+"id": "ak146dd2b4f6",
+"name": "سموم القيظ",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314481,
+"poster": "https://image.tmdb.org/t/p/w500/wiXnE2dZDOBuKBTpDpny9K5gHXO.jpg",
+"story": "حكاية هلالة التي تسعى لعيش حياتها بكل تفاصيلها، لكن حين تصطدم بأسوار العادات والتقاليد تنخرط في صراع مرير من أجل حريتها.",
+"page": "https://akwam.ss/series/5395/سموم-القيظ",
+"src": "as"
+},
+{
+"id": "ak14a2cd960d",
+"name": "سندس",
+"year": "2022",
+"type": "series",
+"section": "ar_series",
+"tmdb": 201575,
+"poster": "https://image.tmdb.org/t/p/w500/hXzqR38Ah5dHjwCsTxlGAmkFKPt.jpg",
+"story": "بعد أن تفصل من عملها كمرشدة، ينتهي المطاف بسندس مربية لعائلة رجل أعمال أرمل، لكنها تصدم بكثير من العقبات حين تجد الأسرة هشة من الداخل، في هذا الكوميدي الوثائقي",
+"page": "https://akwam.ss/series/5710/سندس-الموسم-الثالث",
+"src": "as"
+},
+{
+"id": "ak151d99467b",
+"name": "فخر الدلتا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 297621,
+"poster": "https://image.tmdb.org/t/p/w500/e8jAzECm044wQvZMQAW7gtD9xDy.jpg",
+"story": "المسلسل يروي رحلة شاب طموح من إحدى قرى الدلتا، يسعى لتحقيق حلمه في مجال الإعلانات والإبداع الفني.",
+"page": "https://akwam.ss/series/5289/فخر-الدلتا",
+"src": "as"
+},
+{
+"id": "ak160139d804",
+"name": "Small Prophets",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 312693,
+"poster": "https://image.tmdb.org/t/p/w500/39pC4gr8GTD7dDcuoGLbbyZSyTk.jpg",
+"story": "منذ اختفاء حبيبته قبل سبع سنوات، ظلت حياة \"مايكل\" معلقة، لكن وصفة غامضة في مذكرات قديمة تعد بمنحه الإجابات التي طالما حلم بها.",
+"page": "https://akwam.ss/series/5817/small-prophets",
+"src": "as"
+},
+{
+"id": "ak168042b9f2",
+"name": "فن الحرب",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 309032,
+"poster": "https://image.tmdb.org/t/p/w500/y2bMELQDMvsS6mG2Jiaitajj110.jpg",
+"story": "تدور أحداث القصة حول شاب يُسجن والده، وهو رجل أعمال، ظلماً، مما يُقلب حياته رأساً على عقب ويدفعه إلى طريق الانتقام واستعادة حقوق عائلته. وسط صراعات ومواجهات شرسة مع منافسيه، تُجبره الظروف على العودة إلى أعمال والده، محاولاً إعادة تنظيم الأمور والتخلص من أولئك الذين ظلموه.",
+"page": "https://akwam.ss/series/5288/فن-الحرب",
+"src": "as"
+},
+{
+"id": "ak18ca1de0a5",
+"name": "The Murder of JonBenét Ramsey",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 270596,
+"poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+"story": "يواجه \"باتسي\" و\"جون رامزي\" وطأة الحزن والتدقيق بعد مقتل ابنتهما، بينما يتعثر تحقيق تشوبه العيوب وسط النزاعات والضجة الإعلامية العارمة.",
+"page": "https://akwam.ss/series/6034/the-murder-of-jonbenet-ramsey",
+"src": "as"
+},
+{
+"id": "ak1942e72bfc",
+"name": "النص التاني",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 313123,
+"poster": "https://image.tmdb.org/t/p/w500/rIwpM2XvlcAGofwsnUphehdaJGx.jpg",
+"story": "من أجل هوية جديدة تضمن لابنه منصور دخول المدرسة وسعيا لحياة آمنة بعيدًا عن مطاردة المستعمر الإنجليزي.. يضطر النص لجمع فريقه والعودة إلى المتاعب والعمل مع الألمان كجاسوس ضد الانجليز، مستغلًا حالة العداء بين الطرفين في 1942 حيث كانت مصر إحدى ساحات الحرب العالمية الثانية.",
+"page": "https://akwam.ss/series/5458/النص-التاني",
+"src": "as"
+},
+{
+"id": "ak19e6cf5b94",
+"name": "القافر",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 329946,
+"poster": "https://image.tmdb.org/t/p/w500/2YJeoSXDimts30sYo7KlFREvDY8.jpg",
+"story": "تدور أحداث المسلسل حول رجل يتمتع بقدرة غير عادية على سماع نفخة المياه المدفونة تحت الأرض. وفي زمن الجفاف والبحث الشاق عن القوت، يصبح الملجأ الوحيد الذي يحتاجه الجميع، وتتشابك مهارته النادرة مع أسرار الحي وصراعاته، في دراما تاريخية تستكشف علاقة الشعب العماني بالماء والأرض.",
+"page": "https://akwam.ss/series/5390/القافر",
+"src": "as"
+},
+{
+"id": "ak1a6428ab5f",
+"name": "Nocturne",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 292741,
+"poster": "https://image.tmdb.org/t/p/w500/dQwzdwQxkONKtzzB3r4Fr9JF1Ij.jpg",
+"story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
+"page": "https://akwam.ss/series/5917/nocturne",
+"src": "as"
+},
+{
+"id": "ak1ce94cd865",
+"name": "Trinity",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 294607,
+"poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+"story": "في ظل علاقتها الناشئة بوزير الدفاع، تجد ضابطة بحريّة شجاعة نفسها أمام سلسلة من الأسرار التي قد تكشف عن صلته بتهديد عالمي.",
+"page": "https://akwam.ss/series/6011/trinity",
+"src": "as"
+},
+{
+"id": "ak1d00c96cd0",
+"name": "Prefiero la muerte",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 335227,
+"poster": "https://image.tmdb.org/t/p/w500/693nWyAysWVy6Wt8X2B4e8BrydZ.jpg",
+"story": "في إحدى الليالي الباردة، يتعرض \"آرتشي\" غير الملائم للعض من قبل زومبي وبعد أن فكر لفترة وجيزة في إنهاء حياته، قرر أنه سيكتشف ما يحدث لجسده بحق الجحيم. لذلك، بمساعدة صديقه الوحيد وحبيبه الدائم، ينطلق آرتشي للبحث عن علاج قبل أن يتحول إلى وحش كامل ويقتل الجميع.",
+"page": "https://akwam.ss/series/5807/i-would-rather-die",
+"src": "as"
+},
+{
+"id": "ak1d92721567",
+"name": "عيلة الملك",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314125,
+"poster": "https://image.tmdb.org/t/p/w500/fP8xfJx84N9PIVNTOdAfpplmjBW.jpg",
+"story": "في دمشق المثقلة بالتحولات عام 2024، يسقط رجل الأعمال النافذ 'جبري المالك' في قبضة نظام متهالك، ليترك خلفه إمبراطورية يتصارع عليها أقرب الناس إليه في حربٍ عائلية ضروس وقودها الجشع. وبينما يظن الجميع أن أثره قد مُحي، ينهار النظام ويخرج المالك من ظلمات المعتقل كالشبح، ليعيد ترتيب أوراقه في مشهدٍ يعج بالانتقام، وتتكشف خيانات وتحالفات دموية كانت تحاك تحت الرماد، مهددةً بحرق كل من تجرأ على وراثة العرش.",
+"page": "https://akwam.ss/series/5341/عيلة-الملك",
+"src": "as"
+},
+{
+"id": "ak1daa677e6c",
+"name": "أولاد الراعي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 301320,
+"poster": "https://image.tmdb.org/t/p/w500/biAvwA8P2h348GLYLMbykmiNOBI.jpg",
+"story": "تدور الأحداث حول أسرة قوية تنتمي لعائلة “الراعي” التي تمكنت من بناء إمبراطورية أعمال كبيرة، لكن وراء هذا النجاح توجد صراعات قوية داخل العائلة نفسها، ومع منافسين وأعداء خارجيين.",
+"page": "https://akwam.ss/series/5294/أولاد-الراعي",
+"src": "as"
+},
+{
+"id": "ak1f7e30f01d",
+"name": "Phony",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 275139,
+"poster": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+"story": "بعد الاستيقاظ من حادث سيارة غريب، يكتشف سوني أن والدته قد تم استبدالها بمحتال.",
+"page": "https://akwam.ss/series/5896/phony",
+"src": "as"
+},
+{
+"id": "ak206b8c27d2",
+"name": "OJ Unseen: Exploitation of Evil",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 330968,
+"poster": "https://image.tmdb.org/t/p/w500/Tww74Ml1hgjrDBRWkOkNA4EM31.jpg",
+"story": "بعد عقد من الزمان من O.J. تمت تبرئة سيمبسون بشكل مثير للجدل من قتل زوجته السابقة نيكول براون سيمبسون وصديقتها رون جولدمان. حاول إعادة تسمية نفسه كنجم تلفزيون الواقع من خلال مزحة الكاميرا الخفية PPV الخاصة Juiced.",
+"page": "https://akwam.ss/series/5773/oj-unseen-exploitation-of-evil",
+"src": "as"
+},
+{
+"id": "ak20bc4f53bd",
+"name": "The Night Agent",
+"year": "2023",
+"type": "series",
+"section": "fo_series",
+"tmdb": 129552,
+"poster": "https://image.tmdb.org/t/p/w500/4c5yUNcaff4W4aPrkXE6zr7papX.jpg",
+"story": "بعد أن يجمعهما اتصال هاتفي عند منتصف الليل، يتعيّن على عميل في مكتب التحقيقات الفيدرالي وخبيرة الأمن السيبراني الكشف عن شبكة متنامية من المؤامرات السياسية.",
+"page": "https://akwam.ss/series/4144/the-night-agent-الموسم-الاول",
+"src": "as"
+},
+{
+"id": "ak20c6ad30fd",
+"name": "عالم افتراضي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 344149,
+"poster": "https://image.tmdb.org/t/p/w500/6yBsCoRlnczcxm9E62x0I0mJ2h9.jpg",
+"story": "تتغير حياة حسن، وهو معلم تاريخ، تغيراً جذرياً بعد تعرض ابنه لحدث صادم؛ وهو تحول يضعه أمام واقع جديد، ويثير تساؤلات عديدة حول تأثير العالم الرقمي على حياة الأفراد والأسر.",
+"page": "https://akwam.ss/series/6015/عالم-افتراضي",
+"src": "as"
+},
+{
+"id": "ak20ff80a8d7",
+"name": "Campus Drivers",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 303044,
+"poster": "https://image.tmdb.org/t/p/w500/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg",
+"story": "تصل لويس إلى بيلروز برفقة ماكس، حب حياتها. أما لاين، مبتكر تطبيق سائقو الحرم الجامعي الأكثر رواجاً في الحرم الجامعي، فيُعرف عنه أنه لا يرتبط عاطفياً بأحد، إذ لم يكن مقدراً لمساراتهما أن تتقاطع يوماً. غير أن بعض اللقاءات تغيّر كل شيء وتعيد فتح جراح قديمة، وحين يطلّ الحب بشكل غير متوقع، يصبح كل شيء غير مؤكد.",
+"page": "https://akwam.ss/series/5936/campus-drivers",
+"src": "as"
+},
+{
+"id": "ak220cf715c3",
+"name": "Campus Drivers",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 303044,
+"poster": "https://image.tmdb.org/t/p/w500/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg",
+"story": "تصل لويس إلى بيلروز برفقة ماكس، حب حياتها. أما لاين، مبتكر تطبيق سائقو الحرم الجامعي الأكثر رواجاً في الحرم الجامعي، فيُعرف عنه أنه لا يرتبط عاطفياً بأحد، إذ لم يكن مقدراً لمساراتهما أن تتقاطع يوماً. غير أن بعض اللقاءات تغيّر كل شيء وتعيد فتح جراح قديمة، وحين يطلّ الحب بشكل غير متوقع، يصبح كل شيء غير مؤكد.",
+"page": "https://akwam.ss/series/5937/campus-drivers-مدبلج",
+"src": "as"
+},
+{
+"id": "ak22e0ebf771",
+"name": "Reina roja",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 203667,
+"poster": "https://image.tmdb.org/t/p/w500/kWp6VEXlh7mMxbIZyYHWfVHetts.jpg",
+"story": "\"أنتونيا سكوت\" أذكى امرأة في العالم، وجعلها ذكاؤها \"الملكة الحمراء\" في مشروع سريّ للشرطة. بعد ترك الخدمة بسبب الإيقاف التأديبي، يُحدث الشرطي \"يون غوتييريز\" الباسكيّ القوي والمثليّ، ثورةً في حياته وأساليبه في قضية اختطاف وقتل مثيرة.",
+"page": "https://akwam.ss/series/5809/الملكة-الحمراء-مدبلج",
+"src": "as"
+},
+{
+"id": "ak24bcfca069",
+"name": "القرار",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 315882,
+"poster": "https://image.tmdb.org/t/p/w500/x5Gxo4n32CA8MMwy4Uzxxra0v4L.jpg",
+"story": "بين أزقة بنغازي الصامدة وصدى الرصاص الذي لم يهدأ، يغوص مسلسل \"القرار\" في أدق تفاصيل \"حرب الكرامة\"، لا كوقائع عسكرية جافة، بل كزلزالٍ الوعي الجمعي الليبي. راصدا ما يحدث خلف الأبواب المغلقة؛ حيث مرارة الخسارة، وثقل الانتظار، وكيف تحول الخوف إلى إرادة غيرت ملامح الحياة اليومية لآلاف العائلات.",
+"page": "https://akwam.ss/series/5460/القرار",
+"src": "as"
+},
+{
+"id": "ak26b104b450",
+"name": "Honey",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 287296,
+"poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+"story": "برلين الشرقية، 1982. مارتا، 24 عامًا، هي عميلة غطاء عميق لجهاز MI6. محاطة بالأعداء ومهددة باستمرار بكشف غطاءها، تحاول جاهدة تجنب اكتشافها من قبل فريدريش بومان، الرئيس الجديد لمكافحة التجسس في Stasi. تجد نفسها عالقة بين فريدريش وعميل وكالة المخابرات المركزية المتهور والمتغطرس (والجذاب بشكل لا يصدق...) آرون نيلاند، فتصاب بالعمى بسبب الرغبة في إدارة الحرب الباردة هذه.",
+"page": "https://akwam.ss/series/5972/honey",
+"src": "as"
+},
+{
+"id": "ak2786244c21",
+"name": "شاي خانة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314095,
+"poster": "https://image.tmdb.org/t/p/w500/bBZ6CTWtYMWLRH08VEMs38Z1Uj1.jpg",
+"story": "تتقاطع حكايات الناس في الكويت القديمة حول مقهى شعبي كان بمثابة قلب الحي ونقطة الالتقاء الأساسية، حيث تنكشف قصص الأب “شاهين” وهو يحاول تأمين العلاج لابنه المريض وسط مواقف إنسانية ومعاناة وضغوط اجتماعية تتصارع مع روح التضامن بين السكان.",
+"page": "https://akwam.ss/series/5469/شاي-خانة",
+"src": "as"
+},
+{
+"id": "ak2ab7526dbb",
+"name": "TYSON",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 335536,
+"poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
+"story": "يستكشف هذا المسلسل الوثائقي المثير، المكوّن من أربعة أجزاء، تفاصيل الحياة العاصفة لـ\"مايك تايسون\"، أحد أكثر الشخصيات إثارةً للرهبة والدهشة في تاريخ الرياضة.",
+"page": "https://akwam.ss/series/5856/tyson-مدبلج",
+"src": "as"
+},
+{
+"id": "ak2b69bc2e93",
+"name": "لصوص العمارة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314353,
+"poster": "https://image.tmdb.org/t/p/w500/F4WdkrPlNH2GimBzfm7LKFMLQj.jpg",
+"story": "سلسلة كوميدية بنظام الحلقات المنفصلة، ترصد بذكاء وسخرية يوميات المواطن اليمني وسط زحام الشارع ومفارقاته. مستعرضا الصعوبات المعيشية بقالب ضاحك.",
+"page": "https://akwam.ss/series/5402/لصوص-العمارة",
+"src": "as"
+},
+{
+"id": "ak2db8af8d03",
+"name": "Bass X Machina",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 314271,
+"poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
+"story": "في غربٍ أمريكي تتشابك فيه الآلات والقوى الخارقة للطبيعة، وتنتشر العصابات والخارجون عن القانون، يُجبر أب على أن يكون القاضي والحَكَم والجلاد لحماية أسرته.",
+"page": "https://akwam.ss/series/5928/bass-x-machina",
+"src": "as"
+},
+{
+"id": "ak2f1862bc82",
+"name": "عايلة مايلة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314116,
+"poster": "https://image.tmdb.org/t/p/w500/j9KzVbq3X0nVNmsNdUGhNoow3sm.jpg",
+"story": "في حي تضج ردهاته بحكايات الجيران ومفارقاتهم، تخوض 'حليمة' معركة يومية لتصحيح المسارات وتهدئة الأوضاع، محاولةً كبح جماح زوجها الذي لا يكف عن افتعال الأزمات. وفي المقابل، تستميت الجارة 'فاطمة' في دعم زوجها 'خليفة' لمواجهة أعباء الحياة، لتتصاعد الأحداث وتتقاطع المصائر في قالبٍ يجمع بين التكاتف الإنساني والصراعات الجارحة التي لا تنتهي.",
+"page": "https://akwam.ss/series/5343/عايلة-مايلة",
+"src": "as"
+},
+{
+"id": "ak316b687d8d",
+"name": "بيت الطين",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 285124,
+"poster": "https://image.tmdb.org/t/p/w500/heolmozDVEUzyFg2B2eJ5wGQjIy.jpg",
+"story": "تدور أحداث الجزء الخامس في عام 1969، مع عودة عليوي من لندن، لكنه سرعان ما يواجه الكثير من المتاعب قبل أن يلتقي بوالدته، وتبدأ الشرطة في البحث عنه، حيث يستكشف المسلسل ظروف وجوانب الحياة المختلفة في تلك الفترة.",
+"page": "https://akwam.ss/series/5401/بيت-الطين",
+"src": "as"
+},
+{
+"id": "ak32039b9f16",
+"name": "A Tale of Two Cities",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 301626,
+"poster": "https://image.tmdb.org/t/p/w500/ht3OVVRBTrTeVtUVQiKSekjIFVH.jpg",
+"story": "زوجان متشابهان، أحدهما أرستقراطي فرنسي سابق والآخر محامٍ إنجليزي مدمن على الكحول، يقعان في حب نفس المرأة وسط اضطرابات الثورة الفرنسية.",
+"page": "https://akwam.ss/series/5795/a-tale-of-two-cities",
+"src": "as"
 }
 ]
