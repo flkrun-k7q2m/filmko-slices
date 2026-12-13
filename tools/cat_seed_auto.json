@@ -5100,6 +5100,42 @@
 "src": "fs"
 },
 {
+"id": "akf34a351da6",
+"name": "Fire Country",
+"year": "2022",
+"type": "series",
+"section": "fo_series",
+"tmdb": 202297,
+"poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+"story": "سعيًا للخلاص وعقوبة سجن قصيرة، ينضم المدان الشاب بودي دونوفان إلى برنامج مكافحة الحرائق الذي يعيده إلى مسقط رأسه الصغير في شمال كاليفورنيا، حيث يعمل هو وسجناء آخرون جنبًا إلى جنب مع نخبة رجال الإطفاء لإطفاء الحرائق الهائلة في جميع أنحاء المنطقة.",
+"page": "https://akwam.ss/series/5862/fire-country-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak27b26834f9",
+"name": "NCIS: Origins",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 243006,
+"poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
+"story": "في عام 1991، قبل سنوات من أحداث NCIS، بدأ Leroy Jethro Gibbs حياته المهنية كعميل خاص حديث العهد في مكتب NCIS Camp Pendleton الناشئ، حيث شكّل مكانه في فريق شجاع متقلب بقيادة أسطورة NCIS مايك فرانكس.",
+"page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
+"src": "fs"
+},
+{
+"id": "akde9cb30832",
+"name": "NCIS: New York",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 319800,
+"poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+"story": "يعود العميل الخاص Sam Hanna إلى مسقط رأسه في مدينة نيويورك إلى المكتب الميداني لـ NCIS ويتعاون مع العميل الشرير Nick Schaeffer للمساعدة في قيادة فريق جديد حيث يتم تكليفهم بمهام عالية المخاطر للدفاع عن واحدة من أكثر المدن والموانئ حيوية في العالم.",
+"page": "https://akwam.ss/series/5838/ncis-new-york",
+"src": "fs"
+},
+{
 "id": "ak4c85aa157c",
 "name": "عنبر الموت",
 "year": "2026",
@@ -5757,42 +5793,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
 "story": "الشريف ميكي فوكس تحقق في الجرائم وتحاول حماية بلدة إيدجووتر الصغيرة، بينما تواجه مشاكل عائلية مع ابنتها ووالدها الخارج من السجن. ومع تزايد التهديدات الإجرامية، تجد نفسها مضطرة للموازنة بين عملها وحياتها العائلية",
 "page": "https://akwam.ss/series/5861/sheriff-country-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "akf34a351da6",
-"name": "Fire Country",
-"year": "2022",
-"type": "series",
-"section": "fo_series",
-"tmdb": 202297,
-"poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-"story": "سعيًا للخلاص وعقوبة سجن قصيرة، ينضم المدان الشاب بودي دونوفان إلى برنامج مكافحة الحرائق الذي يعيده إلى مسقط رأسه الصغير في شمال كاليفورنيا، حيث يعمل هو وسجناء آخرون جنبًا إلى جنب مع نخبة رجال الإطفاء لإطفاء الحرائق الهائلة في جميع أنحاء المنطقة.",
-"page": "https://akwam.ss/series/5862/fire-country-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak27b26834f9",
-"name": "NCIS: Origins",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 243006,
-"poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
-"story": "في عام 1991، قبل سنوات من أحداث NCIS، بدأ Leroy Jethro Gibbs حياته المهنية كعميل خاص حديث العهد في مكتب NCIS Camp Pendleton الناشئ، حيث شكّل مكانه في فريق شجاع متقلب بقيادة أسطورة NCIS مايك فرانكس.",
-"page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
-"src": "fs"
-},
-{
-"id": "akde9cb30832",
-"name": "NCIS: New York",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 319800,
-"poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-"story": "يعود العميل الخاص Sam Hanna إلى مسقط رأسه في مدينة نيويورك إلى المكتب الميداني لـ NCIS ويتعاون مع العميل الشرير Nick Schaeffer للمساعدة في قيادة فريق جديد حيث يتم تكليفهم بمهام عالية المخاطر للدفاع عن واحدة من أكثر المدن والموانئ حيوية في العالم.",
-"page": "https://akwam.ss/series/5838/ncis-new-york",
 "src": "fs"
 }
 ]
