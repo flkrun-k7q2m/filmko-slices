@@ -4992,18 +4992,6 @@
 "src": "as"
 },
 {
-"id": "ak6c43a1977d",
-"name": "للعدالة وجه آخر",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 271184,
-"poster": "https://image.tmdb.org/t/p/w500/iBfMmmYqcEg0Env1mFgjwCdYzgh.jpg",
-"story": "يعيش الإعلامي فؤاد السرجاني حياة ناجحة بفضل سمعته المهنية ونزاهته المعروفة، لكن حياته تنقلب رأسا على عقب عندما يتورط ابنه يوسف في مقتل صديقته ميرنا. يجد فؤاد نفسه أمام أصعب اختبار في حياته، حيث يواجه صراعًا مؤلمًا بين رغبته في حمايته، وبين تمسكه بضرورة تحقيق العدالة.\n\nومع تصاعد التحقيقات وتزايد الضغوط الإعلامية والشخصية، يصبح على فؤاد اتخاذ قرارات مصيرية قد تغير مستقبله ومستقبل أسرته إلى الأبد.",
-"page": "https://akwam.ss/series/5683/للعدالة-وجه-آخر",
-"src": "as"
-},
-{
 "id": "ak666f881aec",
 "name": "تحت السن",
 "year": "2026",
@@ -5484,6 +5472,54 @@
 "src": "fs"
 },
 {
+"id": "ak5a98662dc5",
+"name": "NCIS",
+"year": "2003",
+"type": "series",
+"section": "fo_series",
+"tmdb": 4614,
+"poster": "https://image.tmdb.org/t/p/w500/19ht0bW0v1BzQO3WO319R9EXSE6.jpg",
+"story": "تتناول حلقات المسلسل قصة العديد من المخاطر التي يتعرض لها العملاء السريين التابعين لمكتب العمليات الخاصة، والذي يتوجب عليهم التخفي الدائم في عملهم عن طريق استخدام هويات مزيفة للإيقاع بالخارجين عن القانون والذين يمثلون خطرًا وتهديدًا كبيرًا على الأمن القومي.",
+"page": "https://akwam.ss/series/5887/ncis-الموسم-24",
+"src": "fs"
+},
+{
+"id": "akca7d817ac2",
+"name": "The Institute",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 253372,
+"poster": "https://image.tmdb.org/t/p/w500/edXErT1XrdBd9s14TnKGH0gfNMj.jpg",
+"story": "تدور قصة المسلسل حول لوك إليس، فتى عبقري يبلغ من العمر 14 عامًا، يتعرض للاختطاف من أمام منزله، ويستيقظ ليجد نفسه داخل منشأة معزولة تُدعى \"المعهد\". هناك، يكتشف لوك أنه ليس وحده، بل برفقة مجموعة من الأطفال يمتلكون قوى غير عادية، تُدار هذه المنشأة من قبل الآنسة سيغسبي، وهي شخصية صارمة تتبنى مبررات غير تقليدية لاستخدام الأطفال في تجارب تُوصف بأنها قاسية، بدعوى السعي إلى هدف أكبر. في هذه الأجواء المقلقة، يعيش الأطفال تحت ضغط نفسي حاد، وتُفرض عليهم اختبارات مكثفة لاختبار قدراتهم.",
+"page": "https://akwam.ss/series/5965/the-institute-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak167848f30b",
+"name": "Yellowjackets",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 117488,
+"poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+"story": "تتحطم طائرة على متنها فريق كرة قدم يتكون من مجموعة من اللاعبات الموهوبات، وسرعان ما تُصبح حياتهن في خطرًا كبير في قلب الحياة البرية بأونتاريو.",
+"page": "https://akwam.ss/series/5994/yellowjackets-الموسم-الرابع",
+"src": "fs"
+},
+{
+"id": "ak09222072c8",
+"name": "Boston Blue",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 284736,
+"poster": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
+"story": "يتولى المحقق داني ريغان من شرطة نيويورك وظيفة في شرطة بوسطن ويُعيّن للعمل مع المحققة لينا سيلفر، وهي جزء من عائلة تعمل في مجال إنفاذ القانون تضم المدعية العامة ماي سيلفر، والمفتشة في الشرطة سارة سيلفر، والشرطي المبتدئ جونا سيلفر والقس إدوين بيترز. يأمل ريغان في تجديد التواصل مع ابنه شون في بوسطن.",
+"page": "https://akwam.ss/series/5860/boston-blue-الموسم-الثاني",
+"src": "fs"
+},
+{
 "id": "ak52fe3f801d",
 "name": "حب أسود",
 "year": "2026",
@@ -5623,7 +5659,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
+"story": "​A thrilling Egyptian drama series revolving around complex and intertwined conflicts that raise deep human and social questions, pushing the characters into critical situations that reveal hidden secrets and alter the course of events",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -5719,7 +5755,7 @@
 "section": "ar_series",
 "tmdb": 248609,
 "poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
-"story": "تدور أحداثها حول أب متسلط يجبر أطفاله على العيش في منزله إذا أرادوا الزواج، وينتهي الأمر بالأطفال المتزوجين بالعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف المضحكة....اقرأ المزيد",
+"story": "It follows a domineering father who forces his kids to live in his house if they want to get married, so the married children end up living under one roof, which leads to a series of funny situations....Read more",
 "page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
 "src": "as"
 },
@@ -5779,7 +5815,7 @@
 "section": "ar_series",
 "tmdb": 339219,
 "poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
-"story": "تدور أحداث مسلسل \"القلبة\" في عام 2014 على الحدود السورية التركية، حيث يلتقي جندي سوري في مهمة سرية بطبيب من المعارضة تاه عن طريقه. ويجد كلاهما نفسهما محاصرين داخل كوخ طيني مهجور بسبب القصف العنيف في الخارج. تجبرهم الجدران الضيقة للمكان على مواجهة نفسية وإنسانية تتجاوز خلافاتهم السياسية، حتى تقتحم امرأة غامضة المكان بشكل غير متوقع، فتقلب الأحداث رأسًا على عقب وتكشف عن حقائق صادمة حول السر الحقيقي وراء مهمة الجندي.",
+"story": "The series \"Kolba\" takes place in 2014 on the Syrian-Turkish border, where a Syrian soldier on a secret mission encounters an opposition doctor who has lost his way. Both find themselves trapped inside an abandoned mud hut due to heavy shelling outside. The tight walls of the place force them into a psychological and human confrontation that transcends their political differences, until a mysterious woman unexpectedly bursts in, turning events upside down and uncovering shocking truths about the real secret behind the soldier's mission.",
 "page": "https://akwam.ss/series/5787/كولبة",
 "src": "as"
 },
@@ -5796,51 +5832,15 @@
 "src": "as"
 },
 {
-"id": "ak5a98662dc5",
-"name": "NCIS",
-"year": "2003",
+"id": "ak6c43a1977d",
+"name": "للعدالة وجه آخر",
+"year": "2026",
 "type": "series",
-"section": "fo_series",
-"tmdb": 4614,
-"poster": "https://image.tmdb.org/t/p/w500/19ht0bW0v1BzQO3WO319R9EXSE6.jpg",
-"story": "تتناول حلقات المسلسل قصة العديد من المخاطر التي يتعرض لها العملاء السريين التابعين لمكتب العمليات الخاصة، والذي يتوجب عليهم التخفي الدائم في عملهم عن طريق استخدام هويات مزيفة للإيقاع بالخارجين عن القانون والذين يمثلون خطرًا وتهديدًا كبيرًا على الأمن القومي.",
-"page": "https://akwam.ss/series/5887/ncis-الموسم-24",
-"src": "fs"
-},
-{
-"id": "akca7d817ac2",
-"name": "The Institute",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 253372,
-"poster": "https://image.tmdb.org/t/p/w500/edXErT1XrdBd9s14TnKGH0gfNMj.jpg",
-"story": "تدور قصة المسلسل حول لوك إليس، فتى عبقري يبلغ من العمر 14 عامًا، يتعرض للاختطاف من أمام منزله، ويستيقظ ليجد نفسه داخل منشأة معزولة تُدعى \"المعهد\". هناك، يكتشف لوك أنه ليس وحده، بل برفقة مجموعة من الأطفال يمتلكون قوى غير عادية، تُدار هذه المنشأة من قبل الآنسة سيغسبي، وهي شخصية صارمة تتبنى مبررات غير تقليدية لاستخدام الأطفال في تجارب تُوصف بأنها قاسية، بدعوى السعي إلى هدف أكبر. في هذه الأجواء المقلقة، يعيش الأطفال تحت ضغط نفسي حاد، وتُفرض عليهم اختبارات مكثفة لاختبار قدراتهم.",
-"page": "https://akwam.ss/series/5965/the-institute-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak167848f30b",
-"name": "Yellowjackets",
-"year": "2021",
-"type": "series",
-"section": "fo_series",
-"tmdb": 117488,
-"poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-"story": "تتحطم طائرة على متنها فريق كرة قدم يتكون من مجموعة من اللاعبات الموهوبات، وسرعان ما تُصبح حياتهن في خطرًا كبير في قلب الحياة البرية بأونتاريو.",
-"page": "https://akwam.ss/series/5994/yellowjackets-الموسم-الرابع",
-"src": "fs"
-},
-{
-"id": "ak09222072c8",
-"name": "Boston Blue",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 284736,
-"poster": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
-"story": "يتولى المحقق داني ريغان من شرطة نيويورك وظيفة في شرطة بوسطن ويُعيّن للعمل مع المحققة لينا سيلفر، وهي جزء من عائلة تعمل في مجال إنفاذ القانون تضم المدعية العامة ماي سيلفر، والمفتشة في الشرطة سارة سيلفر، والشرطي المبتدئ جونا سيلفر والقس إدوين بيترز. يأمل ريغان في تجديد التواصل مع ابنه شون في بوسطن.",
-"page": "https://akwam.ss/series/5860/boston-blue-الموسم-الثاني",
-"src": "fs"
+"section": "ar_series",
+"tmdb": 271184,
+"poster": "https://image.tmdb.org/t/p/w500/iBfMmmYqcEg0Env1mFgjwCdYzgh.jpg",
+"story": "يعيش الإعلامي فؤاد السرجاني حياة ناجحة بفضل سمعته المهنية ونزاهته المعروفة، لكن حياته تنقلب رأسا على عقب عندما يتورط ابنه يوسف في مقتل صديقته ميرنا. يجد فؤاد نفسه أمام أصعب اختبار في حياته، حيث يواجه صراعًا مؤلمًا بين رغبته في حمايته، وبين تمسكه بضرورة تحقيق العدالة.\n\nومع تصاعد التحقيقات وتزايد الضغوط الإعلامية والشخصية، يصبح على فؤاد اتخاذ قرارات مصيرية قد تغير مستقبله ومستقبل أسرته إلى الأبد.",
+"page": "https://akwam.ss/series/5683/للعدالة-وجه-آخر",
+"src": "as"
 }
 ]
