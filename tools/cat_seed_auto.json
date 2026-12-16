@@ -4956,18 +4956,6 @@
 "src": "fm"
 },
 {
-"id": "akde9cb30832",
-"name": "NCIS: New York",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 319800,
-"poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-"story": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to help lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world.",
-"page": "https://akwam.ss/series/5838/ncis-new-york",
-"src": "fs"
-},
-{
 "id": "ak9952e537a7",
 "name": "Elsbeth",
 "year": "2024",
@@ -5889,6 +5877,18 @@
 "poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
 "story": "في عام 1991، قبل سنوات من أحداث NCIS، بدأ Leroy Jethro Gibbs حياته المهنية كعميل خاص حديث العهد في مكتب NCIS Camp Pendleton الناشئ، حيث شكّل مكانه في فريق شجاع متقلب بقيادة أسطورة NCIS مايك فرانكس.",
 "page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
+"src": "fs"
+},
+{
+"id": "akde9cb30832",
+"name": "NCIS: New York",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 319800,
+"poster": "https://image.tmdb.org/t/p/w500/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+"story": "يعود العميل الخاص Sam Hanna إلى مسقط رأسه في مدينة نيويورك إلى المكتب الميداني لـ NCIS ويتعاون مع العميل الشرير Nick Schaeffer للمساعدة في قيادة فريق جديد حيث يتم تكليفهم بمهام عالية المخاطر للدفاع عن واحدة من أكثر المدن والموانئ حيوية في العالم.",
+"page": "https://akwam.ss/series/5838/ncis-new-york",
 "src": "fs"
 }
 ]
