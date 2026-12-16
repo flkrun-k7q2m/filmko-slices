@@ -4956,18 +4956,6 @@
 "src": "fm"
 },
 {
-"id": "ak27b26834f9",
-"name": "NCIS: Origins",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 243006,
-"poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
-"story": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
-"page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
-"src": "fs"
-},
-{
 "id": "akde9cb30832",
 "name": "NCIS: New York",
 "year": "2026",
@@ -5145,90 +5133,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
 "story": "يواجه \"باتسي\" و\"جون رامزي\" وطأة الحزن والتدقيق بعد مقتل ابنتهما، بينما يتعثر تحقيق تشوبه العيوب وسط النزاعات والضجة الإعلامية العارمة.",
 "page": "https://akwam.ss/series/6034/the-murder-of-jonbenet-ramsey",
-"src": "fs"
-},
-{
-"id": "ak09222072c8",
-"name": "Boston Blue",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 284736,
-"poster": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
-"story": "NYPD Detective Danny Reagan takes a job with the Boston PD and is paired with Detective Lena Silver, part of a law enforcement family comprised of District Attorney Mae Silver, Police Superintendent Sarah Silver, rookie cop Jonah Silver and Rev. Edwin Peters. Reagan hopes to reconnect with his son, Sean, in Boston.",
-"page": "https://akwam.ss/series/5860/boston-blue-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak3cab8c79d8",
-"name": "The Rainmaker",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 256711,
-"poster": "https://image.tmdb.org/t/p/w500/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
-"story": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
-"page": "https://akwam.ss/series/6039/the-rainmaker-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ake772b93285",
-"name": "Sheriff Country",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 253391,
-"poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-"story": "الشريف ميكي فوكس تحقق في الجرائم وتحاول حماية بلدة إيدجووتر الصغيرة، بينما تواجه مشاكل عائلية مع ابنتها ووالدها الخارج من السجن. ومع تزايد التهديدات الإجرامية، تجد نفسها مضطرة للموازنة بين عملها وحياتها العائلية",
-"page": "https://akwam.ss/series/5861/sheriff-country-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "akf34a351da6",
-"name": "Fire Country",
-"year": "2022",
-"type": "series",
-"section": "fo_series",
-"tmdb": 202297,
-"poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
-"story": "Seeking redemption and a shortened prison sentence, young convict Bode Donovan joins a firefighting program that returns him to his small Northern California hometown, where he and other inmates work alongside elite firefighters to extinguish massive blazes across the region.",
-"page": "https://akwam.ss/series/5862/fire-country-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak5a98662dc5",
-"name": "NCIS",
-"year": "2003",
-"type": "series",
-"section": "fo_series",
-"tmdb": 4614,
-"poster": "https://image.tmdb.org/t/p/w500/19ht0bW0v1BzQO3WO319R9EXSE6.jpg",
-"story": "تتناول حلقات المسلسل قصة العديد من المخاطر التي يتعرض لها العملاء السريين التابعين لمكتب العمليات الخاصة، والذي يتوجب عليهم التخفي الدائم في عملهم عن طريق استخدام هويات مزيفة للإيقاع بالخارجين عن القانون والذين يمثلون خطرًا وتهديدًا كبيرًا على الأمن القومي.",
-"page": "https://akwam.ss/series/5887/ncis-الموسم-24",
-"src": "fs"
-},
-{
-"id": "akca7d817ac2",
-"name": "The Institute",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 253372,
-"poster": "https://image.tmdb.org/t/p/w500/edXErT1XrdBd9s14TnKGH0gfNMj.jpg",
-"story": "تدور قصة المسلسل حول لوك إليس، فتى عبقري يبلغ من العمر 14 عامًا، يتعرض للاختطاف من أمام منزله، ويستيقظ ليجد نفسه داخل منشأة معزولة تُدعى \"المعهد\". هناك، يكتشف لوك أنه ليس وحده، بل برفقة مجموعة من الأطفال يمتلكون قوى غير عادية، تُدار هذه المنشأة من قبل الآنسة سيغسبي، وهي شخصية صارمة تتبنى مبررات غير تقليدية لاستخدام الأطفال في تجارب تُوصف بأنها قاسية، بدعوى السعي إلى هدف أكبر. في هذه الأجواء المقلقة، يعيش الأطفال تحت ضغط نفسي حاد، وتُفرض عليهم اختبارات مكثفة لاختبار قدراتهم.",
-"page": "https://akwam.ss/series/5965/the-institute-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak167848f30b",
-"name": "Yellowjackets",
-"year": "2021",
-"type": "series",
-"section": "fo_series",
-"tmdb": 117488,
-"poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-"story": "تتحطم طائرة على متنها فريق كرة قدم يتكون من مجموعة من اللاعبات الموهوبات، وسرعان ما تُصبح حياتهن في خطرًا كبير في قلب الحياة البرية بأونتاريو.",
-"page": "https://akwam.ss/series/5994/yellowjackets-الموسم-الرابع",
 "src": "fs"
 },
 {
@@ -5890,5 +5794,101 @@
 "story": "في مدينة تضح بالصراعات، يبرز محام استثنائي اتخذ من نصرة المظلومين قضية الحياته، ليس فقط داخل قاعات المحاكم، بل في ملاحقة الحقيقة خلف الكواليس.",
 "page": "https://akwam.ss/series/5467/صفر-واحد",
 "src": "as"
+},
+{
+"id": "ak5a98662dc5",
+"name": "NCIS",
+"year": "2003",
+"type": "series",
+"section": "fo_series",
+"tmdb": 4614,
+"poster": "https://image.tmdb.org/t/p/w500/19ht0bW0v1BzQO3WO319R9EXSE6.jpg",
+"story": "تتناول حلقات المسلسل قصة العديد من المخاطر التي يتعرض لها العملاء السريين التابعين لمكتب العمليات الخاصة، والذي يتوجب عليهم التخفي الدائم في عملهم عن طريق استخدام هويات مزيفة للإيقاع بالخارجين عن القانون والذين يمثلون خطرًا وتهديدًا كبيرًا على الأمن القومي.",
+"page": "https://akwam.ss/series/5887/ncis-الموسم-24",
+"src": "fs"
+},
+{
+"id": "akca7d817ac2",
+"name": "The Institute",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 253372,
+"poster": "https://image.tmdb.org/t/p/w500/edXErT1XrdBd9s14TnKGH0gfNMj.jpg",
+"story": "تدور قصة المسلسل حول لوك إليس، فتى عبقري يبلغ من العمر 14 عامًا، يتعرض للاختطاف من أمام منزله، ويستيقظ ليجد نفسه داخل منشأة معزولة تُدعى \"المعهد\". هناك، يكتشف لوك أنه ليس وحده، بل برفقة مجموعة من الأطفال يمتلكون قوى غير عادية، تُدار هذه المنشأة من قبل الآنسة سيغسبي، وهي شخصية صارمة تتبنى مبررات غير تقليدية لاستخدام الأطفال في تجارب تُوصف بأنها قاسية، بدعوى السعي إلى هدف أكبر. في هذه الأجواء المقلقة، يعيش الأطفال تحت ضغط نفسي حاد، وتُفرض عليهم اختبارات مكثفة لاختبار قدراتهم.",
+"page": "https://akwam.ss/series/5965/the-institute-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak167848f30b",
+"name": "Yellowjackets",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 117488,
+"poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+"story": "تتحطم طائرة على متنها فريق كرة قدم يتكون من مجموعة من اللاعبات الموهوبات، وسرعان ما تُصبح حياتهن في خطرًا كبير في قلب الحياة البرية بأونتاريو.",
+"page": "https://akwam.ss/series/5994/yellowjackets-الموسم-الرابع",
+"src": "fs"
+},
+{
+"id": "ak09222072c8",
+"name": "Boston Blue",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 284736,
+"poster": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
+"story": "يتولى المحقق في شرطة نيويورك داني ريغان وظيفة مع شرطة بوسطن ويتم إقرانه مع المحققة لينا سيلفر، وهي جزء من عائلة إنفاذ القانون المكونة من المدعي العام ماي سيلفر، ومشرفة الشرطة سارة سيلفر، والشرطي الصاعد جونا سيلفر والقس إدوين بيترز. يأمل ريغان في إعادة التواصل مع ابنه شون في بوسطن.",
+"page": "https://akwam.ss/series/5860/boston-blue-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak3cab8c79d8",
+"name": "The Rainmaker",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 256711,
+"poster": "https://image.tmdb.org/t/p/w500/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+"story": "بعد تخرجه حديثًا من كلية الحقوق، يواجه رودي بايلور وجهًا لوجه مع أسد قاعة المحكمة ليو دروموند بالإضافة إلى صديقته في كلية الحقوق سارة. يكشف رودي، جنبًا إلى جنب مع رئيسه بروزر ومحاميها الأشعث ديك، عن مؤامرتين متصلتين تحيطان بالوفاة الغامضة لابن موكلهم.",
+"page": "https://akwam.ss/series/6039/the-rainmaker-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ake772b93285",
+"name": "Sheriff Country",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 253391,
+"poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+"story": "الشريف ميكي فوكس تحقق في الجرائم وتحاول حماية بلدة إيدجووتر الصغيرة، بينما تواجه مشاكل عائلية مع ابنتها ووالدها الخارج من السجن. ومع تزايد التهديدات الإجرامية، تجد نفسها مضطرة للموازنة بين عملها وحياتها العائلية",
+"page": "https://akwam.ss/series/5861/sheriff-country-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "akf34a351da6",
+"name": "Fire Country",
+"year": "2022",
+"type": "series",
+"section": "fo_series",
+"tmdb": 202297,
+"poster": "https://image.tmdb.org/t/p/w500/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+"story": "سعيًا للخلاص وعقوبة سجن قصيرة، ينضم المدان الشاب بودي دونوفان إلى برنامج مكافحة الحرائق الذي يعيده إلى مسقط رأسه الصغير في شمال كاليفورنيا، حيث يعمل هو وسجناء آخرون جنبًا إلى جنب مع نخبة رجال الإطفاء لإطفاء الحرائق الهائلة في جميع أنحاء المنطقة.",
+"page": "https://akwam.ss/series/5862/fire-country-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak27b26834f9",
+"name": "NCIS: Origins",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 243006,
+"poster": "https://image.tmdb.org/t/p/w500/rntvbFEFReEHTkFwbSHhsLwilpO.jpg",
+"story": "في عام 1991، قبل سنوات من أحداث NCIS، بدأ Leroy Jethro Gibbs حياته المهنية كعميل خاص حديث العهد في مكتب NCIS Camp Pendleton الناشئ، حيث شكّل مكانه في فريق شجاع متقلب بقيادة أسطورة NCIS مايك فرانكس.",
+"page": "https://akwam.ss/series/5839/ncis-origins-الموسم-الثالث",
+"src": "fs"
 }
 ]
