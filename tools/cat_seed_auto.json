@@ -4584,18 +4584,6 @@
 "src": "fm"
 },
 {
-"id": "ak34fabd41ab",
-"name": "Becoming Karl Lagerfeld",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 132503,
-"poster": "https://image.tmdb.org/t/p/w500/elCuEABSrL7rGKwvTUB0xvGiBRr.jpg",
-"story": "في عام 1972، أصبح كارل لاغرفيلد مصممًا غير معروف للأزياء الجاهزة يبلغ من العمر 38 عامًا، وغير معروف إلى حد كبير لدى الجمهور. لقاءه مع الشاب جاك دي باشر، المتأنق الطموح والمغري، يغير كل شيء.",
-"page": "https://akwam.ss/series/6035/becoming-karl-lagerfeld",
-"src": "fs"
-},
-{
 "id": "ak0728164f8a",
 "name": "City of Blood",
 "year": "2026",
@@ -4680,30 +4668,6 @@
 "src": "as"
 },
 {
-"id": "akb394642940",
-"name": "Tuiskoms",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 283579,
-"poster": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
-"story": "بعد سلسلة من الأحداث المؤسفة، تقرر \"فلير\" الحزينة على خسارة لا تُعوّض أن تعود مع ابنتها إلى مسقط رأسها للبحث عن معنًى جديد لوجودها في الحياة.",
-"page": "https://akwam.ss/series/6037/tuiskoms-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak68c3a921d8",
-"name": "Rauls",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 336108,
-"poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-"story": "بعد أن سئم \"غابرييل\" من الإفلاس ودفنه في ديون عائلته، يميل إلى الوقوع مع أصدقائه المحتالين الذين يرتكبون عمليات احتيال عبر الإنترنت ويعيشون حياة مترفة.",
-"page": "https://akwam.ss/series/6036/rauls",
-"src": "fs"
-},
-{
 "id": "ak6cd81c6c29",
 "name": "صفر واحد",
 "year": "2026",
@@ -4713,114 +4677,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/im9E8CgiSp3HzE7rLNswi3a8UjN.jpg",
 "story": "في مدينة تضح بالصراعات، يبرز محام استثنائي اتخذ من نصرة المظلومين قضية الحياته، ليس فقط داخل قاعات المحاكم، بل في ملاحقة الحقيقة خلف الكواليس.",
 "page": "https://akwam.ss/series/5467/صفر-واحد",
-"src": "as"
-},
-{
-"id": "ake96b52a176",
-"name": "بهو الست لميا",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 339914,
-"poster": "https://image.tmdb.org/t/p/w500/uBjyN3ZI5q3Oyh8KPFkcGncLD02.jpg",
-"story": "في إطار كوميدي، تتمحور الأحداث حول شخصية الست لميا ومساعدها أبو شادي، والفندق الذي تديره، حيث يجمع شخصيات متنوعة من خلفيات اجتماعية وثقافية مختلفة. تنشأ بينهم سلسلة من المفارقات اليومية والمواقف الطريفة المشوقة، والتي تعكس تفاصيل الحياة اليومية بأسلوب ساخر ومرح.",
-"page": "https://akwam.ss/series/5852/بهو-الست-لميا",
-"src": "as"
-},
-{
-"id": "ak7ab7c02d13",
-"name": "طالع نازل: الحب اللي كان",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 294897,
-"poster": "https://image.tmdb.org/t/p/w500/9RpMgQpEnW4f6XhawbaIPZXZgHX.jpg",
-"story": "عندما تكتشف نورا أن زوجها، وهو ملحن شهير، تزوج بأخرى تحمل طفله، يتحول لحن خيانته إلى إيقاع لانتقامها. فتقرر اللعب على وتر سقوطه... ولو انتهت الحكاية بنشاز يخسر فيه الجميع.",
-"page": "https://akwam.ss/series/5829/طالع-نازل",
-"src": "as"
-},
-{
-"id": "ak70aea0623b",
-"name": "High Value Target",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 262486,
-"poster": "https://image.tmdb.org/t/p/w500/4nSCTRRvZ0nJrQT0a4MjtTsUDVS.jpg",
-"story": "مستوحى من أحداث حقيقية، مُهمة المحقق چون نيكسون للعثور على صدام حسين، في رحلة تمتد من المطاردة إلى ما بعدها.",
-"page": "https://akwam.ss/series/5711/الهدف",
-"src": "as"
-},
-{
-"id": "ak63b951d04d",
-"name": "النفس المطمئنة",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 311853,
-"poster": "https://image.tmdb.org/t/p/w500/ThhNhFCIFsYrOtJ2jXkb1ulOd0.jpg",
-"story": "بعد عودته إلى الوطن، يجد طلال نفسه منجرفًا في رحلة نفسية مظلمة، تتلاشى فيها الحدود الفاصلة بين الشعور بالذنب والرغبة ونزعاته المقلقة. ومع عودة المشاعر الدفينة المرتبطة بحب قديم إلى السطح، تزداد قوة الظلام الكامن بداخله. ويُجبر طلال على مواجهة سؤال مرعب: هل يستطيع التحرر من ماضيه، أم أنه سيبتلعه بالكامل؟",
-"page": "https://akwam.ss/series/5912/النفس-المطمئنة",
-"src": "as"
-},
-{
-"id": "akb325d36d08",
-"name": "سيدو وحورية",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 334557,
-"poster": "https://image.tmdb.org/t/p/w500/m3T7s4KkbB7RWo3nXkQ2NQevW1W.jpg",
-"story": "يقرر سيدو التكفل بحفيدته حورية بعد وفاة أمها المفاجئة. في فصلهما الجديد معا، يضطر كلاهما للاعتماد على بعضهما للتعافي من الفقد، ومن شبح يطل بظله القاتم من الماضي.",
-"page": "https://akwam.ss/series/5847/سيدو-وحورية",
-"src": "as"
-},
-{
-"id": "ak997d5bae16",
-"name": "خمسين خمسين",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293991,
-"poster": "https://image.tmdb.org/t/p/w500/jal1qi1CyqhtnMnBMdd1xZvHiLG.jpg",
-"story": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
-"page": "https://akwam.ss/series/5743/خمسين-خمسين",
-"src": "as"
-},
-{
-"id": "ak9e4a731482",
-"name": "سقف الوالد",
-"year": "2024",
-"type": "series",
-"section": "ar_series",
-"tmdb": 248609,
-"poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
-"story": "تدور أحداث الفيلم حول أب متسلط يجبر أطفاله على العيش في منزله إذا أرادوا الزواج، فينتهي الأمر بالأطفال المتزوجين بالعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف المضحكة....اقرأ المزيد",
-"page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
-"src": "as"
-},
-{
-"id": "akca6a5d3b8f",
-"name": "تيك تاك",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 339230,
-"poster": "https://image.tmdb.org/t/p/w500/qzuZJxXRPNKNSkzlx4F0Ah3v4bc.jpg",
-"story": "تبدأ أحداث المسلسل بوصول سيدة الأعمال النافذة تمارا حبيب إلى مطار بيروت، حيث تواجه اتهامًا رسميًا بالتورط في جريمة قتل غامضة، ليدخل ضابط الإنتربول تيم سلوم معها في مواجهة حافلة بالتحقيقات والمراوغات. ومع تتابع الأحداث، تتشابك روايات الشخصيات وتتكشف الأسرار وتتزايد الشبهات",
-"page": "https://akwam.ss/series/5876/تيك-تاك",
-"src": "as"
-},
-{
-"id": "ak5b0782925e",
-"name": "حب ع ورق",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 322993,
-"poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
-"story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
-"page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
 "src": "as"
 },
 {
@@ -5196,18 +5052,6 @@
 "src": "as"
 },
 {
-"id": "ak1359e1f9dc",
-"name": "حبتين",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 333630,
-"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
-"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
-"page": "https://akwam.ss/series/5730/حبتين",
-"src": "as"
-},
-{
 "id": "ak146dd2b4f6",
 "name": "سموم القيظ",
 "year": "2026",
@@ -5424,6 +5268,18 @@
 "src": "as"
 },
 {
+"id": "ak36368537ef",
+"name": "I Play Rocky",
+"year": "2026",
+"type": "movie",
+"section": "fo_movie",
+"tmdb": 1286656,
+"poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+"story": "يروي الفيلم القصة الحقيقية الملهمة لكواليس صناعة فيلم الملاكمة الأسطوري \"روكي\" عام 1976، متتبعاً رحلة الممثل الشاب والمغمور آنذاك \"سيلفستر ستالون\" الذي يعاني من الفقر وشلل جزئي في الوجه وصعوبة في النطق، لكنه يمتلك إيماناً لا يتزعزع بموهبته.",
+"page": "https://akwam.ss/movie/11827/i-play-rocky",
+"src": "fm"
+},
+{
 "id": "ak448ea64a3f",
 "name": "عروق الملح",
 "year": "2026",
@@ -5601,6 +5457,126 @@
 "poster": "https://image.tmdb.org/t/p/w500/zCLzJQ041XuDMdPp3sldnKHQJDH.jpg",
 "story": "تدور الأحداث حول سجينين سابقين يلتحقان بالعمل كحارسين أمنيين في أحد الكمبوندات السكنية المقامة فوق الكنز الذي قاما بدفنه، لتبدأ سلسلة من المواقف الطريفة والمفارقات الكوميدية.",
 "page": "https://akwam.ss/series/5903/دافنينه-سوا",
+"src": "as"
+},
+{
+"id": "ake96b52a176",
+"name": "بهو الست لميا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 339914,
+"poster": "https://image.tmdb.org/t/p/w500/uBjyN3ZI5q3Oyh8KPFkcGncLD02.jpg",
+"story": "في إطار كوميدي، تتمحور الأحداث حول شخصية الست لميا ومساعدها أبو شادي، والفندق الذي تديره، حيث يجمع شخصيات متنوعة من خلفيات اجتماعية وثقافية مختلفة. تنشأ بينهم سلسلة من المفارقات اليومية والمواقف الطريفة المشوقة، والتي تعكس تفاصيل الحياة اليومية بأسلوب ساخر ومرح.",
+"page": "https://akwam.ss/series/5852/بهو-الست-لميا",
+"src": "as"
+},
+{
+"id": "ak7ab7c02d13",
+"name": "طالع نازل: الحب اللي كان",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 294897,
+"poster": "https://image.tmdb.org/t/p/w500/9RpMgQpEnW4f6XhawbaIPZXZgHX.jpg",
+"story": "عندما تكتشف نورا أن زوجها، وهو ملحن شهير، تزوج بأخرى تحمل طفله، يتحول لحن خيانته إلى إيقاع لانتقامها. فتقرر اللعب على وتر سقوطه... ولو انتهت الحكاية بنشاز يخسر فيه الجميع.",
+"page": "https://akwam.ss/series/5829/طالع-نازل",
+"src": "as"
+},
+{
+"id": "ak70aea0623b",
+"name": "High Value Target",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 262486,
+"poster": "https://image.tmdb.org/t/p/w500/4nSCTRRvZ0nJrQT0a4MjtTsUDVS.jpg",
+"story": "مستوحى من أحداث حقيقية، مُهمة المحقق چون نيكسون للعثور على صدام حسين، في رحلة تمتد من المطاردة إلى ما بعدها.",
+"page": "https://akwam.ss/series/5711/الهدف",
+"src": "as"
+},
+{
+"id": "ak63b951d04d",
+"name": "النفس المطمئنة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 311853,
+"poster": "https://image.tmdb.org/t/p/w500/ThhNhFCIFsYrOtJ2jXkb1ulOd0.jpg",
+"story": "بعد عودته إلى الوطن، يجد طلال نفسه منجرفًا في رحلة نفسية مظلمة، تتلاشى فيها الحدود الفاصلة بين الشعور بالذنب والرغبة ونزعاته المقلقة. ومع عودة المشاعر الدفينة المرتبطة بحب قديم إلى السطح، تزداد قوة الظلام الكامن بداخله. ويُجبر طلال على مواجهة سؤال مرعب: هل يستطيع التحرر من ماضيه، أم أنه سيبتلعه بالكامل؟",
+"page": "https://akwam.ss/series/5912/النفس-المطمئنة",
+"src": "as"
+},
+{
+"id": "akb325d36d08",
+"name": "سيدو وحورية",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 334557,
+"poster": "https://image.tmdb.org/t/p/w500/m3T7s4KkbB7RWo3nXkQ2NQevW1W.jpg",
+"story": "يقرر سيدو التكفل بحفيدته حورية بعد وفاة أمها المفاجئة. في فصلهما الجديد معا، يضطر كلاهما للاعتماد على بعضهما للتعافي من الفقد، ومن شبح يطل بظله القاتم من الماضي.",
+"page": "https://akwam.ss/series/5847/سيدو-وحورية",
+"src": "as"
+},
+{
+"id": "ak997d5bae16",
+"name": "خمسين خمسين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293991,
+"poster": "https://image.tmdb.org/t/p/w500/jal1qi1CyqhtnMnBMdd1xZvHiLG.jpg",
+"story": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
+"page": "https://akwam.ss/series/5743/خمسين-خمسين",
+"src": "as"
+},
+{
+"id": "ak9e4a731482",
+"name": "سقف الوالد",
+"year": "2024",
+"type": "series",
+"section": "ar_series",
+"tmdb": 248609,
+"poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
+"story": "تدور أحداث الفيلم حول أب متسلط يجبر أطفاله على العيش في منزله إذا أرادوا الزواج، فينتهي الأمر بالأطفال المتزوجين بالعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف المضحكة....اقرأ المزيد",
+"page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
+"src": "as"
+},
+{
+"id": "ak1359e1f9dc",
+"name": "حبتين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 333630,
+"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
+"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
+"page": "https://akwam.ss/series/5730/حبتين",
+"src": "as"
+},
+{
+"id": "akca6a5d3b8f",
+"name": "تيك تاك",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 339230,
+"poster": "https://image.tmdb.org/t/p/w500/qzuZJxXRPNKNSkzlx4F0Ah3v4bc.jpg",
+"story": "تبدأ أحداث المسلسل بوصول سيدة الأعمال النافذة تمارا حبيب إلى مطار بيروت، حيث تواجه اتهامًا رسميًا بالتورط في جريمة قتل غامضة، ليدخل ضابط الإنتربول تيم سلوم معها في مواجهة حافلة بالتحقيقات والمراوغات. ومع تتابع الأحداث، تتشابك روايات الشخصيات وتتكشف الأسرار وتتزايد الشبهات",
+"page": "https://akwam.ss/series/5876/تيك-تاك",
+"src": "as"
+},
+{
+"id": "ak5b0782925e",
+"name": "حب ع ورق",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 322993,
+"poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
+"story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
+"page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
 "src": "as"
 },
 {
@@ -5928,15 +5904,51 @@
 "src": "fs"
 },
 {
-"id": "ak36368537ef",
-"name": "I Play Rocky",
+"id": "akb394642940",
+"name": "Tuiskoms",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 283579,
+"poster": "https://image.tmdb.org/t/p/w500/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
+"story": "بعد سلسلة من الأحداث المؤسفة، تقرر \"فلير\" الحزينة على خسارة لا تُعوّض أن تعود مع ابنتها إلى مسقط رأسها للبحث عن معنًى جديد لوجودها في الحياة.",
+"page": "https://akwam.ss/series/6037/tuiskoms-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak68c3a921d8",
+"name": "Rauls",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 336108,
+"poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+"story": "بعد أن سئم \"غابرييل\" من الإفلاس ودفنه في ديون عائلته، يميل إلى الوقوع مع أصدقائه المحتالين الذين يرتكبون عمليات احتيال عبر الإنترنت ويعيشون حياة مترفة.",
+"page": "https://akwam.ss/series/6036/rauls",
+"src": "fs"
+},
+{
+"id": "ak34fabd41ab",
+"name": "Becoming Karl Lagerfeld",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 132503,
+"poster": "https://image.tmdb.org/t/p/w500/elCuEABSrL7rGKwvTUB0xvGiBRr.jpg",
+"story": "في عام 1972، أصبح كارل لاغرفيلد مصممًا غير معروف يبلغ من العمر 38 عامًا للأزياء الجاهزة، وغير معروف إلى حد كبير لدى الجمهور. لقاءه مع الشاب جاك دي باشر، المتأنق الطموح والمغري، يغير كل شيء.",
+"page": "https://akwam.ss/series/6035/becoming-karl-lagerfeld",
+"src": "fs"
+},
+{
+"id": "ak75bff2fcaf",
+"name": "The Only Living Pickpocket in New York",
 "year": "2026",
 "type": "movie",
 "section": "fo_movie",
-"tmdb": 1286656,
-"poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-"story": "يروي الفيلم القصة الحقيقية الملهمة لكواليس صناعة فيلم الملاكمة الأسطوري \"روكي\" عام 1976، متتبعاً رحلة الممثل الشاب والمغمور آنذاك \"سيلفستر ستالون\" الذي يعاني من الفقر وشلل جزئي في الوجه وصعوبة في النطق، لكنه يمتلك إيماناً لا يتزعزع بموهبته.",
-"page": "https://akwam.ss/movie/11827/i-play-rocky",
+"tmdb": 1458099,
+"poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+"story": "حين تفشل إحدى عمليات السرقة، يجد نشال مخضرم نفسه مضطرًا إلى خوض رحلة عبر شوارع نيويورك لاستعادة ما سُرق، في مدينة لم يعد فيها مكان لأمثاله.",
+"page": "https://akwam.ss/movie/11826/the-only-living-pickpocket-in-new-york",
 "src": "fm"
 }
 ]
