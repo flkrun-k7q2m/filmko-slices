@@ -5208,6 +5208,78 @@
 "src": "fs"
 },
 {
+"id": "ak11ca84e69b",
+"name": "Sunshine Girls",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 331822,
+"poster": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+"story": "يؤدي الانتقال المفاجئ من مدينة نيويورك إلى كاليفورنيا إلى وصول الطموحة أوليفيا إلى مدرسة فالي هاي، حيث تهز المؤثرة المؤثرة رايلي وتايلور المحبة للخيول عامها الأول.",
+"page": "https://akwam.ss/series/6049/sunshine-girls",
+"src": "fs"
+},
+{
+"id": "ak5c4be5cf42",
+"name": "Stick",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 248830,
+"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
+"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "akcad5c5ff42",
+"name": "Only Murders in the Building",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 107113,
+"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
+"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
+"src": "fs"
+},
+{
+"id": "ak8b8844e7fc",
+"name": "FBI",
+"year": "2018",
+"type": "series",
+"section": "fo_series",
+"tmdb": 80748,
+"poster": "https://image.tmdb.org/t/p/w500/zfKS4WL0OZ9udpNoSYZw91VB3aH.jpg",
+"story": "من أجل الحفاظ على أن يسود اﻷمن واﻷمان في مدينة نيويورك، تدور احداث المسلسل عن دراما المغامرات واﻹثارة في مكتب التحقيقات الفيدرالية اﻷمريكية واستخدامهم كل وسائل التفكير والتكنولوجيا الحديثة.",
+"page": "https://akwam.ss/series/5820/fbi-الموسم-التاسع",
+"src": "fs"
+},
+{
+"id": "ak43385b92f9",
+"name": "CIA",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 289560,
+"poster": "https://image.tmdb.org/t/p/w500/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
+"story": "عندما تتم إعارة العميل الخاص لمكتب التحقيقات الفيدرالي بيل جودمان إلى فرقة عمل سرية تابعة لوكالة المخابرات المركزية ومكتب التحقيقات الفيدرالي، يجد نفسه متعاونًا مع ضابط القضايا السري والمخادع في وكالة المخابرات المركزية كولين جلاس. يعملون معًا في عمليات سرية في نيويورك، ويكشفون عن المؤامرات الدولية والخلايا الإرهابية والأسرار الجيوسياسية.",
+"page": "https://akwam.ss/series/5819/cia-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak803d89628b",
+"name": "Bad Monkey",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 130853,
+"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
+"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
+"src": "fs"
+},
+{
 "id": "ak4c85aa157c",
 "name": "عنبر الموت",
 "year": "2026",
@@ -5371,7 +5443,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسرارًا خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -5877,78 +5949,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/kKMbkJfbK2TdAvEcnydGoC9PqUj.jpg",
 "story": "في أصغر أقسام شرطة العاصمة، وحدة جرائم التراث، يتعامل محقق محب للفن مع القضايا المرتبطة بعالم الفن والتحف والمقتنيات والتراث الثقافي.",
 "page": "https://akwam.ss/series/6048/art-detectives-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak11ca84e69b",
-"name": "Sunshine Girls",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 331822,
-"poster": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-"story": "يؤدي الانتقال المفاجئ من مدينة نيويورك إلى كاليفورنيا إلى وصول الطموحة أوليفيا إلى مدرسة فالي هاي، حيث تهز المؤثرة المؤثرة رايلي وتايلور المحبة للخيول عامها الأول.",
-"page": "https://akwam.ss/series/6049/sunshine-girls",
-"src": "fs"
-},
-{
-"id": "ak5c4be5cf42",
-"name": "Stick",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 248830,
-"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
-"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "akcad5c5ff42",
-"name": "Only Murders in the Building",
-"year": "2021",
-"type": "series",
-"section": "fo_series",
-"tmdb": 107113,
-"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
-"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
-"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
-"src": "fs"
-},
-{
-"id": "ak8b8844e7fc",
-"name": "FBI",
-"year": "2018",
-"type": "series",
-"section": "fo_series",
-"tmdb": 80748,
-"poster": "https://image.tmdb.org/t/p/w500/zfKS4WL0OZ9udpNoSYZw91VB3aH.jpg",
-"story": "من أجل الحفاظ على أن يسود اﻷمن واﻷمان في مدينة نيويورك، تدور احداث المسلسل عن دراما المغامرات واﻹثارة في مكتب التحقيقات الفيدرالية اﻷمريكية واستخدامهم كل وسائل التفكير والتكنولوجيا الحديثة.",
-"page": "https://akwam.ss/series/5820/fbi-الموسم-التاسع",
-"src": "fs"
-},
-{
-"id": "ak43385b92f9",
-"name": "CIA",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 289560,
-"poster": "https://image.tmdb.org/t/p/w500/fEXauqIabKrMPQ2lVTHKdrkrR4Z.jpg",
-"story": "عندما تتم إعارة العميل الخاص لمكتب التحقيقات الفيدرالي بيل جودمان إلى فرقة عمل سرية تابعة لوكالة المخابرات المركزية ومكتب التحقيقات الفيدرالي، يجد نفسه متعاونًا مع ضابط القضايا السري والمخادع في وكالة المخابرات المركزية كولين جلاس. يعملون معًا في عمليات سرية في نيويورك، ويكشفون عن المؤامرات الدولية والخلايا الإرهابية والأسرار الجيوسياسية.",
-"page": "https://akwam.ss/series/5819/cia-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak803d89628b",
-"name": "Bad Monkey",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 130853,
-"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
-"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
 "src": "fs"
 }
 ]
