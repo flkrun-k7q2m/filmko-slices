@@ -5124,6 +5124,30 @@
 "src": "as"
 },
 {
+"id": "ak3cab8c79d8",
+"name": "The Rainmaker",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 256711,
+"poster": "https://image.tmdb.org/t/p/w500/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
+"story": "بعد تخرجه حديثًا من كلية الحقوق، يواجه رودي بايلور وجهًا لوجه مع أسد قاعة المحكمة ليو دروموند بالإضافة إلى صديقته في كلية الحقوق سارة. يكشف رودي، جنبًا إلى جنب مع رئيسه بروزر ومحاميها الأشعث ديك، عن مؤامرتين متصلتين تحيطان بالوفاة الغامضة لابن موكلهم.",
+"page": "https://akwam.ss/series/6039/the-rainmaker-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ake772b93285",
+"name": "Sheriff Country",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 253391,
+"poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
+"story": "الشريف ميكي فوكس تحقق في الجرائم وتحاول حماية بلدة إيدجووتر الصغيرة، بينما تواجه مشاكل عائلية مع ابنتها ووالدها الخارج من السجن. ومع تزايد التهديدات الإجرامية، تجد نفسها مضطرة للموازنة بين عملها وحياتها العائلية",
+"page": "https://akwam.ss/series/5861/sheriff-country-الموسم-الثاني",
+"src": "fs"
+},
+{
 "id": "ak4c85aa157c",
 "name": "عنبر الموت",
 "year": "2026",
@@ -5925,30 +5949,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/81IhL3ckAgJ9J8vHazlUA5BNs8G.jpg",
 "story": "يتولى المحقق في شرطة نيويورك داني ريغان وظيفة مع شرطة بوسطن ويتم إقرانه مع المحققة لينا سيلفر، وهي جزء من عائلة إنفاذ القانون المكونة من المدعي العام ماي سيلفر، ومشرفة الشرطة سارة سيلفر، والشرطي الصاعد جونا سيلفر والقس إدوين بيترز. يأمل ريغان في إعادة التواصل مع ابنه شون في بوسطن.",
 "page": "https://akwam.ss/series/5860/boston-blue-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak3cab8c79d8",
-"name": "The Rainmaker",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 256711,
-"poster": "https://image.tmdb.org/t/p/w500/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
-"story": "بعد تخرجه حديثًا من كلية الحقوق، يواجه رودي بايلور وجهًا لوجه مع أسد قاعة المحكمة ليو دروموند بالإضافة إلى صديقته في كلية الحقوق سارة. يكشف رودي، جنبًا إلى جنب مع رئيسه بروزر ومحاميها الأشعث ديك، عن مؤامرتين متصلتين تحيطان بالوفاة الغامضة لابن موكلهم.",
-"page": "https://akwam.ss/series/6039/the-rainmaker-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ake772b93285",
-"name": "Sheriff Country",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 253391,
-"poster": "https://image.tmdb.org/t/p/w500/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-"story": "الشريف ميكي فوكس تحقق في الجرائم وتحاول حماية بلدة إيدجووتر الصغيرة، بينما تواجه مشاكل عائلية مع ابنتها ووالدها الخارج من السجن. ومع تزايد التهديدات الإجرامية، تجد نفسها مضطرة للموازنة بين عملها وحياتها العائلية",
-"page": "https://akwam.ss/series/5861/sheriff-country-الموسم-الثاني",
 "src": "fs"
 }
 ]
