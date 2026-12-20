@@ -5376,90 +5376,6 @@
 "src": "fm"
 },
 {
-"id": "ak4c9ffcf6e7",
-"name": "Maestro",
-"year": "2022",
-"type": "series",
-"section": "fo_series",
-"tmdb": 209504,
-"poster": "https://image.tmdb.org/t/p/w500/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
-"story": "يذهب موسيقار إلى جزيرة ذات مناظر خلّابة ليقود مهرجانًا موسيقيًّا، وهناك يشرع في علاقة حبّ غير متوقعة ويجد نفسه متورّطًا في مشاكل الآخرين.",
-"page": "https://akwam.ss/series/6058/maestro-الموسم-الرابع",
-"src": "fs"
-},
-{
-"id": "ak2ef6e24c02",
-"name": "Living the Dream",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 305520,
-"poster": "https://image.tmdb.org/t/p/w500/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
-"story": "أفضل الأصدقاء ديس وراي هما شابان من لندن يشعران أنه كان ينبغي عليهما تحقيق النجاح الآن. وبدلاً من ذلك، فهم عالقون في شركة تهدف إلى إنقاذ الكوكب تدعى Ecofood، ويعملون ضمن فريق التواصل الاجتماعي التابع لها مقابل القليل من المال. الآن يجب عليهم أن يتنقلوا بين الرومانسية المحرجة في مكان العمل، والأخطاء الفادحة في الموارد البشرية، والتوجيهات من مكتب لوس أنجلوس واستنكار والد راي.",
-"page": "https://akwam.ss/series/6057/living-the-dream",
-"src": "fs"
-},
-{
-"id": "ak2685dab9a9",
-"name": "Dexter: Resurrection",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 259909,
-"poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-"story": "يستيقظ دكستر مورغان من غيبوبته ليجد هاريسون قد اختفى دون أثر. يدرك دكستر وطأة ما حمّله ابنه، فينطلق إلى مدينة نيويورك، عازمًا على العثور عليه وتصحيح الأمور. لكن طي صفحة الماضي لن يكون سهلًا. عندما يصل أنجيل باتيستا من ميامي مترو بأسئلة، يدرك دكستر أن ماضيه يلاحقه بسرعة. وبينما يشق الأب والابن طريقهما في ظلام المدينة التي لا تنام، يجدان نفسيهما في وضع أعمق مما كانا يتخيلان - وأن المخرج الوحيد هو التعاون.",
-"page": "https://akwam.ss/series/5916/dexter-resurrection-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "akfffa4c1510",
-"name": "Tulsa King",
-"year": "2022",
-"type": "series",
-"section": "fo_series",
-"tmdb": 153312,
-"poster": "https://image.tmdb.org/t/p/w500/7pPmaSMKk1VVQH0oS7tceROYcZa.jpg",
-"story": "يخرج دوايت مانفريدي، زعيم مافيا من نيويورك، من السجن بعد ٢٥ عامًا، لكن زعيمه يرسله إلى مدينة تولسا في أوكلاهوما ليبدأ حياة جديدة بعيدًا عن نفوذه السابق. هناك، يشكّل دوايت فريقًا من أشخاص غير متوقعين ويبدأ ببناء إمبراطوريته الإجرامية الخاصة، بينما يواجه منافسين وأعداءً يهددون طموحه",
-"page": "https://akwam.ss/series/5868/tulsa-king-الموسم-الرابع",
-"src": "fs"
-},
-{
-"id": "ak6270114658",
-"name": "Wentworth: Halfway Home",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 329802,
-"poster": "https://image.tmdb.org/t/p/w500/kPXEhMJocuL8VZTm4LNNa1s9wqm.jpg",
-"story": "من خلف القضبان إلى الحياة في الخارج، تتعمق سلسلة Wentworth العرضية في عالم جديد من الفداء والبقاء على قيد الحياة بعد الحياة المشروطة وتحدياتها في عالم تغير قبلهم.",
-"page": "https://akwam.ss/series/6054/wentworth-halfway-home",
-"src": "fs"
-},
-{
-"id": "akb9d994101c",
-"name": "La Cage",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 230003,
-"poster": "https://image.tmdb.org/t/p/w500/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
-"story": "يجد مقاتل شاب يحلم بالاحتراف صعوبة في إثبات مكانته، إلى أن يدخل في مواجهة غير متوقعة تمنحه فرصة هائلة ومنافسًا لا يعرف الرحمة في القفص.",
-"page": "https://akwam.ss/series/6053/la-cage-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak1a6428ab5f",
-"name": "Nocturne",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 292741,
-"poster": "https://image.tmdb.org/t/p/w500/dQwzdwQxkONKtzzB3r4Fr9JF1Ij.jpg",
-"story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
-"page": "https://akwam.ss/series/5917/nocturne",
-"src": "fs"
-},
-{
 "id": "ak1734c3276c",
 "name": "Maxton Hall – Die Welt zwischen uns",
 "year": "2024",
@@ -5496,18 +5412,6 @@
 "src": "fs"
 },
 {
-"id": "ak8b414a0f9e",
-"name": "كوميدي تانا",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 314401,
-"poster": "https://image.tmdb.org/t/p/w500/3usGlNEebVyLW5y6NBdbJqVSQBw.jpg",
-"story": "تدور أحداث المسلسل في قالب حلقات منفصلة متصلة، تسلط الضوء على المتناقضات اليومية والتحولات السريعة التي طرأت على المجتمع الخليجي، مع التركيز على الصراع بين العادات الموروثة  والانفتاح المفاجئ.",
-"page": "https://akwam.ss/series/5384/كوميدي-تانا",
-"src": "as"
-},
-{
 "id": "akd12e46aec1",
 "name": "الجيران",
 "year": "2026",
@@ -5541,6 +5445,30 @@
 "poster": "https://image.tmdb.org/t/p/w500/heolmozDVEUzyFg2B2eJ5wGQjIy.jpg",
 "story": "تدور أحداث الجزء الخامس في عام 1969، مع عودة عليوي من لندن، لكنه سرعان ما يواجه الكثير من المتاعب قبل أن يلتقي بوالدته، وتبدأ الشرطة في البحث عنه، حيث يستكشف المسلسل ظروف وجوانب الحياة المختلفة في تلك الفترة.",
 "page": "https://akwam.ss/series/5401/بيت-الطين",
+"src": "as"
+},
+{
+"id": "akd07db7e42d",
+"name": "بيت بابا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 309165,
+"poster": "https://image.tmdb.org/t/p/w500/vVBaOytNtuZHqzoOSxH2xorBEyN.jpg",
+"story": "في إطار كوميدي، وبعد تقاعده من عمله كناظر لإحدى المدارس لسنوات طويلة، يتفرغ الناظر لرعاية عائلته، لكنه يكتشف الفوضى الكبيرة والخلل الذي أصبح من الصعب إصلاحه، ليكتشف أن إدارة شؤون الأسرة أصعب بكثير من إدارة مدرسة بأكملها.",
+"page": "https://akwam.ss/series/6009/بيت-بابا-الموسم-الثاني",
+"src": "as"
+},
+{
+"id": "akdb60328a1a",
+"name": "سكرة الحب",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 283981,
+"poster": "https://image.tmdb.org/t/p/w500/bAwfKdglkeI2y50jM0QM9sV6f5Y.jpg",
+"story": "تدور الأحداث في إطار درامي رومانسي، مركّزة على شخصيات تواجه صراعات متنوعة. يسلط العمل الضوء على قصص من عاشوا الحروب في سوريا ولبنان، وتأثير تلك التجارب على حياتهم وشخصياتهم.",
+"page": "https://akwam.ss/series/6018/سكرة-الحب",
 "src": "as"
 },
 {
@@ -5592,18 +5520,6 @@
 "src": "as"
 },
 {
-"id": "akd07db7e42d",
-"name": "بيت بابا",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 309165,
-"poster": "https://image.tmdb.org/t/p/w500/vVBaOytNtuZHqzoOSxH2xorBEyN.jpg",
-"story": "في إطار كوميدي، وبعد تقاعده من عمله كناظر لإحدى المدارس لسنوات طويلة، يتفرغ الناظر لرعاية عائلته، لكنه يكتشف الفوضى الكبيرة والخلل الذي أصبح من الصعب إصلاحه، ليكتشف أن إدارة شؤون الأسرة أصعب بكثير من إدارة مدرسة بأكملها.",
-"page": "https://akwam.ss/series/6009/بيت-بابا-الموسم-الثاني",
-"src": "as"
-},
-{
 "id": "ak20c6ad30fd",
 "name": "عالم افتراضي",
 "year": "2026",
@@ -5613,18 +5529,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/6yBsCoRlnczcxm9E62x0I0mJ2h9.jpg",
 "story": "تتغير حياة حسن، وهو معلم تاريخ، تغيراً جذرياً بعد تعرض ابنه لحدث صادم؛ وهو تحول يضعه أمام واقع جديد، ويثير تساؤلات عديدة حول تأثير العالم الرقمي على حياة الأفراد والأسر.",
 "page": "https://akwam.ss/series/6015/عالم-افتراضي",
-"src": "as"
-},
-{
-"id": "akdb60328a1a",
-"name": "سكرة الحب",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 283981,
-"poster": "https://image.tmdb.org/t/p/w500/bAwfKdglkeI2y50jM0QM9sV6f5Y.jpg",
-"story": "تدور الأحداث في إطار درامي رومانسي، مركّزة على شخصيات تواجه صراعات متنوعة. يسلط العمل الضوء على قصص من عاشوا الحروب في سوريا ولبنان، وتأثير تلك التجارب على حياتهم وشخصياتهم.",
-"page": "https://akwam.ss/series/6018/سكرة-الحب",
 "src": "as"
 },
 {
@@ -6118,5 +6022,101 @@
 "story": "تمتد تفاصيل هذه المقتطفات الكوميدية من هدوء الصحراء إلى صخب المدينة، حيث تسرد أربع حكايات عن الطموح والرغبة... ومَن يستهويهم السعي ورائها.",
 "page": "https://akwam.ss/series/5556/مسلسل-الخلاط",
 "src": "as"
+},
+{
+"id": "ak8b414a0f9e",
+"name": "كوميدي تانا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314401,
+"poster": "https://image.tmdb.org/t/p/w500/3usGlNEebVyLW5y6NBdbJqVSQBw.jpg",
+"story": "تدور أحداث المسلسل في قالب حلقات منفصلة متصلة، تسلط الضوء على المتناقضات اليومية والتحولات السريعة التي طرأت على المجتمع الخليجي، مع التركيز على الصراع بين العادات الموروثة  والانفتاح المفاجئ.",
+"page": "https://akwam.ss/series/5384/كوميدي-تانا",
+"src": "as"
+},
+{
+"id": "ak4c9ffcf6e7",
+"name": "Maestro",
+"year": "2022",
+"type": "series",
+"section": "fo_series",
+"tmdb": 209504,
+"poster": "https://image.tmdb.org/t/p/w500/6lacPlstK6mcdu3tYAj5GXmJJZR.jpg",
+"story": "يذهب موسيقار إلى جزيرة ذات مناظر خلّابة ليقود مهرجانًا موسيقيًّا، وهناك يشرع في علاقة حبّ غير متوقعة ويجد نفسه متورّطًا في مشاكل الآخرين.",
+"page": "https://akwam.ss/series/6058/maestro-الموسم-الرابع",
+"src": "fs"
+},
+{
+"id": "ak2ef6e24c02",
+"name": "Living the Dream",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 305520,
+"poster": "https://image.tmdb.org/t/p/w500/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+"story": "أفضل الأصدقاء ديس وراي هما شابان من لندن يشعران أنه كان ينبغي عليهما تحقيق النجاح الآن. وبدلاً من ذلك، فهم عالقون في شركة تهدف إلى إنقاذ الكوكب تدعى Ecofood، ويعملون ضمن فريق التواصل الاجتماعي التابع لها مقابل القليل من المال. الآن يجب عليهم أن يتنقلوا بين الرومانسية المحرجة في مكان العمل، والأخطاء الفادحة في الموارد البشرية، والتوجيهات من مكتب لوس أنجلوس واستنكار والد راي.",
+"page": "https://akwam.ss/series/6057/living-the-dream",
+"src": "fs"
+},
+{
+"id": "ak2685dab9a9",
+"name": "Dexter: Resurrection",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 259909,
+"poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+"story": "يستيقظ دكستر مورغان من غيبوبته ليجد هاريسون قد اختفى دون أثر. يدرك دكستر وطأة ما حمّله ابنه، فينطلق إلى مدينة نيويورك، عازمًا على العثور عليه وتصحيح الأمور. لكن طي صفحة الماضي لن يكون سهلًا. عندما يصل أنجيل باتيستا من ميامي مترو بأسئلة، يدرك دكستر أن ماضيه يلاحقه بسرعة. وبينما يشق الأب والابن طريقهما في ظلام المدينة التي لا تنام، يجدان نفسيهما في وضع أعمق مما كانا يتخيلان - وأن المخرج الوحيد هو التعاون.",
+"page": "https://akwam.ss/series/5916/dexter-resurrection-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "akfffa4c1510",
+"name": "Tulsa King",
+"year": "2022",
+"type": "series",
+"section": "fo_series",
+"tmdb": 153312,
+"poster": "https://image.tmdb.org/t/p/w500/7pPmaSMKk1VVQH0oS7tceROYcZa.jpg",
+"story": "يخرج دوايت مانفريدي، زعيم مافيا من نيويورك، من السجن بعد ٢٥ عامًا، لكن زعيمه يرسله إلى مدينة تولسا في أوكلاهوما ليبدأ حياة جديدة بعيدًا عن نفوذه السابق. هناك، يشكّل دوايت فريقًا من أشخاص غير متوقعين ويبدأ ببناء إمبراطوريته الإجرامية الخاصة، بينما يواجه منافسين وأعداءً يهددون طموحه",
+"page": "https://akwam.ss/series/5868/tulsa-king-الموسم-الرابع",
+"src": "fs"
+},
+{
+"id": "ak6270114658",
+"name": "Wentworth: Halfway Home",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 329802,
+"poster": "https://image.tmdb.org/t/p/w500/kPXEhMJocuL8VZTm4LNNa1s9wqm.jpg",
+"story": "من خلف القضبان إلى الحياة في الخارج، تتعمق سلسلة Wentworth العرضية في عالم جديد من الفداء والبقاء على قيد الحياة بعد الحياة المشروطة وتحدياتها في عالم تغير قبلهم.",
+"page": "https://akwam.ss/series/6054/wentworth-halfway-home",
+"src": "fs"
+},
+{
+"id": "akb9d994101c",
+"name": "La Cage",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 230003,
+"poster": "https://image.tmdb.org/t/p/w500/sF1ltbcXuxjzxGXMa75F1Ro9gER.jpg",
+"story": "يجد مقاتل شاب يحلم بالاحتراف صعوبة في إثبات مكانته، إلى أن يدخل في مواجهة غير متوقعة تمنحه فرصة هائلة ومنافسًا لا يعرف الرحمة في القفص.",
+"page": "https://akwam.ss/series/6053/la-cage-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak1a6428ab5f",
+"name": "Nocturne",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 292741,
+"poster": "https://image.tmdb.org/t/p/w500/dQwzdwQxkONKtzzB3r4Fr9JF1Ij.jpg",
+"story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
+"page": "https://akwam.ss/series/5917/nocturne",
+"src": "fs"
 }
 ]
