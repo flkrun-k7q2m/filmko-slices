@@ -5352,54 +5352,6 @@
 "src": "as"
 },
 {
-"id": "ak9e4a731482",
-"name": "سقف الوالد",
-"year": "2024",
-"type": "series",
-"section": "ar_series",
-"tmdb": 248609,
-"poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
-"story": "تدور أحداث الفيلم حول أب متسلط يجبر أطفاله على العيش في منزله إذا أرادوا الزواج، فينتهي الأمر بالأطفال المتزوجين بالعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف المضحكة....اقرأ المزيد",
-"page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
-"src": "as"
-},
-{
-"id": "ak1359e1f9dc",
-"name": "حبتين",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 333630,
-"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
-"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
-"page": "https://akwam.ss/series/5730/حبتين",
-"src": "as"
-},
-{
-"id": "akca6a5d3b8f",
-"name": "تيك تاك",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 339230,
-"poster": "https://image.tmdb.org/t/p/w500/qzuZJxXRPNKNSkzlx4F0Ah3v4bc.jpg",
-"story": "تبدأ أحداث المسلسل بوصول سيدة الأعمال النافذة تمارا حبيب إلى مطار بيروت، حيث تواجه اتهامًا رسميًا بالتورط في جريمة قتل غامضة، ليدخل ضابط الإنتربول تيم سلوم معها في مواجهة حافلة بالتحقيقات والمراوغات. ومع تتابع الأحداث، تتشابك روايات الشخصيات وتتكشف الأسرار وتتزايد الشبهات",
-"page": "https://akwam.ss/series/5876/تيك-تاك",
-"src": "as"
-},
-{
-"id": "ak5b0782925e",
-"name": "حب ع ورق",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 322993,
-"poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
-"story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
-"page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
-"src": "as"
-},
-{
 "id": "ak2685dab9a9",
 "name": "Dexter: Resurrection",
 "year": "2025",
@@ -5947,7 +5899,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​A thrilling Egyptian drama series revolving around complex and intertwined conflicts that raise deep human and social questions, pushing the characters into critical situations that reveal hidden secrets and alter the course of events",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -6033,6 +5985,54 @@
 "poster": "https://image.tmdb.org/t/p/w500/jal1qi1CyqhtnMnBMdd1xZvHiLG.jpg",
 "story": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
 "page": "https://akwam.ss/series/5743/خمسين-خمسين",
+"src": "as"
+},
+{
+"id": "ak9e4a731482",
+"name": "سقف الوالد",
+"year": "2024",
+"type": "series",
+"section": "ar_series",
+"tmdb": 248609,
+"poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
+"story": "تدور أحداث الفيلم حول أب متسلط يجبر أطفاله على العيش في منزله إذا أرادوا الزواج، فينتهي الأمر بالأطفال المتزوجين بالعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف المضحكة....اقرأ المزيد",
+"page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
+"src": "as"
+},
+{
+"id": "ak1359e1f9dc",
+"name": "حبتين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 333630,
+"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
+"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
+"page": "https://akwam.ss/series/5730/حبتين",
+"src": "as"
+},
+{
+"id": "akca6a5d3b8f",
+"name": "تيك تاك",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 339230,
+"poster": "https://image.tmdb.org/t/p/w500/qzuZJxXRPNKNSkzlx4F0Ah3v4bc.jpg",
+"story": "تبدأ أحداث المسلسل بوصول سيدة الأعمال النافذة تمارا حبيب إلى مطار بيروت، حيث تواجه اتهامًا رسميًا بالتورط في جريمة قتل غامضة، ليدخل ضابط الإنتربول تيم سلوم معها في مواجهة حافلة بالتحقيقات والمراوغات. ومع تتابع الأحداث، تتشابك روايات الشخصيات وتتكشف الأسرار وتتزايد الشبهات",
+"page": "https://akwam.ss/series/5876/تيك-تاك",
+"src": "as"
+},
+{
+"id": "ak5b0782925e",
+"name": "حب ع ورق",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 322993,
+"poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
+"story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
+"page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
 "src": "as"
 }
 ]
