@@ -5112,18 +5112,6 @@
 "src": "as"
 },
 {
-"id": "ak666f881aec",
-"name": "تحت السن",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293421,
-"poster": "https://image.tmdb.org/t/p/w500/yRXS84CV4CpyoDKeErHz5mBAjkY.jpg",
-"story": "عند اختفاء طالبة في مدرسة للبنات، تبدأ الأسرار بالتسرب من بين الجدران. تتردد أصداء همسات الهوس والغيرة والخيانة في أروقة المدرسة ويتوجب على فتاة واحدة أن تشق طريقها عبر متاهة من الأكاذيب لكشف الحقيقة.",
-"page": "https://akwam.ss/series/5696/تحت-السن-underage",
-"src": "as"
-},
-{
 "id": "ak54bd51f8d2",
 "name": "سستر فخرية",
 "year": "2026",
@@ -5301,54 +5289,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/iOxKhfpHT15wVfU2Wgs1gGonpee.jpg",
 "story": "تتمحور أحداث المسلسل حول حياة برلماني لبناني يقع ضحية لعملية اغتيال مدبرة، تاركاً وراءه زوجة في مقتبل العمر وطفلتين. وفي خضم محاولتها للاستمرار، تنجذب الأرملة الشابة نحو قصة حب جديدة مع مدير إحدى الشركات. ولكن، بين طيات هذه العلاقة وبين حقيقة ما جرى في ليلة الاغتيال، تبرز تساؤلات مثيرة: هل انتهى دور النائب حقاً؟ أم أن للقدر كلمة أخرى ستغير مجرى الأحداث وتكشف المستور؟",
 "page": "https://akwam.ss/series/5406/سر-وقدر",
-"src": "as"
-},
-{
-"id": "ak085e0ff4bc",
-"name": "بنج كلي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293993,
-"poster": "https://image.tmdb.org/t/p/w500/9UQxEYzezejMAD02oYKopICX82q.jpg",
-"story": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
-"page": "https://akwam.ss/series/5698/بنج-كلي",
-"src": "as"
-},
-{
-"id": "ak6c43a1977d",
-"name": "للعدالة وجه آخر",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 271184,
-"poster": "https://image.tmdb.org/t/p/w500/iBfMmmYqcEg0Env1mFgjwCdYzgh.jpg",
-"story": "يعيش الإعلامي فؤاد السرجاني حياة ناجحة بفضل سمعته المهنية ونزاهته المعروفة، لكن حياته تنقلب رأسا على عقب عندما يتورط ابنه يوسف في مقتل صديقته ميرنا. يجد فؤاد نفسه أمام أصعب اختبار في حياته، حيث يواجه صراعًا مؤلمًا بين رغبته في حمايته، وبين تمسكه بضرورة تحقيق العدالة.\n\nومع تصاعد التحقيقات وتزايد الضغوط الإعلامية والشخصية، يصبح على فؤاد اتخاذ قرارات مصيرية قد تغير مستقبله ومستقبل أسرته إلى الأبد.",
-"page": "https://akwam.ss/series/5683/للعدالة-وجه-آخر",
-"src": "as"
-},
-{
-"id": "ak14a2cd960d",
-"name": "سندس",
-"year": "2022",
-"type": "series",
-"section": "ar_series",
-"tmdb": 201575,
-"poster": "https://image.tmdb.org/t/p/w500/hXzqR38Ah5dHjwCsTxlGAmkFKPt.jpg",
-"story": "بعد أن تفصل من عملها كمرشدة، ينتهي المطاف بسندس مربية لعائلة رجل أعمال أرمل، لكنها تصدم بكثير من العقبات حين تجد الأسرة هشة من الداخل، في هذا الكوميدي الوثائقي",
-"page": "https://akwam.ss/series/5710/سندس-الموسم-الثالث",
-"src": "as"
-},
-{
-"id": "akd9570ec771",
-"name": "كولبة",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 339219,
-"poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
-"story": "The series \"Kolba\" takes place in 2014 on the Syrian-Turkish border, where a Syrian soldier on a secret mission encounters an opposition doctor who has lost his way. Both find themselves trapped inside an abandoned mud hut due to heavy shelling outside. The tight walls of the place force them into a psychological and human confrontation that transcends their political differences, until a mysterious woman unexpectedly bursts in, turning events upside down and uncovering shocking truths about the real secret behind the soldier's mission.",
-"page": "https://akwam.ss/series/5787/كولبة",
 "src": "as"
 },
 {
@@ -5899,7 +5839,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسرارًا خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -6033,6 +5973,66 @@
 "poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
 "story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
 "page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
+"src": "as"
+},
+{
+"id": "ak14a2cd960d",
+"name": "سندس",
+"year": "2022",
+"type": "series",
+"section": "ar_series",
+"tmdb": 201575,
+"poster": "https://image.tmdb.org/t/p/w500/hXzqR38Ah5dHjwCsTxlGAmkFKPt.jpg",
+"story": "بعد أن تفصل من عملها كمرشدة، ينتهي المطاف بسندس مربية لعائلة رجل أعمال أرمل، لكنها تصدم بكثير من العقبات حين تجد الأسرة هشة من الداخل، في هذا الكوميدي الوثائقي",
+"page": "https://akwam.ss/series/5710/سندس-الموسم-الثالث",
+"src": "as"
+},
+{
+"id": "akd9570ec771",
+"name": "كولبة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 339219,
+"poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
+"story": "تدور أحداث مسلسل \"كلبة\" عام 2014 على الحدود السورية التركية، حيث يلتقي جندي سوري في مهمة سرية بطبيب معارض ضل طريقه. يجد كلاهما نفسيهما محاصرين داخل كوخ طيني مهجور بسبب القصف العنيف في الخارج. تجبرهم أسوار المكان الضيقة على مواجهة نفسية وإنسانية تتجاوز خلافاتهم السياسية، حتى تقتحمهم امرأة غامضة بشكل غير متوقع، فتقلب الأحداث رأسًا على عقب وتكشف حقائق صادمة عن السر الحقيقي وراء مهمة الجندي.",
+"page": "https://akwam.ss/series/5787/كولبة",
+"src": "as"
+},
+{
+"id": "ak085e0ff4bc",
+"name": "بنج كلي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293993,
+"poster": "https://image.tmdb.org/t/p/w500/9UQxEYzezejMAD02oYKopICX82q.jpg",
+"story": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
+"page": "https://akwam.ss/series/5698/بنج-كلي",
+"src": "as"
+},
+{
+"id": "ak6c43a1977d",
+"name": "للعدالة وجه آخر",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 271184,
+"poster": "https://image.tmdb.org/t/p/w500/iBfMmmYqcEg0Env1mFgjwCdYzgh.jpg",
+"story": "يعيش الإعلامي فؤاد السرجاني حياة ناجحة بفضل سمعته المهنية ونزاهته المعروفة، لكن حياته تنقلب رأسا على عقب عندما يتورط ابنه يوسف في مقتل صديقته ميرنا. يجد فؤاد نفسه أمام أصعب اختبار في حياته، حيث يواجه صراعًا مؤلمًا بين رغبته في حمايته، وبين تمسكه بضرورة تحقيق العدالة.\n\nومع تصاعد التحقيقات وتزايد الضغوط الإعلامية والشخصية، يصبح على فؤاد اتخاذ قرارات مصيرية قد تغير مستقبله ومستقبل أسرته إلى الأبد.",
+"page": "https://akwam.ss/series/5683/للعدالة-وجه-آخر",
+"src": "as"
+},
+{
+"id": "ak666f881aec",
+"name": "تحت السن",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293421,
+"poster": "https://image.tmdb.org/t/p/w500/yRXS84CV4CpyoDKeErHz5mBAjkY.jpg",
+"story": "عند اختفاء طالبة في مدرسة للبنات، تبدأ الأسرار بالتسرب من بين الجدران. تتردد أصداء همسات الهوس والغيرة والخيانة في أروقة المدرسة ويتوجب على فتاة واحدة أن تشق طريقها عبر متاهة من الأكاذيب لكشف الحقيقة.",
+"page": "https://akwam.ss/series/5696/تحت-السن-underage",
 "src": "as"
 }
 ]
