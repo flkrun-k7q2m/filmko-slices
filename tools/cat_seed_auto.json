@@ -5700,6 +5700,30 @@
 "src": "as"
 },
 {
+"id": "ak14a2cd960d",
+"name": "سندس",
+"year": "2022",
+"type": "series",
+"section": "ar_series",
+"tmdb": 201575,
+"poster": "https://image.tmdb.org/t/p/w500/hXzqR38Ah5dHjwCsTxlGAmkFKPt.jpg",
+"story": "بعد أن تفصل من عملها كمرشدة، ينتهي المطاف بسندس مربية لعائلة رجل أعمال أرمل، لكنها تصدم بكثير من العقبات حين تجد الأسرة هشة من الداخل، في هذا الكوميدي الوثائقي",
+"page": "https://akwam.ss/series/5710/سندس-الموسم-الثالث",
+"src": "as"
+},
+{
+"id": "akd9570ec771",
+"name": "كولبة",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 339219,
+"poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
+"story": "The series \"Kolba\" takes place in 2014 on the Syrian-Turkish border, where a Syrian soldier on a secret mission encounters an opposition doctor who has lost his way. Both find themselves trapped inside an abandoned mud hut due to heavy shelling outside. The tight walls of the place force them into a psychological and human confrontation that transcends their political differences, until a mysterious woman unexpectedly bursts in, turning events upside down and uncovering shocking truths about the real secret behind the soldier's mission.",
+"page": "https://akwam.ss/series/5787/كولبة",
+"src": "as"
+},
+{
 "id": "ak5590014416",
 "name": "النصّاب‎",
 "year": "2026",
@@ -5875,7 +5899,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​A thrilling Egyptian drama series revolving around complex and intertwined conflicts that raise deep human and social questions, pushing the characters into critical situations that reveal hidden secrets and alter the course of events",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -5971,7 +5995,7 @@
 "section": "ar_series",
 "tmdb": 248609,
 "poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
-"story": "It follows a domineering father who forces his kids to live in his house if they want to get married, so the married children end up living under one roof, which leads to a series of funny situations....Read more",
+"story": "تدور أحداث الفيلم حول أب متسلط يجبر أطفاله على العيش في منزله إذا أرادوا الزواج، فينتهي الأمر بالأطفال المتزوجين بالعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف المضحكة....اقرأ المزيد",
 "page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
 "src": "as"
 },
@@ -6009,30 +6033,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
 "story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
 "page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
-"src": "as"
-},
-{
-"id": "ak14a2cd960d",
-"name": "سندس",
-"year": "2022",
-"type": "series",
-"section": "ar_series",
-"tmdb": 201575,
-"poster": "https://image.tmdb.org/t/p/w500/hXzqR38Ah5dHjwCsTxlGAmkFKPt.jpg",
-"story": "بعد أن تفصل من عملها كمرشدة، ينتهي المطاف بسندس مربية لعائلة رجل أعمال أرمل، لكنها تصدم بكثير من العقبات حين تجد الأسرة هشة من الداخل، في هذا الكوميدي الوثائقي",
-"page": "https://akwam.ss/series/5710/سندس-الموسم-الثالث",
-"src": "as"
-},
-{
-"id": "akd9570ec771",
-"name": "كولبة",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 339219,
-"poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
-"story": "The series \"Kolba\" takes place in 2014 on the Syrian-Turkish border, where a Syrian soldier on a secret mission encounters an opposition doctor who has lost his way. Both find themselves trapped inside an abandoned mud hut due to heavy shelling outside. The tight walls of the place force them into a psychological and human confrontation that transcends their political differences, until a mysterious woman unexpectedly bursts in, turning events upside down and uncovering shocking truths about the real secret behind the soldier's mission.",
-"page": "https://akwam.ss/series/5787/كولبة",
 "src": "as"
 }
 ]
