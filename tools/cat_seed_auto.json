@@ -5664,6 +5664,30 @@
 "src": "as"
 },
 {
+"id": "akdfa639e84c",
+"name": "K1",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 318335,
+"poster": "https://image.tmdb.org/t/p/w500/tEwl98rRx5Qo4Sg19YXSTeuWEBH.jpg",
+"story": "يتبع وحدة شرطة نخبوية تسافر عبر المغرب لملاحقة الجريمة المنظمة، بينما يواجه أفرادها صراعات شخصية تُشكّلهم ليصبحوا شخصيات إنسانية وعاطفية بعمق وتعاطف.",
+"page": "https://akwam.ss/series/5552/k1",
+"src": "as"
+},
+{
+"id": "ake4cb9548b9",
+"name": "الصديق",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 313107,
+"poster": "https://image.tmdb.org/t/p/w500/9YoUKwVeAi5rhGvffy2pOhFejwl.jpg",
+"story": "وسط الأحياء الشعبية، نشأ الصديق في كنف جدته التي كانت ملاذه الوحيد بعد تخلي والدته عنه. هناك، بين الأقمشة، وُلد شغفه بالتصميم. بعد وفاة الجدة، ينتقل إلى الدار البيضاء حيث يصطدم بعالم “كازا مود”، المليء بالصراعات والاستغلال. ورغم قسوة التجربة، يفرض الصديق موهبته بصمت، مدفوعًا بحبه لجوديا ودعم ياسمين، ليشق طريقه نحو الاعتراف والنجاح، ويحوّل ألمه إلى إبداع يضيء عالم الأزياء.",
+"page": "https://akwam.ss/series/5274/الصديق",
+"src": "as"
+},
+{
 "id": "akd07db7e42d",
 "name": "بيت بابا",
 "year": "2026",
@@ -5839,7 +5863,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسرارًا خفية وتغير مجرى الأحداث",
+"story": "​A thrilling Egyptian drama series revolving around complex and intertwined conflicts that raise deep human and social questions, pushing the characters into critical situations that reveal hidden secrets and alter the course of events",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -5935,7 +5959,7 @@
 "section": "ar_series",
 "tmdb": 329210,
 "poster": "https://image.tmdb.org/t/p/w500/hewGVdO1hDSKyNhkRnR6jfrf5QU.jpg",
-"story": "تدور أحداث العمل حول أب متسلط يفرض على أولاده البقاء في منزله إذا أرادوا الزواج، فيضطر الأبناء المتزوجون للعيش تحت سقف واحد، مما يؤدي إلى سلسلة من المواقف الكوميدية.",
+"story": "The work revolves around a domineering father who imposes his children to stay in his home if they want to get married, so married children are forced to live under one roof, which leads to a series of comedic situations.",
 "page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
 "src": "as"
 },
@@ -5995,7 +6019,7 @@
 "section": "ar_series",
 "tmdb": 339219,
 "poster": "https://image.tmdb.org/t/p/w500/rBjRN9Fv4ng9g4AKiNtSNEFrp7Z.jpg",
-"story": "تدور أحداث مسلسل \"كلبة\" عام 2014 على الحدود السورية التركية، حيث يلتقي جندي سوري في مهمة سرية بطبيب معارض ضل طريقه. يجد كلاهما نفسيهما محاصرين داخل كوخ طيني مهجور بسبب القصف العنيف في الخارج. تجبرهم أسوار المكان الضيقة على مواجهة نفسية وإنسانية تتجاوز خلافاتهم السياسية، حتى تقتحمهم امرأة غامضة بشكل غير متوقع، فتقلب الأحداث رأسًا على عقب وتكشف حقائق صادمة عن السر الحقيقي وراء مهمة الجندي.",
+"story": "The series \"Kolba\" takes place in 2014 on the Syrian-Turkish border, where a Syrian soldier on a secret mission encounters an opposition doctor who has lost his way. Both find themselves trapped inside an abandoned mud hut due to heavy shelling outside. The tight walls of the place force them into a psychological and human confrontation that transcends their political differences, until a mysterious woman unexpectedly bursts in, turning events upside down and uncovering shocking truths about the real secret behind the soldier's mission.",
 "page": "https://akwam.ss/series/5787/كولبة",
 "src": "as"
 },
@@ -6115,7 +6139,7 @@
 "section": "ar_series",
 "tmdb": 248805,
 "poster": "https://image.tmdb.org/t/p/w500/8BQusLAK0wICwFjwqGyAdmBSMrC.jpg",
-"story": "قصة مؤثرة لثلاثة أشقاء تمزقهم الاختيارات التي اتخذوها، حيث تعود الجروح المدفونة منذ فترة طويلة إلى الظهور لتتصادم مع حاضر تحكمه الجريمة والإدمان والانتقام.",
+"story": "The gripping tale of three brothers torn apart by the choices they made, as long-buried wounds resurface to collide with a present ruled by crime, addiction, and vengeance.",
 "page": "https://akwam.ss/series/5484/البراني",
 "src": "as"
 },
@@ -6141,30 +6165,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
 "story": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
 "page": "https://akwam.ss/series/5611/الفرنساوي-2",
-"src": "as"
-},
-{
-"id": "akdfa639e84c",
-"name": "K1",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 318335,
-"poster": "https://image.tmdb.org/t/p/w500/tEwl98rRx5Qo4Sg19YXSTeuWEBH.jpg",
-"story": "يتبع وحدة شرطة نخبوية تسافر عبر المغرب لملاحقة الجريمة المنظمة، بينما يواجه أفرادها صراعات شخصية تُشكّلهم ليصبحوا شخصيات إنسانية وعاطفية بعمق وتعاطف.",
-"page": "https://akwam.ss/series/5552/k1",
-"src": "as"
-},
-{
-"id": "ake4cb9548b9",
-"name": "الصديق",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 313107,
-"poster": "https://image.tmdb.org/t/p/w500/9YoUKwVeAi5rhGvffy2pOhFejwl.jpg",
-"story": "وسط الأحياء الشعبية، نشأ الصديق في كنف جدته التي كانت ملاذه الوحيد بعد تخلي والدته عنه. هناك، بين الأقمشة، وُلد شغفه بالتصميم. بعد وفاة الجدة، ينتقل إلى الدار البيضاء حيث يصطدم بعالم “كازا مود”، المليء بالصراعات والاستغلال. ورغم قسوة التجربة، يفرض الصديق موهبته بصمت، مدفوعًا بحبه لجوديا ودعم ياسمين، ليشق طريقه نحو الاعتراف والنجاح، ويحوّل ألمه إلى إبداع يضيء عالم الأزياء.",
-"page": "https://akwam.ss/series/5274/الصديق",
 "src": "as"
 }
 ]
