@@ -5700,6 +5700,30 @@
 "src": "fm"
 },
 {
+"id": "ak021d8db324",
+"name": "الفرنساوي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 311859,
+"poster": "https://image.tmdb.org/t/p/w500/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
+"story": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
+"page": "https://akwam.ss/series/5611/الفرنساوي-2",
+"src": "as"
+},
+{
+"id": "akdfa639e84c",
+"name": "K1",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 318335,
+"poster": "https://image.tmdb.org/t/p/w500/tEwl98rRx5Qo4Sg19YXSTeuWEBH.jpg",
+"story": "يتبع وحدة شرطة نخبوية تسافر عبر المغرب لملاحقة الجريمة المنظمة، بينما يواجه أفرادها صراعات شخصية تُشكّلهم ليصبحوا شخصيات إنسانية وعاطفية بعمق وتعاطف.",
+"page": "https://akwam.ss/series/5552/k1",
+"src": "as"
+},
+{
 "id": "akd07db7e42d",
 "name": "بيت بابا",
 "year": "2026",
@@ -6165,30 +6189,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/5Fj7gDqNWcslqwDYwlYYPGPYhGG.jpg",
 "story": "يروي العمل قصة حب تجمع بين ابنة سفير ورجل فقير، تفرق بينهما الظروف، قبل أن يجتمعا مجددًا بعد سنوات ويتجدد حبهما.",
 "page": "https://akwam.ss/series/5203/ليل",
-"src": "as"
-},
-{
-"id": "ak021d8db324",
-"name": "الفرنساوي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 311859,
-"poster": "https://image.tmdb.org/t/p/w500/eL2P6jEFYX2hIZ3gjRP2KV0jOf3.jpg",
-"story": "تدور أحداث المسلسل حول خالد مشير، المحامي الذكي والداهية الذي لا يؤمن بالعدالة المطلقة قدر إيمانه بقوة النص القانوني. يُعرف في الوسط القانوني بقدرته الفائقة على قلب الموازين، ليس بالبحث عن الحقيقة، ولكن عبر استغلال ثغرات القانون وتطويعها لصالح موكليه.",
-"page": "https://akwam.ss/series/5611/الفرنساوي-2",
-"src": "as"
-},
-{
-"id": "akdfa639e84c",
-"name": "K1",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 318335,
-"poster": "https://image.tmdb.org/t/p/w500/tEwl98rRx5Qo4Sg19YXSTeuWEBH.jpg",
-"story": "يتبع وحدة شرطة نخبوية تسافر عبر المغرب لملاحقة الجريمة المنظمة، بينما يواجه أفرادها صراعات شخصية تُشكّلهم ليصبحوا شخصيات إنسانية وعاطفية بعمق وتعاطف.",
-"page": "https://akwam.ss/series/5552/k1",
 "src": "as"
 }
 ]
