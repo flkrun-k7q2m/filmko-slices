@@ -5664,18 +5664,6 @@
 "src": "as"
 },
 {
-"id": "ak75ef86f86c",
-"name": "ليل",
-"year": "2025",
-"type": "series",
-"section": "ar_series",
-"tmdb": 308689,
-"poster": "https://image.tmdb.org/t/p/w500/5Fj7gDqNWcslqwDYwlYYPGPYhGG.jpg",
-"story": "يروي العمل قصة حب تجمع بين ابنة سفير ورجل فقير، تفرق بينهما الظروف، قبل أن يجتمعا مجددًا بعد سنوات ويتجدد حبهما.",
-"page": "https://akwam.ss/series/5203/ليل",
-"src": "as"
-},
-{
 "id": "ak021d8db324",
 "name": "الفرنساوي",
 "year": "2026",
@@ -6189,6 +6177,18 @@
 "poster": "https://image.tmdb.org/t/p/w500/8BQusLAK0wICwFjwqGyAdmBSMrC.jpg",
 "story": "قصة مؤثرة لثلاثة أشقاء تمزقهم الاختيارات التي اتخذوها، حيث تعود الجروح المدفونة منذ فترة طويلة إلى الظهور لتتصادم مع حاضر تحكمه الجريمة والإدمان والانتقام.",
 "page": "https://akwam.ss/series/5484/البراني",
+"src": "as"
+},
+{
+"id": "ak75ef86f86c",
+"name": "ليل",
+"year": "2025",
+"type": "series",
+"section": "ar_series",
+"tmdb": 308689,
+"poster": "https://image.tmdb.org/t/p/w500/5Fj7gDqNWcslqwDYwlYYPGPYhGG.jpg",
+"story": "يروي العمل قصة حب تجمع بين ابنة سفير ورجل فقير، تفرق بينهما الظروف، قبل أن يجتمعا مجددًا بعد سنوات ويتجدد حبهما.",
+"page": "https://akwam.ss/series/5203/ليل",
 "src": "as"
 }
 ]
