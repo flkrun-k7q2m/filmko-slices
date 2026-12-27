@@ -5028,30 +5028,6 @@
 "src": "fm"
 },
 {
-"id": "akcad5c5ff42",
-"name": "Only Murders in the Building",
-"year": "2021",
-"type": "series",
-"section": "fo_series",
-"tmdb": 107113,
-"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
-"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
-"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
-"src": "fs"
-},
-{
-"id": "ak803d89628b",
-"name": "Bad Monkey",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 130853,
-"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
-"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
-"src": "fs"
-},
-{
 "id": "ak3a631c79df",
 "name": "12 12 12",
 "year": "2026",
@@ -5292,18 +5268,6 @@
 "src": "as"
 },
 {
-"id": "ak1a6428ab5f",
-"name": "Nocturne",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 292741,
-"poster": "https://image.tmdb.org/t/p/w500/qg2B6vMEgA0X5oF3yzulbLzbBPC.jpg",
-"story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
-"page": "https://akwam.ss/series/5917/nocturne",
-"src": "as"
-},
-{
 "id": "ak1ce94cd865",
 "name": "Trinity",
 "year": "2026",
@@ -5532,54 +5496,6 @@
 "src": "as"
 },
 {
-"id": "ak9354a39c38",
-"name": "DIG",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 290826,
-"poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-"story": "اتبع أربع نساء يعملن في إحدى التنقيبات الأثرية في اليونان. عندما يكتشف الفريق سرًا مدفونًا منذ فترة طويلة مع إمكانية إعادة كتابة التاريخ، يجدون أنفسهم في قلب مؤامرة دولية عالية المخاطر.",
-"page": "https://akwam.ss/series/6062/dig",
-"src": "fs"
-},
-{
-"id": "ake2c92d81d1",
-"name": "Harry Potter",
-"year": "2026",
-"type": "series",
-"section": "fo_series",
-"tmdb": 224377,
-"poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-"story": "مع بلوغه الحادية عشرة، يتلقى هاري دعوة للانضمام إلى مدرسة هوغوورتس للسحر، ليكتشف عالماً خفياً يغير حياته، ويواجه أخطاراً وماضياً غامضاً ينتظره.",
-"page": "https://akwam.ss/series/6063/harry-potter",
-"src": "fs"
-},
-{
-"id": "ak7e3b78f039",
-"name": "Maxton Hall – Die Welt zwischen uns",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 250670,
-"poster": "https://image.tmdb.org/t/p/w500/poe7azEgbyew5PVlWSYpFQBjwD7.jpg",
-"story": "عندما تكتشف روبي صدفة سرّاً شديد الخطورة في مدرسة ماكستون هول الخاصة، من سوءِ حظّه، يجد المليونير المتكبّر نفسه مجبراً على التعامل مع التلميذة السريعة البديهة الحائزة على منحة: إنه مصرٌّ على إسكاتِ روبي. فيبدأ بينهما تبادلٌ شغوفٌ للصفعات تنتج عنه بداية شرارة...",
-"page": "https://akwam.ss/series/6032/maxton-hall-die-welt-zwischen-uns-الموسم-الثالث",
-"src": "fs"
-},
-{
-"id": "ak5c4be5cf42",
-"name": "Stick",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 248830,
-"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
-"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
-"src": "fs"
-},
-{
 "id": "ak20c6ad30fd",
 "name": "عالم افتراضي",
 "year": "2026",
@@ -5755,7 +5671,7 @@
 "section": "ar_series",
 "tmdb": 342416,
 "poster": "https://image.tmdb.org/t/p/w500/heKQ7ytGoX0jb72LOFr8BHEnJFs.jpg",
-"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسراراً خفية وتغير مجرى الأحداث",
+"story": "​مسلسل درامي مصري تشويقي تدور أحداثه حول صراعات معقدة ومتشابكة تثير أسئلة إنسانية واجتماعية عميقة، تدفع الشخصيات إلى مواقف حرجة تكشف أسرارًا خفية وتغير مجرى الأحداث",
 "page": "https://akwam.ss/series/5971/ضلع-ثالث",
 "src": "as"
 },
@@ -6237,6 +6153,90 @@
 "poster": "https://image.tmdb.org/t/p/w500/vcqgEvP3fBabEk6OBasOAvm7owu.jpg",
 "story": "شغف جديد وأزياء مبتكرة، ولكن ماذا عن شخصية \"إميلي\" المتجددة؟ تنطلق خبيرة التسويق الأمريكية الجريئة نحو آفاق مختلفة في الحب والحياة بعد أن تحظى بوظيفة أحلامها في \"باريس\".",
 "page": "https://akwam.ss/series/6064/emily-in-paris-الموسم-السادس",
+"src": "fs"
+},
+{
+"id": "ak9354a39c38",
+"name": "DIG",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 290826,
+"poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+"story": "اتبع أربع نساء يعملن في إحدى التنقيبات الأثرية في اليونان. عندما يكتشف الفريق سرًا مدفونًا منذ فترة طويلة مع إمكانية إعادة كتابة التاريخ، يجدون أنفسهم في قلب مؤامرة دولية عالية المخاطر.",
+"page": "https://akwam.ss/series/6062/dig",
+"src": "fs"
+},
+{
+"id": "ake2c92d81d1",
+"name": "Harry Potter",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 224377,
+"poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+"story": "مع بلوغه الحادية عشرة، يتلقى هاري دعوة للانضمام إلى مدرسة هوغوورتس للسحر، ليكتشف عالماً خفياً يغير حياته، ويواجه أخطاراً وماضياً غامضاً ينتظره.",
+"page": "https://akwam.ss/series/6063/harry-potter",
+"src": "fs"
+},
+{
+"id": "ak7e3b78f039",
+"name": "Maxton Hall – Die Welt zwischen uns",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 250670,
+"poster": "https://image.tmdb.org/t/p/w500/poe7azEgbyew5PVlWSYpFQBjwD7.jpg",
+"story": "عندما تكتشف روبي صدفة سرّاً شديد الخطورة في مدرسة ماكستون هول الخاصة، من سوءِ حظّه، يجد المليونير المتكبّر نفسه مجبراً على التعامل مع التلميذة السريعة البديهة الحائزة على منحة: إنه مصرٌّ على إسكاتِ روبي. فيبدأ بينهما تبادلٌ شغوفٌ للصفعات تنتج عنه بداية شرارة...",
+"page": "https://akwam.ss/series/6032/maxton-hall-die-welt-zwischen-uns-الموسم-الثالث",
+"src": "fs"
+},
+{
+"id": "ak5c4be5cf42",
+"name": "Stick",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 248830,
+"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
+"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "akcad5c5ff42",
+"name": "Only Murders in the Building",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 107113,
+"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
+"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
+"src": "fs"
+},
+{
+"id": "ak1a6428ab5f",
+"name": "Nocturne",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 292741,
+"poster": "https://image.tmdb.org/t/p/w500/qg2B6vMEgA0X5oF3yzulbLzbBPC.jpg",
+"story": "بعدما اتضح أن إحدى ضحايا القاتل المتسلسل الشهير، \"جوريك والتر\"، لا تزال حية على عكس المتوقع، يسابق المحقق \"جونا لين\" الزمن للعثور على الشخصية الوحيدة التي لا تزال مفقودة، بينما تتخفى تلميذته \"ساغا باور\" لتنال الإجابات من القاتل شخصياً.",
+"page": "https://akwam.ss/series/5917/nocturne",
+"src": "fs"
+},
+{
+"id": "ak803d89628b",
+"name": "Bad Monkey",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 130853,
+"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
+"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
 "src": "fs"
 }
 ]
