@@ -5412,18 +5412,6 @@
 "src": "fm"
 },
 {
-"id": "akcad5c5ff42",
-"name": "Only Murders in the Building",
-"year": "2021",
-"type": "series",
-"section": "fo_series",
-"tmdb": 107113,
-"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
-"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
-"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
-"src": "fs"
-},
-{
 "id": "ak5c4be5cf42",
 "name": "Stick",
 "year": "2025",
@@ -6274,5 +6262,17 @@
 "story": "بعد الاستيلاء على أموال باصطوف، يترك محجوبة والطبري وراءهما حياة التسول ليدخلوا عالم \"الأغنياء الجدد\". تنقلب حياتهم رأسًا على عقب في فيلم كوميدي ساخر حيث يحاولون التكيف مع الرفاهية بطرقهم الواقعية القديمة، مما يقودهم إلى مغامرات مضحكة ومواقف غير متوقعة.",
 "page": "https://akwam.ss/series/5434/يوميات-محجوبة-والتبارية",
 "src": "as"
+},
+{
+"id": "akcad5c5ff42",
+"name": "Only Murders in the Building",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 107113,
+"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
+"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
+"src": "fs"
 }
 ]
