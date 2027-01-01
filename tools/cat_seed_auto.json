@@ -5796,18 +5796,6 @@
 "src": "fs"
 },
 {
-"id": "ak20c6ad30fd",
-"name": "عالم افتراضي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 344149,
-"poster": "https://image.tmdb.org/t/p/w500/6yBsCoRlnczcxm9E62x0I0mJ2h9.jpg",
-"story": "تتغير حياة حسن، وهو معلم تاريخ، تغيراً جذرياً بعد تعرض ابنه لحدث صادم؛ وهو تحول يضعه أمام واقع جديد، ويثير تساؤلات عديدة حول تأثير العالم الرقمي على حياة الأفراد والأسر.",
-"page": "https://akwam.ss/series/6015/عالم-افتراضي",
-"src": "as"
-},
-{
 "id": "akd07db7e42d",
 "name": "بيت بابا",
 "year": "2026",
@@ -5868,18 +5856,6 @@
 "src": "as"
 },
 {
-"id": "akea212e2675",
-"name": "فوبيا",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 345812,
-"poster": "https://image.tmdb.org/t/p/w500/3rwDGNkrfgp35MPLvzqMkUI2lwB.jpg",
-"story": "أربع حكايات تتقاطع فيها الصراعات الإنسانية، حيث يتحول الهوس والشعور بالذنب والمخاوف الخفية إلى هواجس تسيطر على الشخصيات، وتلقي بظلالها على حياتهم وعلاقاتهم.",
-"page": "https://akwam.ss/series/6043/فوبيا",
-"src": "as"
-},
-{
 "id": "ak4e87ef2121",
 "name": "شلة منتجة",
 "year": "2026",
@@ -5916,18 +5892,6 @@
 "src": "as"
 },
 {
-"id": "ak4c85aa157c",
-"name": "عنبر الموت",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 307825,
-"poster": "https://image.tmdb.org/t/p/w500/nEBozmg8wnhMuaXf2kBmeI48SXZ.jpg",
-"story": "بعد إدانتها بقتل ثلاثين مريضا عمدا في المستشفى التي تعمل بها، يظهر لنادية بصيص أخير من الأمل في هيئة رأفت. وبالرغم من اعترافها في لحظة ضعف بارتكاب الذنب الآثم، يتعهد الغريب الذي أرسله القدر بعتقها من حبل المشنقة.",
-"page": "https://akwam.ss/series/5997/عنبر-الموت",
-"src": "as"
-},
-{
 "id": "ak704ccc237d",
 "name": "بيض وكحل",
 "year": "2026",
@@ -5949,18 +5913,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/bMb2QQNQKQYQAM6AJXk2kUwjFkK.jpg",
 "story": "‫‏بين خيام النزوح ودهاليز المعتقلات السورية تتشابك مصائر عائلات تمزقها الحرب والملاحقات الأمنية، ويخوض أبناؤها رحلة شاقة بحثا عن الأمان والحرية، وصولا إلى لحظة التحرير والعودة.‬",
 "page": "https://akwam.ss/series/6010/طريق-العودة",
-"src": "as"
-},
-{
-"id": "aka1a7096aaf",
-"name": "ليل البنفسج",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 313314,
-"poster": "https://image.tmdb.org/t/p/w500/aikuhUfTpCsb4azPRaQkArOKdbx.jpg",
-"story": "في لحظةٍ كان من المفترض أن يزهر فيها الفرح، ومن قلب ثياب العيد البيضاء، تولدُ حكايةُ 'ليل البنفسج' حين تتحول شرارة الدم إلى قدرٍ محتوم. فمع مقتل 'سلام'، ينطفئ الضياء ويبدأ فصلٌ من الانتقام لا يرحم، حيث تتشحُ الأيام بسواد الثأر.",
-"page": "https://akwam.ss/series/5942/ليل-البنفسج-الموسم-الثاني",
 "src": "as"
 },
 {
@@ -6490,5 +6442,233 @@
 "story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
 "page": "https://akwam.ss/series/5730/حبتين",
 "src": "as"
+},
+{
+"id": "ak20c6ad30fd",
+"name": "عالم افتراضي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 344149,
+"poster": "https://image.tmdb.org/t/p/w500/6yBsCoRlnczcxm9E62x0I0mJ2h9.jpg",
+"story": "تتغير حياة حسن، وهو معلم تاريخ، تغيراً جذرياً بعد تعرض ابنه لحدث صادم؛ وهو تحول يضعه أمام واقع جديد، ويثير تساؤلات عديدة حول تأثير العالم الرقمي على حياة الأفراد والأسر.",
+"page": "https://akwam.ss/series/6015/عالم-افتراضي",
+"src": "as"
+},
+{
+"id": "akf5cf507127",
+"name": "بيت بابا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 309165,
+"poster": "https://image.tmdb.org/t/p/w500/vVBaOytNtuZHqzoOSxH2xorBEyN.jpg",
+"story": "في إطار كوميدي، وبعد تقاعده من عمله كناظر لإحدى المدارس لسنوات طويلة، يتفرغ الناظر لرعاية عائلته، لكنه يكتشف الفوضى الكبيرة والخلل الذي أصبح من الصعب إصلاحه، ليكتشف أن إدارة شؤون الأسرة أصعب بكثير من إدارة مدرسة بأكملها.",
+"page": "https://akwam.ss/series/6009/بيت-بابا-الموسم-الثاني",
+"src": "as"
+},
+{
+"id": "ake9fca8f710",
+"name": "عروق الملح",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 341985,
+"poster": "https://image.tmdb.org/t/p/w500/tUFAy5HDUztZ098ICRR9RLQu2ZG.jpg",
+"story": "تطرح كل جريمة سؤالا ويقود كل دليل إلى مكمن خطر. وفي صراع محتدم بين رجال الأمن والمجرمين، تتشابك خيوط الذكاء والخداع، ليصبح تحقيق العدالة رهنا بالقدرة على كشف الحقيقة بين طيات الأكاذيب.",
+"page": "https://akwam.ss/series/6051/عروق-الملح",
+"src": "as"
+},
+{
+"id": "ak9e0012fa2f",
+"name": "ليل خرمس",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 341037,
+"poster": "https://image.tmdb.org/t/p/w500/pQcc44KM71aDoKUPz39iFhtb5Af.jpg",
+"story": "على متن سفينة معزولة في عرض البحر، تتحول رحلة فاخرة إلى كابوس نفسي مليء بالجرائم والغموض. وبين النوم واليقظة، تتلاشى الحدود بين الذنب والبراءة، فيما يحاول البعض تذكّر ما حدث ويسعى آخرون إلى إخفاء الحقيقة بلا أثر",
+"page": "https://akwam.ss/series/5941/ليل-خرمس",
+"src": "as"
+},
+{
+"id": "ak359da19229",
+"name": "Grand Hotel",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 271048,
+"poster": "https://image.tmdb.org/t/p/w500/4XECDtOnZ4BgWCnudTjq4i5B8wj.jpg",
+"story": "تنحرف زيارة رجل إلى شقيقته عن مسارها حين يكتشف اختفاءها من الفندق الفاخر الذي تعمل به. وعندما تخرج الأسرار المختبئة خلف أبواب الغرف الموصدة، يجد نفسه متورط في متاهة من الأكاذيب وآلام الماضي.",
+"page": "https://akwam.ss/series/5718/الفندق-الملعون-مدبلج",
+"src": "as"
+},
+{
+"id": "akea212e2675",
+"name": "فوبيا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 345812,
+"poster": "https://image.tmdb.org/t/p/w500/3rwDGNkrfgp35MPLvzqMkUI2lwB.jpg",
+"story": "أربع حكايات تتقاطع فيها الصراعات الإنسانية، حيث يتحول الهوس والشعور بالذنب والمخاوف الخفية إلى هواجس تسيطر على الشخصيات، وتلقي بظلالها على حياتهم وعلاقاتهم.",
+"page": "https://akwam.ss/series/6043/فوبيا",
+"src": "as"
+},
+{
+"id": "ak9b270dc744",
+"name": "جزيرة الضباب",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 314098,
+"poster": "https://image.tmdb.org/t/p/w500/79OOgV5bGKurWJIqzHphvYx5FEg.jpg",
+"story": "في إطار من الغموض والإثارة، تنقلب رحلة مجموعة من الأصدقاء إلى كابوس حي حين يجدون أنفسهم عالقين في مكان مجهول لا تظهر معالمه خلف ستار كثيف من الضباب. هذه الجزيرة ليست مجرد يابسة وسط الماء، بل هي سجن طبيعي يخبئ في أحشائه أسراراً مرعبة وتحديات تفوق في خطورتها أعتى القراصنة.",
+"page": "https://akwam.ss/series/5943/جزيرة-الضباب",
+"src": "as"
+},
+{
+"id": "akfa754f89be",
+"name": "النصّاب‎",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 346145,
+"poster": "https://image.tmdb.org/t/p/w500/2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg",
+"story": "لطالما اعتمد \"حبيب\" في حياته على الاحتيال ليتدبر أموره، إلى أن يهدد محققان بكشف حقيقة عالمه الذي بناه بعناية فائقة في مطاردة شرسة محفوفة بالمخاطر.",
+"page": "https://akwam.ss/series/6055/النصاب",
+"src": "as"
+},
+{
+"id": "ak4c85aa157c",
+"name": "عنبر الموت",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 307825,
+"poster": "https://image.tmdb.org/t/p/w500/nEBozmg8wnhMuaXf2kBmeI48SXZ.jpg",
+"story": "بعد إدانتها بقتل ثلاثين مريضا عمدا في المستشفى التي تعمل بها، يظهر لنادية بصيص أخير من الأمل في هيئة رأفت. وبالرغم من اعترافها في لحظة ضعف بارتكاب الذنب الآثم، يتعهد الغريب الذي أرسله القدر بعتقها من حبل المشنقة.",
+"page": "https://akwam.ss/series/5997/عنبر-الموت",
+"src": "as"
+},
+{
+"id": "aka1a7096aaf",
+"name": "ليل البنفسج",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 313314,
+"poster": "https://image.tmdb.org/t/p/w500/aikuhUfTpCsb4azPRaQkArOKdbx.jpg",
+"story": "في لحظةٍ كان من المفترض أن يزهر فيها الفرح، ومن قلب ثياب العيد البيضاء، تولدُ حكايةُ 'ليل البنفسج' حين تتحول شرارة الدم إلى قدرٍ محتوم. فمع مقتل 'سلام'، ينطفئ الضياء ويبدأ فصلٌ من الانتقام لا يرحم، حيث تتشحُ الأيام بسواد الثأر.",
+"page": "https://akwam.ss/series/5942/ليل-البنفسج-الموسم-الثاني",
+"src": "as"
+},
+{
+"id": "akf3ee8db0d7",
+"name": "دافنينه سوا",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 319209,
+"poster": "https://image.tmdb.org/t/p/w500/zCLzJQ041XuDMdPp3sldnKHQJDH.jpg",
+"story": "تدور الأحداث حول سجينين سابقين يلتحقان بالعمل كحارسين أمنيين في أحد الكمبوندات السكنية المقامة فوق الكنز الذي قاما بدفنه، لتبدأ سلسلة من المواقف الطريفة والمفارقات الكوميدية.",
+"page": "https://akwam.ss/series/5903/دافنينه-سوا",
+"src": "as"
+},
+{
+"id": "akff914b35af",
+"name": "Only Murders in the Building",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 107113,
+"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
+"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
+"src": "fs"
+},
+{
+"id": "akc274c493a8",
+"name": "Stick",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 248830,
+"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
+"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "aked294af303",
+"name": "Beast Games",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 249522,
+"poster": "https://image.tmdb.org/t/p/w500/l5pIuYEb6n2rzNMTF5KMLCOmVFg.jpg",
+"story": "جمعتُ 1000 شخص للتنافس على جائزة نقدية بقيمة 5,000,000 دولار، وهي أكبر جائزة نقدية في تاريخ التلفزيون! كما سنقدم جزيرة خاصة، سيارات لامبورغيني، وملايين أخرى كجوائز نقدية خلال المنافسة! شاهدوا لتكتشفوا أعظم عرض تم إنتاجه على الإطلاق!",
+"page": "https://akwam.ss/series/6050/beast-games-الموسم-الثالث",
+"src": "fs"
+},
+{
+"id": "akd1a8f31137",
+"name": "Bad Monkey",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 130853,
+"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
+"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak43467b4829",
+"name": "Åremorden",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 224021,
+"poster": "https://image.tmdb.org/t/p/w500/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
+"story": "أثناء خضوعها لتحقيق داخلي، تتوجه محققة في ستوكهولم إلى منتجع للتزلج بهدف الاستجمام والاسترخاء، لكنها تُجبر على العودة للعمل إثر اختفاء فتاة صغيرة.",
+"page": "https://akwam.ss/series/6066/remorden-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ake5d3e5531e",
+"name": "Dexter: Resurrection",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 259909,
+"poster": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+"story": "يستيقظ دكستر مورغان من غيبوبته ليجد هاريسون قد اختفى دون أثر. يدرك دكستر وطأة ما حمّله ابنه، فينطلق إلى مدينة نيويورك، عازمًا على العثور عليه وتصحيح الأمور. لكن طي صفحة الماضي لن يكون سهلًا. عندما يصل أنجيل باتيستا من ميامي مترو بأسئلة، يدرك دكستر أن ماضيه يلاحقه بسرعة. وبينما يشق الأب والابن طريقهما في ظلام المدينة التي لا تنام، يجدان نفسيهما في وضع أعمق مما كانا يتخيلان - وأن المخرج الوحيد هو التعاون.",
+"page": "https://akwam.ss/series/5916/dexter-resurrection-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak9c9caba017",
+"name": "Emily in Paris",
+"year": "2020",
+"type": "series",
+"section": "fo_series",
+"tmdb": 82596,
+"poster": "https://image.tmdb.org/t/p/w500/vcqgEvP3fBabEk6OBasOAvm7owu.jpg",
+"story": "شغف جديد وأزياء مبتكرة، ولكن ماذا عن شخصية \"إميلي\" المتجددة؟ تنطلق خبيرة التسويق الأمريكية الجريئة نحو آفاق مختلفة في الحب والحياة بعد أن تحظى بوظيفة أحلامها في \"باريس\".",
+"page": "https://akwam.ss/series/6064/emily-in-paris-الموسم-السادس",
+"src": "fs"
+},
+{
+"id": "ak32f0ea9ff4",
+"name": "DIG",
+"year": "2026",
+"type": "series",
+"section": "fo_series",
+"tmdb": 290826,
+"poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+"story": "في موقع تنقيب أثري في اليونان، تكشف أربع نساء عن سر دفين. يمتلك هذا الكشف القدرة على تغيير الفهم التاريخي الراسخ، مما يدفع بهن إلى قلب مؤامرة عالمية محفوفة بالمخاطر.",
+"page": "https://akwam.ss/series/6062/dig",
+"src": "fs"
 }
 ]
