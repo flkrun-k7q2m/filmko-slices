@@ -6480,6 +6480,54 @@
 "src": "fs"
 },
 {
+"id": "akc274c493a8",
+"name": "Stick",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 248830,
+"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
+"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "aked294af303",
+"name": "Beast Games",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 249522,
+"poster": "https://image.tmdb.org/t/p/w500/l5pIuYEb6n2rzNMTF5KMLCOmVFg.jpg",
+"story": "جمعتُ 1000 شخص للتنافس على جائزة نقدية بقيمة 5,000,000 دولار، وهي أكبر جائزة نقدية في تاريخ التلفزيون! كما سنقدم جزيرة خاصة، سيارات لامبورغيني، وملايين أخرى كجوائز نقدية خلال المنافسة! شاهدوا لتكتشفوا أعظم عرض تم إنتاجه على الإطلاق!",
+"page": "https://akwam.ss/series/6050/beast-games-الموسم-الثالث",
+"src": "fs"
+},
+{
+"id": "akd1a8f31137",
+"name": "Bad Monkey",
+"year": "2024",
+"type": "series",
+"section": "fo_series",
+"tmdb": 130853,
+"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
+"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "ak43467b4829",
+"name": "Åremorden",
+"year": "2025",
+"type": "series",
+"section": "fo_series",
+"tmdb": 224021,
+"poster": "https://image.tmdb.org/t/p/w500/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
+"story": "أثناء خضوعها لتحقيق داخلي، تتوجه محققة في ستوكهولم إلى منتجع للتزلج بهدف الاستجمام والاسترخاء، لكنها تُجبر على العودة للعمل إثر اختفاء فتاة صغيرة.",
+"page": "https://akwam.ss/series/6066/remorden-الموسم-الثاني",
+"src": "fs"
+},
+{
 "id": "ak20c6ad30fd",
 "name": "عالم افتراضي",
 "year": "2026",
@@ -6636,6 +6684,30 @@
 "src": "as"
 },
 {
+"id": "ak8c3cffe3c2",
+"name": "سيدو وحورية",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 334557,
+"poster": "https://image.tmdb.org/t/p/w500/m3T7s4KkbB7RWo3nXkQ2NQevW1W.jpg",
+"story": "يقرر سيدو التكفل بحفيدته حورية بعد وفاة أمها المفاجئة. في فصلهما الجديد معا، يضطر كلاهما للاعتماد على بعضهما للتعافي من الفقد، ومن شبح يطل بظله القاتم من الماضي.",
+"page": "https://akwam.ss/series/5847/سيدو-وحورية",
+"src": "as"
+},
+{
+"id": "aka12c67d7ec",
+"name": "خمسين خمسين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293991,
+"poster": "https://image.tmdb.org/t/p/w500/jal1qi1CyqhtnMnBMdd1xZvHiLG.jpg",
+"story": "تدور الأحداث حول (رانيا)، المحامية المتفانية التي تنقلب حياتها رأسًا على عقب بعد اختفاء زوجها فجأةً، لتتحول إلى امرأة قوية تسعى للانتقام واستعادة حياتها بطرقها الخاصة بالتعاون مع ابنها.",
+"page": "https://akwam.ss/series/5743/خمسين-خمسين",
+"src": "as"
+},
+{
 "id": "akff914b35af",
 "name": "Only Murders in the Building",
 "year": "2021",
@@ -6645,54 +6717,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
 "story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
 "page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
-"src": "fs"
-},
-{
-"id": "akc274c493a8",
-"name": "Stick",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 248830,
-"poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-"story": "\"برايس كاهيل\" كان في طريقه نحو أن يكون من عظماء الغولف، لكن مسيرته تعطّلت بسبب انفجار عاطفي على أرض الملعب. والآن إذ يكافح ليقف على رجليه، يكرّس كل ما لديه من أجل تعليم \"سانتي\" -نابغة مراهق ذو إمكانيات مهولة- وربما إنقاذ نفسه.",
-"page": "https://akwam.ss/series/5926/stick-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "aked294af303",
-"name": "Beast Games",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 249522,
-"poster": "https://image.tmdb.org/t/p/w500/l5pIuYEb6n2rzNMTF5KMLCOmVFg.jpg",
-"story": "جمعتُ 1000 شخص للتنافس على جائزة نقدية بقيمة 5,000,000 دولار، وهي أكبر جائزة نقدية في تاريخ التلفزيون! كما سنقدم جزيرة خاصة، سيارات لامبورغيني، وملايين أخرى كجوائز نقدية خلال المنافسة! شاهدوا لتكتشفوا أعظم عرض تم إنتاجه على الإطلاق!",
-"page": "https://akwam.ss/series/6050/beast-games-الموسم-الثالث",
-"src": "fs"
-},
-{
-"id": "akd1a8f31137",
-"name": "Bad Monkey",
-"year": "2024",
-"type": "series",
-"section": "fo_series",
-"tmdb": 130853,
-"poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-"story": "يدخل مفتّش مطاعم ومحقق سابق في جنوب \"فلوريدا\" عالم الطمع والفساد حين يجد أحد السائحين يداً مقطوعة فيما كان يصطاد الأسماك. وأجل، ثمة قرد!",
-"page": "https://akwam.ss/series/6029/bad-monkey-الموسم-الثاني",
-"src": "fs"
-},
-{
-"id": "ak43467b4829",
-"name": "Åremorden",
-"year": "2025",
-"type": "series",
-"section": "fo_series",
-"tmdb": 224021,
-"poster": "https://image.tmdb.org/t/p/w500/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
-"story": "أثناء خضوعها لتحقيق داخلي، تتوجه محققة في ستوكهولم إلى منتجع للتزلج بهدف الاستجمام والاسترخاء، لكنها تُجبر على العودة للعمل إثر اختفاء فتاة صغيرة.",
-"page": "https://akwam.ss/series/6066/remorden-الموسم-الثاني",
 "src": "fs"
 }
 ]
