@@ -6432,18 +6432,6 @@
 "src": "as"
 },
 {
-"id": "ak9611c9e013",
-"name": "حبتين",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 333630,
-"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
-"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
-"page": "https://akwam.ss/series/5730/حبتين",
-"src": "as"
-},
-{
 "id": "ake5d3e5531e",
 "name": "Dexter: Resurrection",
 "year": "2025",
@@ -6525,6 +6513,18 @@
 "poster": "https://image.tmdb.org/t/p/w500/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
 "story": "أثناء خضوعها لتحقيق داخلي، تتوجه محققة في ستوكهولم إلى منتجع للتزلج بهدف الاستجمام والاسترخاء، لكنها تُجبر على العودة للعمل إثر اختفاء فتاة صغيرة.",
 "page": "https://akwam.ss/series/6066/remorden-الموسم-الثاني",
+"src": "fs"
+},
+{
+"id": "akff914b35af",
+"name": "Only Murders in the Building",
+"year": "2021",
+"type": "series",
+"section": "fo_series",
+"tmdb": 107113,
+"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
+"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
+"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
 "src": "fs"
 },
 {
@@ -6708,15 +6708,27 @@
 "src": "as"
 },
 {
-"id": "akff914b35af",
-"name": "Only Murders in the Building",
-"year": "2021",
+"id": "akfedab570f0",
+"name": "سقف الوالد",
+"year": "2024",
 "type": "series",
-"section": "fo_series",
-"tmdb": 107113,
-"poster": "https://image.tmdb.org/t/p/w500/bZubW4eLAk2zqk44fSWRDTFfcba.jpg",
-"story": "في إطار من الجريمة، يتناول العمل قصة أوليفر وتشارلز ومابل، ثلاث من المهووسين بجرائم القتل، تجمعهم الظروف معًا ويجدوا أنفسهم محاصرين ومتورطين في جريمة قتل واحدة",
-"page": "https://akwam.ss/series/6030/only-murders-in-the-building-الموسم-السادس",
-"src": "fs"
+"section": "ar_series",
+"tmdb": 248609,
+"poster": "https://image.tmdb.org/t/p/w500/t3Y2rglbBxY5PWlN5FGyaQ477Fv.jpg",
+"story": "It follows a domineering father who forces his kids to live in his house if they want to get married, so the married children end up living under one roof, which leads to a series of funny situations....Read more",
+"page": "https://akwam.ss/series/5814/سقف-الوالد-الموسم-الثاني",
+"src": "as"
+},
+{
+"id": "ak9611c9e013",
+"name": "حبتين",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 333630,
+"poster": "https://image.tmdb.org/t/p/w500/137wZOHddB30CUrHeCa3F7WjZds.jpg",
+"story": "بعد خروجه من السجن إثر حادث تفحيط مميت، يحاول أحمد أن يبدأ من جديد ويواجه ماضياً لم يُغلق، وفي مقدمته حبيبته السابقة. لكن ظهور ضابط في الداخلية وعرض غامض يعيدانه خلف الطارة، هذه المرة وسط عصابة مخدرات...اقرأ المزيد",
+"page": "https://akwam.ss/series/5730/حبتين",
+"src": "as"
 }
 ]
