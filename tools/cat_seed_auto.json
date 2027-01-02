@@ -6504,6 +6504,18 @@
 "src": "fs"
 },
 {
+"id": "ak085e0ff4bc",
+"name": "بنج كلي",
+"year": "2026",
+"type": "series",
+"section": "ar_series",
+"tmdb": 293993,
+"poster": "https://image.tmdb.org/t/p/w500/9UQxEYzezejMAD02oYKopICX82q.jpg",
+"story": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
+"page": "https://akwam.ss/series/5698/بنج-كلي",
+"src": "as"
+},
+{
 "id": "ak20c6ad30fd",
 "name": "عالم افتراضي",
 "year": "2026",
@@ -6729,18 +6741,6 @@
 "poster": "https://image.tmdb.org/t/p/w500/lRUp4Y4FNdYaaBDFvFdmfFYG3lE.jpg",
 "story": "تدور أحداث المسلسل عن منحة ملغاة تشعل مواجهة حادة بين حالمة متمردة وملياردير قاسي القلب. عندما تتحول حربهما المؤسسية إلى مشاعر حقيقية، يهدد تطور مدمر بتمزيق العقد... إلى الأبد.",
 "page": "https://akwam.ss/series/5682/حب-ع-ورق-1",
-"src": "as"
-},
-{
-"id": "ak085e0ff4bc",
-"name": "بنج كلي",
-"year": "2026",
-"type": "series",
-"section": "ar_series",
-"tmdb": 293993,
-"poster": "https://image.tmdb.org/t/p/w500/9UQxEYzezejMAD02oYKopICX82q.jpg",
-"story": "المسلسل يسلط الضوء على الصراعات والمعضلات اليومية التي تمر داخل المستشفيات، سواء كانت قضايا طبية، أخطاء، قرارات صعبة أو مواقف إنسانية مؤثرة تجمع بين التوتر والإثارة والدراما.",
-"page": "https://akwam.ss/series/5698/بنج-كلي",
 "src": "as"
 }
 ]
